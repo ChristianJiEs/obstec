@@ -1,0 +1,1897 @@
+{
+"version": "2026-12-08.4",
+"archivos": {
+"calculadora.json": {
+"sha256": "88b1ee67b59d45037d8fc15d924130a3a99943dc153b1f9ffc3ba1ea61204f25",
+"bytes": 2051
+},
+"calculadoras.json": {
+"sha256": "fc253140248bd50bbd21d35a5d447762d54707b2b5575a3360abdc1e3899f3aa",
+"bytes": 9291
+},
+"calendario.json": {
+"sha256": "13984ea41532b262ab0dbb7276a2730c9e4e7d298b3639f5986739b55e4b7dbf",
+"bytes": 13222
+},
+"claves.json": {
+"sha256": "c49586579ae35ad765dcfacb8f17a22c3511060068882aaaabbdada3332ade2f",
+"bytes": 15592
+},
+"comun/norma.css": {
+"sha256": "1ed95c93501efbc5bdf7ac0548a8a48bc8cbed3b76779747bbe545d6741ad4c2",
+"bytes": 2370
+},
+"comun/norma.js": {
+"sha256": "e1173c2eff801ff4bcf437c8cdd0ecbecaf829e532a8622cbb5a392881b19f49",
+"bytes": 6715
+},
+"farmacos.json": {
+"sha256": "ed4388ff126b39f81048c01d7ac27af7f2c99b3c2f2593d19d5368801841dfaa",
+"bytes": 1732617
+},
+"indice.json": {
+"sha256": "b2271801b4e901679e1651b94766ffa1a2761a5dce7ab5db6d2a4ed89db49c6a",
+"bytes": 177394
+},
+"normas/da-190-certificado-nacido-vivo/imagenes/anexo-a-certificado-en-linea-anverso.png": {
+"sha256": "c50ed283b7f82bc3f55854fb985b7305cf1dff28d6ecdfd306a50c2cf1e035f8",
+"bytes": 237921
+},
+"normas/da-190-certificado-nacido-vivo/imagenes/anexo-a-certificado-en-linea-reverso.png": {
+"sha256": "8a97e1670a9edec409f3afe566f6a0e0aca6989ac71ff6e7557bd0f3da32c419",
+"bytes": 315697
+},
+"normas/da-190-certificado-nacido-vivo/imagenes/anexo-b-certificado-manual-anverso.png": {
+"sha256": "ee5bdddccb573bdbb8be07493db92570f1c7edd76c5779e6cc62f8fd7669b615",
+"bytes": 656378
+},
+"normas/da-190-certificado-nacido-vivo/imagenes/anexo-b-certificado-manual-reverso.png": {
+"sha256": "1eab4331238bf3a84bed319c9b2472bf796dbc04db23f1130163b2726cb2609e",
+"bytes": 362574
+},
+"normas/da-190-certificado-nacido-vivo/norma.html": {
+"sha256": "649caabc3c167cb889f00d7171aed279ccffc6d9c36b0f14b2fb615a68d8ee9d",
+"bytes": 18482
+},
+"normas/da-190-certificado-nacido-vivo/secciones.json": {
+"sha256": "cc27af77324b85f8ef8123f86611b643f7c771081729a6f9f75b0ccbbd8ad0da",
+"bytes": 15544
+},
+"normas/ds-069-anemia-gestantes/imagenes/anexo-08-instructivo-notificacion-ram.jpg": {
+"sha256": "cee0edadbb50a2f9666ce5d76dbe5c4fccaa3254c12d857693068e8d30cc53de",
+"bytes": 907486
+},
+"normas/ds-069-anemia-gestantes/imagenes/anexo-08-notificacion-ram.jpg": {
+"sha256": "13b12befc4317b04f087f0c2f5604e0a2ccb5c83e0e61683a13e499c6c60e189",
+"bytes": 551733
+},
+"normas/ds-069-anemia-gestantes/imagenes/anexo-09-ficha-seguimiento-extramural-1.png": {
+"sha256": "656992195bc95c2ddc8edee884b0ff08f24944e5079c8b8fc55d796d36667352",
+"bytes": 419161
+},
+"normas/ds-069-anemia-gestantes/imagenes/anexo-09-ficha-seguimiento-extramural-2.png": {
+"sha256": "838bc7f2a08488fd41bc6e37968c5b052e2177dab357c5ca01de325449c72ec3",
+"bytes": 346895
+},
+"normas/ds-069-anemia-gestantes/imagenes/anexo-10-ficha-monitoreo-establecimiento.png": {
+"sha256": "da4d957d74e10410c55c2a30b69563f7b37cf4388ad0113c521cbc130e815db7",
+"bytes": 324277
+},
+"normas/ds-069-anemia-gestantes/imagenes/anexo5-momentos-consejeria-nutricional.png": {
+"sha256": "0b56b01a5a857f1ccd7839937a12ab946517daa9010912504d1cb3b6f3f24179",
+"bytes": 546814
+},
+"normas/ds-069-anemia-gestantes/norma.html": {
+"sha256": "9736148fe79a28f28a58c33ca5241f49d3ff93d7bce56e550d6eaeb5551c5df7",
+"bytes": 94712
+},
+"normas/ds-069-anemia-gestantes/secciones.json": {
+"sha256": "3b5c6e1ba01beb76cd1b71b2d1ef0921f017f58e7d2fe0b57d5116c5a347635a",
+"bytes": 79742
+},
+"normas/ds-165-cancer-cuello-uterino/imagenes/anexo-03-flujograma-tamizaje-dm-vph.png": {
+"sha256": "aa564c81a4d2f312e6c6bc7b2da644d463311a59487292ec258f5493217bd442",
+"bytes": 366087
+},
+"normas/ds-165-cancer-cuello-uterino/imagenes/anexo-04-flujograma-tamizaje-ivaa.png": {
+"sha256": "29ec4cbed60d0a9ee046b930299c70d139c7ffabaa2cb960e1d021baf8e9cc3a",
+"bytes": 403756
+},
+"normas/ds-165-cancer-cuello-uterino/imagenes/anexo-05-flujograma-tamizaje-citologia.png": {
+"sha256": "5133181aa767c61cb3672cd2b27d76bb618fd335bd0a2da021e217e34f14bb41",
+"bytes": 313738
+},
+"normas/ds-165-cancer-cuello-uterino/imagenes/anexo-06-consentimiento-tratamiento-datos-personales.jpg": {
+"sha256": "550444b614bb3589ac710cbf53762388e4ac0ec187b27418c42df26f760e434f",
+"bytes": 467489
+},
+"normas/ds-165-cancer-cuello-uterino/imagenes/anexo-07-consentimiento-teleinterconsulta-p1.jpg": {
+"sha256": "88c062f90e2f87c60fb5499b612f841e5fa31a5b96fbb7373c97f02a7215a9d3",
+"bytes": 430547
+},
+"normas/ds-165-cancer-cuello-uterino/imagenes/anexo-07-consentimiento-teleinterconsulta-p2.jpg": {
+"sha256": "564ccb9b79a300a3b78d75c93d3244795931dcf6ded98d13ff61ec06493ac064",
+"bytes": 155321
+},
+"normas/ds-165-cancer-cuello-uterino/norma.html": {
+"sha256": "b7d8d090f0c0888ef25a9d1600aa165f4b9cd36639863c8304823aca4ac5458e",
+"bytes": 97030
+},
+"normas/ds-165-cancer-cuello-uterino/secciones.json": {
+"sha256": "44cd1f51dee86e513300ba4278861bfe9620779b78c5da40956e01348d61b92c",
+"bytes": 83954
+},
+"normas/dt-adecuacion-cultural-consejeria/imagenes/modelo-cinco-pasos.png": {
+"sha256": "6237016995ba0944e8509de58dcc2c0ebb3940cf0cee9c482045baf6b3f6a6df",
+"bytes": 99845
+},
+"normas/dt-adecuacion-cultural-consejeria/norma.html": {
+"sha256": "501d37cd8cfd6b9e9a1d96a9c8ca44316c8b32d7fe6072768f977b581d92ed8e",
+"bytes": 183507
+},
+"normas/dt-adecuacion-cultural-consejeria/secciones.json": {
+"sha256": "abb58b0c0ec1b5f8486f5d227fe07e9ad61ae62dde7350f3580573fe6056c6f6",
+"bytes": 161433
+},
+"normas/gpc-inmp-amenaza-parto-pretermino/imagenes/anexo-1-prevencion-parto-pretermino-gestaciones-unicas.png": {
+"sha256": "788e39cfbef209d132d71f48162d4bfbf4a6648e36487f0ee383a89e28aca9b4",
+"bytes": 241302
+},
+"normas/gpc-inmp-amenaza-parto-pretermino/imagenes/anexo-2-prevencion-parto-pretermino-embarazos-gemelares.png": {
+"sha256": "e279821124c05cd5817198d08df89becb38dcfd8ec4a3da1b509d15a9a4fa54c",
+"bytes": 167296
+},
+"normas/gpc-inmp-amenaza-parto-pretermino/imagenes/fluxograma-amenaza-parto-pretermino.png": {
+"sha256": "1cfe27a805c3a8bd953d6de61da7d329836604d6a7d48115afe028d63701dee7",
+"bytes": 685811
+},
+"normas/gpc-inmp-amenaza-parto-pretermino/norma.html": {
+"sha256": "1fe47ecdbd0a2f62a7dcb48c099a20d705831b61cb0686084fa568e188bbe639",
+"bytes": 41237
+},
+"normas/gpc-inmp-amenaza-parto-pretermino/secciones.json": {
+"sha256": "318336d838a12ad098798c690c8a3aab59c0df316b6cb17f41a8eace8846d753",
+"bytes": 33526
+},
+"normas/gpc-inmp-anemia/imagenes/anexo-2-contenido-hierro-alimentos.png": {
+"sha256": "efb94b9a2a50242a719a185ebb34bc932a814f592e3d9d841cc2f7d700b019be",
+"bytes": 629190
+},
+"normas/gpc-inmp-anemia/imagenes/flujograma-anemia-embarazo.png": {
+"sha256": "03dd5b8c967beb516515525389c397c566dc0c715eb3f163253a89bb47f527fb",
+"bytes": 213293
+},
+"normas/gpc-inmp-anemia/imagenes/flujograma-anemia-puerperio.png": {
+"sha256": "0b6e855c9dabf8a6ac7a103428ff58d0f74355bf026e2bef87147a0b5f59c9d3",
+"bytes": 283033
+},
+"normas/gpc-inmp-anemia/norma.html": {
+"sha256": "68aa2556419034f7e217f31f3995e594d15925904d77d2481c57179bab99eec5",
+"bytes": 61234
+},
+"normas/gpc-inmp-anemia/secciones.json": {
+"sha256": "775b8f1fe829f857eb1305888fd8863744b59c92ccf63e9925c0c45e5a4f3595",
+"bytes": 43466
+},
+"normas/gpc-inmp-atencion-prenatal/imagenes/flujograma-atencion-prenatal.png": {
+"sha256": "6421ed6d58e29fd4ee0462d271a07795d5ee5c703694e6cc5fd9e16d4420360d",
+"bytes": 1555035
+},
+"normas/gpc-inmp-atencion-prenatal/norma.html": {
+"sha256": "664c6d15557e715bbf512f7dc11c6678bc1320e0bc9b18a09b36167cfd663eaf",
+"bytes": 60609
+},
+"normas/gpc-inmp-atencion-prenatal/secciones.json": {
+"sha256": "6b3feaa0a38b131f5a0a1cd76f81ef6b142878e4a5c1fe1683ad8ebd93cdaa5c",
+"bytes": 47716
+},
+"normas/gpc-inmp-cerclaje/imagenes/anexo-consentimiento-informado-cerclaje-p1.png": {
+"sha256": "2b59fdd45154084dcb7578af8880d240ae33549de675d1c0ccdb4c6d3c92923c",
+"bytes": 609429
+},
+"normas/gpc-inmp-cerclaje/imagenes/anexo-consentimiento-informado-cerclaje-p2.png": {
+"sha256": "fbd716e78bc1d7f791b08b7bb0320a425d41a5f53e4434837426b7f0e28f2c59",
+"bytes": 555813
+},
+"normas/gpc-inmp-cerclaje/imagenes/fluxograma-cerclaje-cervical.png": {
+"sha256": "26eda04a14258b03fd5d9bde6507b44ea112e8a64f7c83f4aba29325c3d04090",
+"bytes": 304536
+},
+"normas/gpc-inmp-cerclaje/imagenes/localizacion-cerclajes-transabdominal-shirodkar-mcdonald.png": {
+"sha256": "d85324fa4c73a883627dd866a4edb265b898ca6b8cbebb8dc68f2a8ba7de01a9",
+"bytes": 1439327
+},
+"normas/gpc-inmp-cerclaje/imagenes/tecnica-mc-donald.png": {
+"sha256": "51eb4aefbe412f06c42c58c1cf0c46fa49a24c0458e4c5d54476b4bbe36774b8",
+"bytes": 1597194
+},
+"normas/gpc-inmp-cerclaje/imagenes/tecnica-shirodkar.png": {
+"sha256": "7dac7a8722e545fdb97c0824536f4113e5959ae97032af1bffcf1f6db15e382b",
+"bytes": 2041646
+},
+"normas/gpc-inmp-cerclaje/norma.html": {
+"sha256": "c870f68e762337820ed374303452f504f70c6a58c180deb025c67f81d7a5d77b",
+"bytes": 22077
+},
+"normas/gpc-inmp-cerclaje/secciones.json": {
+"sha256": "27788027cc851a684e24ba34e8a19fb87c9253403b5872ee2d3529963312e832",
+"bytes": 16747
+},
+"normas/gpc-inmp-choque-hemorragico/imagenes/flujograma-fisiopatologia-shock-hipovolemico.png": {
+"sha256": "b7ae4dc63566209f0abc1420059479ea86da017557ab88bf493a22048b3c23e8",
+"bytes": 1164277
+},
+"normas/gpc-inmp-choque-hemorragico/imagenes/flujograma-manejo-shock-hipovolemico.png": {
+"sha256": "1d138bed25a6124c9223ea54b3e2269d41cc9d45bb086a54afa7438190884bd2",
+"bytes": 1809000
+},
+"normas/gpc-inmp-choque-hemorragico/imagenes/recursos-calculo-perdida-sanguinea.jpg": {
+"sha256": "95cd20026edeb0496ba22b9516235c97e14131ee5af28c39a19d6ddb9d4f5637",
+"bytes": 516454
+},
+"normas/gpc-inmp-choque-hemorragico/norma.html": {
+"sha256": "1ecea3705b7204d15da834fdfbad08c5af89c05f304758b7832bfceb0b2be92b",
+"bytes": 63524
+},
+"normas/gpc-inmp-choque-hemorragico/secciones.json": {
+"sha256": "7aa594530fb0259ab49256992f3837752614c52099e98307382f5ffa565dc5c6",
+"bytes": 50248
+},
+"normas/gpc-inmp-colestasis/imagenes/fluxograma-colestasis-intrahepatica-embarazo.png": {
+"sha256": "353c06cba1295365b7cb6d0084affee6b31b414da2319676ac98b8ad05cf417a",
+"bytes": 313762
+},
+"normas/gpc-inmp-colestasis/norma.html": {
+"sha256": "cc4d99b939945fde469742d6ef17ff53012f4da3a1fa582ab63fc6f05ebf1dc9",
+"bytes": 47813
+},
+"normas/gpc-inmp-colestasis/secciones.json": {
+"sha256": "6b2f9dc1c0aaacec39c67c1c61222211d770d5c35af762c19d26af9d741ab2be",
+"bytes": 43514
+},
+"normas/gpc-inmp-corioamnionitis/imagenes/anexo-2-vias-transmision-corioamnionitis.png": {
+"sha256": "1eb02541825a3b541e8a04878bad7ad4d131fd41c4feaa018e7e37898dd9f122",
+"bytes": 1513101
+},
+"normas/gpc-inmp-corioamnionitis/imagenes/anexo-3-sludge-cervical.jpg": {
+"sha256": "a4aeccd16127ea4f62f72b7943742e2d8d98c8effca0572a63b4619eee6b7b11",
+"bytes": 262965
+},
+"normas/gpc-inmp-corioamnionitis/imagenes/anexo-3-timo-fetal.jpg": {
+"sha256": "aea88127d5c656355573dfa4f8423e1b82c3f09c842e29728a3e3b462bcb08bc",
+"bytes": 317901
+},
+"normas/gpc-inmp-corioamnionitis/imagenes/flujograma-fisiopatologia-infeccion-amniotica.png": {
+"sha256": "c9c1c48db75b13f1287e8e6fb0f287c24d32eff939d7a4a7e5f36216e77109ae",
+"bytes": 616462
+},
+"normas/gpc-inmp-corioamnionitis/imagenes/flujograma-manejo-infeccion-amniotica-gestante.png": {
+"sha256": "e99d40484192464cb3e455775cd45ad9f6f104ace74572feebf249fb61011bd5",
+"bytes": 927044
+},
+"normas/gpc-inmp-corioamnionitis/norma.html": {
+"sha256": "f896a4549331f6e3092aa2e3df50aa5915ea9661217a7b966825fb05a36446ed",
+"bytes": 47516
+},
+"normas/gpc-inmp-corioamnionitis/secciones.json": {
+"sha256": "93442d5816d4e8b4d1778650df4c44e501f67ab4917a1651e1854eed1084f65c",
+"bytes": 33205
+},
+"normas/gpc-inmp-diabetes/imagenes/fluxograma-diabetes-gestacion.png": {
+"sha256": "b91cae1fb41b6d6b9c5f3f4da12a36ce583ea60a70c0b2e2b391b895c6f0a526",
+"bytes": 800074
+},
+"normas/gpc-inmp-diabetes/norma.html": {
+"sha256": "179073a834e378df4513c170b28a38fdcf686a51fafac35869dc0c3651457213",
+"bytes": 48710
+},
+"normas/gpc-inmp-diabetes/secciones.json": {
+"sha256": "65012e49ed147604995ebdccd9a2889ded38be06aa88878679a3fb0ed0d1a561",
+"bytes": 42950
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-01-medicion-lcn-7-semanas.jpg": {
+"sha256": "e1dd7c740c25627a7ac8754f9b0e892e910076a63f815eea29b1e614ceb7bddb",
+"bytes": 48197
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-02-medicion-saco-gestacional-3-diametros.jpg": {
+"sha256": "e4633081627883007bdd18c9b22c5e84ca5c278364736eb6322096533b3f6819",
+"bytes": 105151
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-03-saco-gestacional-4-y-5-semanas.jpg": {
+"sha256": "b1d353cae4a402cd0dba6ee08247636da679ad8383b8f9d601c94d6f056d84eb",
+"bytes": 78441
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-04-vesicula-vitelina.jpg": {
+"sha256": "f0bdd2cad411067c4e62a1608b7f10ef2381ba5683bfc6cc2bea34b075913b91",
+"bytes": 66610
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-05-embrion-6-semanas.jpg": {
+"sha256": "66f60a3c28a63d39449868b7b2b2d2484dd32c52194bb90142de60022e308e6a",
+"bytes": 48352
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-06-embrion-7-semanas.jpg": {
+"sha256": "1fa82020cecb0925fa1e1bcdde3346ff0ee3761ea95effe06df8e2f763404638",
+"bytes": 60656
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-07-embrion-8-semanas.jpg": {
+"sha256": "964ff90d4fc18894a0c24e044fb801ab508eda4c175122047821180044b1c6bc",
+"bytes": 35553
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-08-embrion-9-semanas.jpg": {
+"sha256": "c593af0a6f798731f85744489fab35ac443b1ddfceaf11953f30d6db27f825d9",
+"bytes": 36287
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-09-embrion-10-semanas.jpg": {
+"sha256": "8914b7550a5a2f6494c80947dc809805926c8a8ba8d83fd46971b86d5d4a2c9c",
+"bytes": 54492
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-10-posicion-medicion-lcn-i-trimestre.jpg": {
+"sha256": "f2fb3e3e000fb4a7a6450ca1b73bd9e9441fb5b05b548310862926d808db704c",
+"bytes": 107796
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-11-medicion-cabeza-fetal-i-trimestre.jpg": {
+"sha256": "1a7a04c205f4e0fa3f66b293e76b9ef11f89e593b8a3b9165dffa51704109e43",
+"bytes": 71465
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-12-relacion-bs-bsob.jpg": {
+"sha256": "2e619c7eec4aa083518016440bac3c6b229b54b19caae91b7fd95ab7c146ba0c",
+"bytes": 54385
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-13-ojos-cristalinos-boca-hueso-nasal.jpg": {
+"sha256": "3ecf35791aadf7ea7f134f7534c53ad76603d8933a62ab1c7cda006941c662f0",
+"bytes": 96222
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-14-columna-vertebral-i-trimestre.jpg": {
+"sha256": "74e3b8e638c22816cb8fa3b20ed70ef2e0ec8774561259b3d5bbd9b97ad4a77c",
+"bytes": 109092
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-15-torax-i-trimestre.jpg": {
+"sha256": "e1484bf42e4ff09c0aabd1763bafb20ff9ad97099fb4b411ac9c52ce744915a3",
+"bytes": 49052
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-16-evaluacion-cardiaca-i-trimestre.jpg": {
+"sha256": "3220ac7bcf14e194ea7110b2455a8d265cdc49128223a39538193da4157204cc",
+"bytes": 91941
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-17-contenido-abdominal-i-trimestre.jpg": {
+"sha256": "5c66ade43a7a784ad989ae79689810e0751471aa124d9b46b9e6b442a56f5e17",
+"bytes": 82774
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-18-insercion-cordon-umbilical.jpg": {
+"sha256": "8eeb54c667f4fe23b422ccdb38a18136944b9e1bf66c1d25c6d56bbee0d50775",
+"bytes": 34721
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-19-extremidades-i-trimestre.jpg": {
+"sha256": "c8bd194550a5f96d781d71ad4fba0c622ff9dce0ad39717190fcc9cd455bedde",
+"bytes": 90304
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-20-arterias-umbilicales-region-paravesical.jpg": {
+"sha256": "98cf3658740227ddf46b79814d1e8c718de3de8a489eac4b6f872f629c71ac1f",
+"bytes": 78414
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-21-medicion-translucencia-nucal.jpg": {
+"sha256": "297d9cf0673c15d0bf21ba9a94087ac54d47005e679f5b552b12f8c4f090941e",
+"bytes": 49265
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-22-hueso-nasal.jpg": {
+"sha256": "78fd181189120aa8748f6be380d9c0bae6c8d3ec5b63a60c68fdbd7369bab8b8",
+"bytes": 49810
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-23-imagen-ductus-venoso.jpg": {
+"sha256": "3e33f2d33666d52a5cfc2232e47bb185f6fe07a73dcda07306aac99a625dafec",
+"bytes": 39987
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-24-onda-ductus-venoso-normal-anormal.jpg": {
+"sha256": "857f62695fb0efe873924c0a263e9d92b11dffa613ca53cc4213fb6b895e5149",
+"bytes": 51511
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-25-errores-medicion-ductus-venoso.jpg": {
+"sha256": "f42a8106f307acacd4edbfad1123c2de33ddbeba2de8520294e1b086404dcd2d",
+"bytes": 65493
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-26-cuatro-camaras-flujo-tricuspideo.jpg": {
+"sha256": "16c258161e8034a23b236e36335f836283003a183262da1f21092ab096e8ac8e",
+"bytes": 42494
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-27-flujo-tricuspideo-normal-anormal.jpg": {
+"sha256": "af0e3fb73fb2c1f90d9091f064b8dd6b00c77ac11bd8e91af4dd66452450f2c4",
+"bytes": 52090
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-28-imagen-errada-flujo-tricuspideo.jpg": {
+"sha256": "d2ffdf470777e16bd660410a361391dbbbf941a08b215b08e7263a7109c52692",
+"bytes": 30430
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-29-arteria-uterina-onda-flujo.jpg": {
+"sha256": "22afa73d8f3230e2f548c88a7733540966e36fabffe0d27a2abc206dc127c772",
+"bytes": 70637
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-30-posicion-medicion-presion-arterial-media.png": {
+"sha256": "3677eb3cce89a152b97b56c670efd6c29d41a6ca92ea61d3104f1389bbe3d266",
+"bytes": 259162
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-31-corte-transventricular-cabeza.jpg": {
+"sha256": "946fef4f96af194d58705e9f1fb54ff576877ae74229b85b5e960bec40ada636",
+"bytes": 53500
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-32-corte-transverso-abdomen.jpg": {
+"sha256": "c6afa930f7adf102e45ef9f373dda582b9310c3dd208a9ce74919a70e5e259d5",
+"bytes": 52375
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-33-vista-longitudinal-femur.jpg": {
+"sha256": "81f374ac4213e4816484242fd5651a19542ceb9c2525ed08aa9403a30d2f0104",
+"bytes": 38889
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-34-femur-diafisis-epifisis.jpg": {
+"sha256": "fbf57a3c59152b08c19715b9813515cd783b5eaec8f35d0581e6df92e4aa44e1",
+"bytes": 47836
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-35-vista-transcerebelar.jpg": {
+"sha256": "b464071f3e55bb23981885ebecbf1462535ab8046cac4f9676fa34648e45038d",
+"bytes": 60920
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-36-perfil-fetal.jpg": {
+"sha256": "3d60fdee8b639ce2902b9769e71b934cc9d7a00c58b3ac82ecfb0bc843b140a9",
+"bytes": 33579
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-37-orbitas-cristalinos.jpg": {
+"sha256": "d78cd2f33e2f0d7c6ffb6c6cca5b1ae6749a5b99f653a88a2351d47639bd4fa3",
+"bytes": 34323
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-38-corte-coronal-labios.jpg": {
+"sha256": "df009a16803a58dd3e4e24595001ecdbb087a94c403d3743e3a97cae2dc62b21",
+"bytes": 33839
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-39-columna-cervical-y-cuello.jpg": {
+"sha256": "a866085bb38a0a070041284ab463ca6cbe5e225e090b17efa8203db5cfc8f881",
+"bytes": 69285
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-40-torax-cuatro-camaras.jpg": {
+"sha256": "d409a5ab746bb3870aa46ac57769902b7e5db06a6dd237a87f7dc5c134b39684",
+"bytes": 51772
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-41-corte-sagital-hemitorax.jpg": {
+"sha256": "dbd528573121ae9ea94110f5dd3d71aff47d8c73a7a1e00be5835ca0d9e8b0f4",
+"bytes": 77417
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-42-situs-solitus.jpg": {
+"sha256": "faf45cde06564952c65ad438ba92a8439a8aa4556e57a05033b07e23e883c482",
+"bytes": 80952
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-43-cuatro-camaras-cardiacas.jpg": {
+"sha256": "4d539107f2b45bddbd21779eecdb6b475ef423fd3641bf3864295c4bdba6eee6",
+"bytes": 45156
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-44-corte-cinco-camaras.jpg": {
+"sha256": "6edc297ef1ab5ddfcb3595c2e2858f3cce0a89718cba3292b501d5c5ac1eaf5a",
+"bytes": 35743
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-45-tracto-salida-derecho.jpg": {
+"sha256": "9d1270caa171f91eed1013007230e1921d4921440f027df24f2dcb1e174c2a4f",
+"bytes": 41074
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-46-corte-tres-vasos.jpg": {
+"sha256": "cc8bff1f23701b596676694f5e3c358b31f4165c4414572f9a0f2a02e37e1a32",
+"bytes": 31161
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-47-tres-vasos-traquea-signo-v.jpg": {
+"sha256": "2991b3f1bd4f1f383215f513e82af21f1de32c6f43085b9c380d80182b861bc2",
+"bytes": 80017
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-48-arteria-subclavia-derecha.jpg": {
+"sha256": "eb3b1d229e6713edf01d1229e01e9224fd22d35a2522a2fbffdd5908addefd5a",
+"bytes": 40578
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-49-septo-interventricular.jpg": {
+"sha256": "41d079b73c1935c4395d217b3af83ea78dd0289bbb76a13c8462ad6d0830bae3",
+"bytes": 76234
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-50-insercion-cordon-abdomen.jpg": {
+"sha256": "7a982eabfe56b2748c6943ed647368d8cb6ee5baf7d33287ec89631fc82ae3d3",
+"bytes": 63752
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-51-corte-transverso-rinones.jpg": {
+"sha256": "e12b0167c436bd7d847c553a06f1cb5d0e795b3627446f51259495bf507fa6d0",
+"bytes": 32207
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-52-vejiga-arterias-umbilicales.jpg": {
+"sha256": "4701a107f31079489cbc79935cdaa90875ef1dc93f9713281277aebd0242c1cc",
+"bytes": 39819
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-53-corte-sagital-columna.jpg": {
+"sha256": "867469255319b4f4aed8124fb51d03e9df12e7c8b884c1a493aacac90c1e1fc5",
+"bytes": 51119
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-54-vertebra-lumbar-transversa.jpg": {
+"sha256": "8b5badf0361038fc859624a34224907ebd0e33fbdb3d1da5bd25a42fde2bd944",
+"bytes": 40439
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-55-extremidad-inferior-femur.jpg": {
+"sha256": "90da5f80878945fd2e87df1453c816b4602ccac171d164121e8ecfa73c513710",
+"bytes": 81249
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-56-extremidad-superior.jpg": {
+"sha256": "38184668fcb10de23ac40cb68dd72205af14bcbd2484eb3cf5719839154eb44f",
+"bytes": 52177
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-57-genitales-externos.jpg": {
+"sha256": "08fd522d969952801639465001fce0da9744422c32a11a94050ea97a18b31ea4",
+"bytes": 82936
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-58-placenta-borde-inferior-oci.jpg": {
+"sha256": "dda88fb901e38226c726627701efc55a9b2e21349d474b65369222dc27562ec7",
+"bytes": 48579
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-59-insercion-velamentosa-cordon.jpg": {
+"sha256": "e83f74e0646ba9713d0e1b7ac1e6fe5bab9bda32069bea2b0a6ff799d07e0e4c",
+"bytes": 65632
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-60-cervicometria-cervix-corto.jpg": {
+"sha256": "6288e4b4da0ef7c2237c8d3af55d2bb4222365447cc943f404292ca6343c4744",
+"bytes": 63322
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-61-anatomia-tercer-trimestre.jpg": {
+"sha256": "9dd9691b07af918282524a83cd100f5279ad850e5b5d6caa4dbd35a182bcf63c",
+"bytes": 191221
+},
+"normas/gpc-inmp-ecografia/imagenes/fig-62-grado-placentario-iii-grannum.jpg": {
+"sha256": "7cd2b120356a0b21cd19e88ad7faf94a049c0336e9a836f6afe7a3a776314946",
+"bytes": 271079
+},
+"normas/gpc-inmp-ecografia/imagenes/piramide-invertida-control-materno-fetal.png": {
+"sha256": "6b791fa659c09b5e87933813c88c9fb7149ead1703d2cf97bc92f9937c2fb7ac",
+"bytes": 1214868
+},
+"normas/gpc-inmp-ecografia/norma.html": {
+"sha256": "4172581f5be8c72780944cc95e9b5cd0951f3dc7303b070eff2155aad9dd8be3",
+"bytes": 105873
+},
+"normas/gpc-inmp-ecografia/secciones.json": {
+"sha256": "b13f54be1f5307de0cf08cdc4788fdc72c2be6cabd7b89f65d1fc56a02963d1a",
+"bytes": 76427
+},
+"normas/gpc-inmp-embarazo-multiple/imagenes/eco-dicorial-antes-11-semanas.jpg": {
+"sha256": "df10718fe32cdee76174ca428620d28de0d9269b0210883f4a3f5f105e8aa09c",
+"bytes": 144531
+},
+"normas/gpc-inmp-embarazo-multiple/imagenes/eco-dicorial-signo-lambda.jpg": {
+"sha256": "0b844e4c548074943d3e12d49fbe66e89b65696c621560d6cbd60bfb49a48dd0",
+"bytes": 94237
+},
+"normas/gpc-inmp-embarazo-multiple/imagenes/eco-monoamniotico-doppler-enredo-cordon.jpg": {
+"sha256": "3a58bc7cb8b1970111918c31bfecc9f27bf29c6caa401bab8ae76fd4bf705919",
+"bytes": 125350
+},
+"normas/gpc-inmp-embarazo-multiple/imagenes/eco-monocorial-diamniotico-antes-11-semanas.jpg": {
+"sha256": "f14beeb2f4ebc8a2180f40220902a32123a39ec578d0787043d49d077a87f334",
+"bytes": 65717
+},
+"normas/gpc-inmp-embarazo-multiple/imagenes/eco-monocorial-signo-t.jpg": {
+"sha256": "2b067b1928408e379808ddeff5bd4bbb4c492270de51b1c5e0c7ce49f343f121",
+"bytes": 69090
+},
+"normas/gpc-inmp-embarazo-multiple/imagenes/fluxograma-ecografia-bicoriales-sin-complicaciones.png": {
+"sha256": "785f80025ed2225a2067be8579e7ac0716c8d0dbce4a8ebe0f67adb793a0c7ac",
+"bytes": 126512
+},
+"normas/gpc-inmp-embarazo-multiple/imagenes/fluxograma-ecografia-monocoriales-sin-complicaciones.png": {
+"sha256": "3e6c3a414fc1a8a8ca0d038cd3b01e5e3b2ba985eadedb276962fc2bcfc7da93",
+"bytes": 175567
+},
+"normas/gpc-inmp-embarazo-multiple/imagenes/rciu-selectivo-doppler-tipos-1-2-3.jpg": {
+"sha256": "4109f82d33a8080590a86b02de58896c5ca89c9daf6ad36315a3469b999995d5",
+"bytes": 208664
+},
+"normas/gpc-inmp-embarazo-multiple/norma.html": {
+"sha256": "06cde0b274d5282b9e4e68f944c5f0b607426390e6b83e88f4cebc7ce131b748",
+"bytes": 83372
+},
+"normas/gpc-inmp-embarazo-multiple/secciones.json": {
+"sha256": "0703a84fd626f02bedfa9ff3045fe7d5d2d2b48d501d7edf349188961684f300",
+"bytes": 71414
+},
+"normas/gpc-inmp-endometritis/imagenes/flujograma-endometritis-puerperal.png": {
+"sha256": "36420d6395c9795c14929537124b82ea904bb22a174e3aba670cfeedb2268162",
+"bytes": 1283153
+},
+"normas/gpc-inmp-endometritis/norma.html": {
+"sha256": "f0dbb47010628ff770390320a6b4a5ffb9b207e89ae500cd119d2e87eaed8206",
+"bytes": 38679
+},
+"normas/gpc-inmp-endometritis/secciones.json": {
+"sha256": "c205960144a401280ecbae19d4505b0255ff9c69789e802ca0da82bfed0d8c20",
+"bytes": 28521
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/b-lynch-cara-anterior.jpg": {
+"sha256": "661405ab83e86828ba1fa8ae299f770e9d210dc4db67d68152a4644871e45586",
+"bytes": 109829
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/b-lynch-cara-posterior.jpg": {
+"sha256": "1408cd877f71c1acac8b80885b04286f566abe714d2762a7df3dab033edab5de",
+"bytes": 91714
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/b-lynch-esquema.png": {
+"sha256": "d554503461e811f12026675903db3ecd28eb6dba8dfe57041ff6f41c1483d4ae",
+"bytes": 478948
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/compresion-bimanual.jpg": {
+"sha256": "3c8b702ccf4c640a8da7da48564dca30a9444d20f9ab1cca0e4fbc65b69a79c8",
+"bytes": 257582
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/compresion-uterina-externa.jpg": {
+"sha256": "d35a327f42a5a193262fbd610d477a10b5e5067a910a487cec63e8fa110f0584",
+"bytes": 248768
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/flujograma-atonia-uterina.png": {
+"sha256": "205e16d7fa47f2379f9c7c79970f843e0908d4fbc6d351059919fb3722e6f0e8",
+"bytes": 633129
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/flujograma-hemorragia-postparto.png": {
+"sha256": "9fc5d51b021c9b6549ae4ce5731537e2b35106f4355778c822c9c3529d014da3",
+"bytes": 1003191
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/laceracion-canal-parto.png": {
+"sha256": "580992937058557ed0fa5f14474ca6a7ad84250976e8cab66f1e02ff8ed994e3",
+"bytes": 192995
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/recursos-calculo-perdida-sanguinea.jpg": {
+"sha256": "e5ce6934ddc7e9d762e7b414a83f4da02e76278eba362e51a3c0b9848dbbe645",
+"bytes": 522092
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/reposicion-manual-inversion-uterina.png": {
+"sha256": "f68a3f70cdaad11a8b6026c48b877080b8ced36124f43ddf8a60406af5b9aa2c",
+"bytes": 363110
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/revision-manual-cavidad-uterina.png": {
+"sha256": "55580b55f27de18bf416f2fa31ad7329e3254292853e696648c162ed4e588753",
+"bytes": 455034
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/ubicacion-equipo-clave-roja.png": {
+"sha256": "cac8b30bfdbc89a99c489bdbc8c00605b84d1a6f4bac0988e9db151bbf8a1802",
+"bytes": 1637793
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/zea-figura-1.png": {
+"sha256": "34340ac57f250faf9785ed6a2af685f052dc2d1e081d5da265be410ea5b048f7",
+"bytes": 95178
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/zea-figura-2.png": {
+"sha256": "0933d17ac12bd0da65060f3691ed7248068480769454664fea89899c58bcfce9",
+"bytes": 137992
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/zea-figura-3.png": {
+"sha256": "6653f9579d815f7f6f63a23d53690e40ffddd4602f999e92e1e66f136c83d9f7",
+"bytes": 131224
+},
+"normas/gpc-inmp-hemorragia-postparto/imagenes/zea-figura-4.png": {
+"sha256": "55456d422da8b4bf4e3abab660f0e30666c2484f68ec1dd382be71c14560e289",
+"bytes": 96252
+},
+"normas/gpc-inmp-hemorragia-postparto/norma.html": {
+"sha256": "5c30b63537776319e92777b26347bae7c431e640613fc87740ba30ea4d6d1652",
+"bytes": 79605
+},
+"normas/gpc-inmp-hemorragia-postparto/secciones.json": {
+"sha256": "51c793dc5a31cdd5da46089a6eb666ffc791aef989d68125147665490108f96d",
+"bytes": 58079
+},
+"normas/gpc-inmp-hiperemesis/imagenes/anexo-03-algoritmo-acog-nauseas-vomitos-embarazo.png": {
+"sha256": "47eedcdcd44e759d2ea66d3e8982b20d93f2120e5d83a028ac265b97ef328433",
+"bytes": 1849756
+},
+"normas/gpc-inmp-hiperemesis/imagenes/anexo-04-algoritmo-escalones-diagnostico-terapeuticos.png": {
+"sha256": "91dddc2e1e393318a2efed9a8bc351e960b16e3fef431c079d90367631cb11dd",
+"bytes": 1295217
+},
+"normas/gpc-inmp-hiperemesis/imagenes/flujograma-hiperemesis-gravidica.png": {
+"sha256": "ba9583b7b26cce85983d23d61db4ed9d58d2a0d44711388c787416f7616f38c5",
+"bytes": 1088213
+},
+"normas/gpc-inmp-hiperemesis/norma.html": {
+"sha256": "12de2512189cfef648fdc69923e0b8187aa25bb0cec6ba5d06dcaa6c1d3c70db",
+"bytes": 31069
+},
+"normas/gpc-inmp-hiperemesis/secciones.json": {
+"sha256": "053b6acc83fdc52e04498c5b0f256388c3b98623e6589744c587497eee3a1580",
+"bytes": 21794
+},
+"normas/gpc-inmp-incompetencia-cervical/imagenes/anexo-3-consentimiento-informado-p1.png": {
+"sha256": "5b8a1a5a91f6d2fc2b3a6c92b7221538103e3b7b753ce501c120a5eac103d97c",
+"bytes": 581979
+},
+"normas/gpc-inmp-incompetencia-cervical/imagenes/anexo-3-consentimiento-informado-p2.png": {
+"sha256": "81174cd7b5da3e60206e1423bf149e13ba53f051b6bb17f8ac99460266c5fb47",
+"bytes": 347875
+},
+"normas/gpc-inmp-incompetencia-cervical/imagenes/evaluacion-ecografica-cervical.png": {
+"sha256": "2381ac0dcaba7d23df83f34047e34aedbdb5ae505eeffd2a980bc627e0c1e68f",
+"bytes": 197721
+},
+"normas/gpc-inmp-incompetencia-cervical/imagenes/flujograma-seleccion-cerclaje-antecedentes.png": {
+"sha256": "b28e02933a0dde9253a196750a3154d7dfd3b7b1f2d5732f3c7798650c164913",
+"bytes": 589044
+},
+"normas/gpc-inmp-incompetencia-cervical/imagenes/flujograma-seleccion-cerclaje-emergencia.png": {
+"sha256": "c6416eb87d5b0e29a469e7b9e413a5bf58bc132237ac9a56464dce1d03272e8d",
+"bytes": 533883
+},
+"normas/gpc-inmp-incompetencia-cervical/norma.html": {
+"sha256": "56e737dad6f5cb8b5bef0974780cea43b677321259cf29fda87030a1c887e9e4",
+"bytes": 31533
+},
+"normas/gpc-inmp-incompetencia-cervical/secciones.json": {
+"sha256": "2988aae76112cd0024b5e93672c79dd4a219e1f761a9502f1d3b976efcfdfb26",
+"bytes": 23518
+},
+"normas/gpc-inmp-itu-blee/imagenes/algoritmo-manejo-itu-blee-gestantes.png": {
+"sha256": "825ecf5907627f07c42e8ea986c74f57df3380fbb272d71e9b7f77964fb75f11",
+"bytes": 87372
+},
+"normas/gpc-inmp-itu-blee/norma.html": {
+"sha256": "725a1c62275bb0c623b7669db3b0666aff560fa540c0878b49f436362c8e27b4",
+"bytes": 29943
+},
+"normas/gpc-inmp-itu-blee/secciones.json": {
+"sha256": "537de618743149f29ab4676d99eb9ea33797cc4542422ba4fe06f16eef3b7db7",
+"bytes": 25863
+},
+"normas/gpc-inmp-itu/imagenes/figura-1-protocolo-manejo-ba-embarazo.png": {
+"sha256": "c85b6ddb6a6e2bd52e1f92cf184d609399d7d71563a232189a69d2c76158293c",
+"bytes": 601630
+},
+"normas/gpc-inmp-itu/imagenes/flujograma-bacteriuria-asintomatica.png": {
+"sha256": "a9ce5fccd2c26d6de5d84383d56d8b03d248e0908b7a56d16e43cf003cf9d3bb",
+"bytes": 512117
+},
+"normas/gpc-inmp-itu/imagenes/flujograma-cistitis.png": {
+"sha256": "2629aa460da289d0f7151393ec6d62a70fd58d6a1de968cf242d7645bb6ee0fa",
+"bytes": 548148
+},
+"normas/gpc-inmp-itu/imagenes/flujograma-pielonefritis-aguda.png": {
+"sha256": "2172ac0acc1e05f2df7741bbb4f9361801c44a58a1d8f3e9e7ab441f2e5e6725",
+"bytes": 838664
+},
+"normas/gpc-inmp-itu/norma.html": {
+"sha256": "04c9b0439166b6caa2632f7a9c65813278984380dd50afe7034ad5227fc647ca",
+"bytes": 37952
+},
+"normas/gpc-inmp-itu/secciones.json": {
+"sha256": "d3c061effd156773b05cb0e4912386fad5ca7b2d0617242e6c282887eb39506e",
+"bytes": 30873
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-1-sutura-b-lynch-cara-anterior.png": {
+"sha256": "5f70c434393da773cdbdaffe21fabd63841e430bea99cfebb0d25764a17087ff",
+"bytes": 121007
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-10-ligadura-arterias-ovaricas.png": {
+"sha256": "d807d19fa90a962b86842d0041ece09d1a4c302e83a03a1031728c2976512cba",
+"bytes": 190933
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-11-ligadura-arterias-uterinas-esquema.png": {
+"sha256": "63a62369852544e7ba05a138c1400aca79f10f93270b44148b06ccf60286d286",
+"bytes": 36246
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-12-ligadura-arterias-uterinas-fotos.jpg": {
+"sha256": "79ba53b15205ee41974f95c2c0a737a83b5e7a8f45e9a3dca232ce6c75ba3426",
+"bytes": 118454
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-13-ligadura-arterias-ovaricas.png": {
+"sha256": "6447bda953522a6516c1923d320f1bb74cba757b9739204b962ee647c7232f48",
+"bytes": 284331
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-14-ligadura-arteria-sampson.png": {
+"sha256": "3c64e6e488e9d5b0ee8106c695b4fb802ce17a0cddc9ffbc50205385fd76d7ed",
+"bytes": 273553
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-2-sutura-b-lynch-cara-posterior-histerorrafia.png": {
+"sha256": "e56738b1bf9e0ed47996cc738885d1e99448532d17a08f2c7059b580c1087152",
+"bytes": 97446
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-3-sutura-hayman-vista-anterior.png": {
+"sha256": "fd8536797c2e18f236f037d15f78d22a3545f3a6cde902f14ac300ae7c33ce76",
+"bytes": 132565
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-4-sutura-ho-cho-cara-anterior.png": {
+"sha256": "7f928482de943a40a1e43b1d4956d7a46e96e41a108a2d636ff1845699130145",
+"bytes": 93995
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-5-exteriorizacion-flexion-utero.jpg": {
+"sha256": "3173ce391fa37c98b2d81af67ca0a7a92a72b6760cd10f99ba244b7bddedcb41",
+"bytes": 75358
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-6-sitio-anatomico-arteria-uterina-cara-posterior.png": {
+"sha256": "b1653670c370bf9be6b1cfdeae46f30510b378de0b281426bf3ebdd36aa6ef25",
+"bytes": 147036
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-7-punto-transfictivo.jpg": {
+"sha256": "e8e60d41d23fd73fbf583841b857bbcfb6f1d26ac70c6ab203008f1e18a5ef7d",
+"bytes": 93844
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-8-ligadura-paquete-vascular-uterino-posadas.jpg": {
+"sha256": "93bf78ca77f1cda55a603033920995e35975d7f00bfe3a2cb4957939e2a47fec",
+"bytes": 146030
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/imagenes/figura-9-ligadura-arteria-tubarica-interna.jpg": {
+"sha256": "f561ac79214125e8f791e5d5a6c7370e03505761e59991094c77d958fa7262b5",
+"bytes": 108389
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/norma.html": {
+"sha256": "5a853709e0a4887b0a604453becfa00fc3d6a092000d461b945ebdd0f2ee52cf",
+"bytes": 37408
+},
+"normas/gpc-inmp-manejo-quirurgico-hpp/secciones.json": {
+"sha256": "a2726555a34aa8940210832a04cab5e8ca279c7ce1810ad5f592233ee385d4db",
+"bytes": 28754
+},
+"normas/gpc-inmp-placenta-acreta/imagenes/fig1-diseccion-exteriorizacion-in-situ.jpg": {
+"sha256": "4f9e4916de35fc9409a77af1f6aaaa18755a6a3bd55a15771f8c904fbaa02fe5",
+"bytes": 257597
+},
+"normas/gpc-inmp-placenta-acreta/imagenes/fig2-histerotomia-fundica.jpg": {
+"sha256": "8b7c8ff3352b3bb40d5fabb97f41a04264459831150a3c3622cb9737bb744f76",
+"bytes": 122399
+},
+"normas/gpc-inmp-placenta-acreta/imagenes/fig3-histerectomia.jpg": {
+"sha256": "3d43249b197549c5fa9f7706b0d739895e5cd755894fe64f1ec02230bfcd500b",
+"bytes": 71385
+},
+"normas/gpc-inmp-placenta-acreta/imagenes/flujograma-espectro-placenta-acreta.png": {
+"sha256": "341904aecea07d4f3016e951f3e99ab937ff86139f2c813ba43156c557adda38",
+"bytes": 286142
+},
+"normas/gpc-inmp-placenta-acreta/norma.html": {
+"sha256": "9fdfd5ccc6479da177b4738b40cb64e71263d134e42ed12ffc4d912d9979b5fd",
+"bytes": 33783
+},
+"normas/gpc-inmp-placenta-acreta/secciones.json": {
+"sha256": "35f48b9b92a13a83b120365187f8c046a762c817a59bcd11e35608dbf1c2482f",
+"bytes": 29083
+},
+"normas/gpc-inmp-placenta-previa/imagenes/clasificacion-placenta-previa-completa-parcial-marginal-baja.jpg": {
+"sha256": "f02bf269b5aaf064891f69418a840d480755e2bf4d034390f27a82641efe9319",
+"bytes": 136442
+},
+"normas/gpc-inmp-placenta-previa/imagenes/fluxograma-placenta-previa.png": {
+"sha256": "74804980b3afdf9be7fc14f105f5642babdc366bd0690b588d8b2b5ce46e55ab",
+"bytes": 359242
+},
+"normas/gpc-inmp-placenta-previa/norma.html": {
+"sha256": "544bb2cb952dfa7852978bf5289a987007a2e89b7d35924136ca8b6d4aa8ef20",
+"bytes": 16146
+},
+"normas/gpc-inmp-placenta-previa/secciones.json": {
+"sha256": "18ed525597a65ae35317d27c6655465dfe717e174b2be7c75579365dd7de01f6",
+"bytes": 14170
+},
+"normas/gpc-inmp-prenatal-adolescentes/imagenes/fluxograma-control-prenatal-adolescente.png": {
+"sha256": "ca04dfc5f8f3f973a53c6d7be7b4fcc3ed1039943d20849dbb9b8f8ad977c820",
+"bytes": 247701
+},
+"normas/gpc-inmp-prenatal-adolescentes/norma.html": {
+"sha256": "c4d4accb3d02aa7c9eb670f3b53cbb295f53ed298943b1a80dad6773416125ba",
+"bytes": 19505
+},
+"normas/gpc-inmp-prenatal-adolescentes/secciones.json": {
+"sha256": "a73e59eae24bef4bd41df1caeb13259d40c6a0c61d21228fda019474c7ae5ed6",
+"bytes": 16889
+},
+"normas/gpc-inmp-rpm/imagenes/flujograma-ruptura-prematura-membranas.png": {
+"sha256": "5a2eee087bf1162eecc92792fc8680756fa136ac5d262f6a5d0ba8351ca3bf8f",
+"bytes": 329000
+},
+"normas/gpc-inmp-rpm/norma.html": {
+"sha256": "1f754ed24d60fb350cef271252d32135308cb5f4653d4f7e9c88f4348769b6ba",
+"bytes": 27312
+},
+"normas/gpc-inmp-rpm/secciones.json": {
+"sha256": "82cd0289d0811800f58ac755e37956e42e2ce7d3e84678e34b8a02e02eb605e7",
+"bytes": 23393
+},
+"normas/gpc-inmp-sepsis/imagenes/figura-1-definicion-operacional-sepsis.png": {
+"sha256": "7c520ff249f53cc1989b5856ae80b7f50dceef46ec724fd151278c33923de7ef",
+"bytes": 343146
+},
+"normas/gpc-inmp-sepsis/imagenes/figura-1-recomendaciones-inicio-antibioticos.png": {
+"sha256": "c57b6e8848cba05c17f3f6812451f8578a0687b7a9db9087f2f9f827b8bb6011",
+"bytes": 748489
+},
+"normas/gpc-inmp-sepsis/imagenes/figura-1-repercusiones-hipoxemia-acidemia-fetal.png": {
+"sha256": "dd98ed6980d001f34d4ecd4027f5a0cc2e6e94394054ba0018183edfb2b4a54f",
+"bytes": 172921
+},
+"normas/gpc-inmp-sepsis/imagenes/flujograma-manejo-hemodinamico-sepsis-shock-septico.png": {
+"sha256": "d28d92ca27a3c13cc4fec8687dbce66e053af78e2dd246965d0568157b9b4de1",
+"bytes": 372433
+},
+"normas/gpc-inmp-sepsis/imagenes/grafico-1-patologias-asociadas-sepsis-inmp-2017.png": {
+"sha256": "5236335271fdcef59b591f54fdf1295dbb86bf9444cbe9dfd604612f34f00168",
+"bytes": 182598
+},
+"normas/gpc-inmp-sepsis/norma.html": {
+"sha256": "77e59345abfbca13054d52ce1ab359eab1828d1f9927b811f1e91b6e851b97b1",
+"bytes": 51742
+},
+"normas/gpc-inmp-sepsis/secciones.json": {
+"sha256": "9aca506f454c6a85ff2fe2439c5e62ee32274a4ee27378590e812e821957787d",
+"bytes": 41849
+},
+"normas/gpc-inmp-trastornos-hipertensivos/imagenes/anexo5-indice-de-briones.png": {
+"sha256": "e31aaa6fcfd45611a977146b84c1070db12fddea2f77b11734fd7381c6c9f49d",
+"bytes": 70644
+},
+"normas/gpc-inmp-trastornos-hipertensivos/imagenes/anexo6-tromboprofilaxis-postnatal.png": {
+"sha256": "d1a3b5f9c446d18e9243e36a993c58b98dbf9076549f510cfd34b180cefa0a91",
+"bytes": 298382
+},
+"normas/gpc-inmp-trastornos-hipertensivos/imagenes/flujograma-manejo-preeclampsia-severa.png": {
+"sha256": "bfc8c042afa5eb818e965225dca809cfadcdb2f72ff2cabdb1c87a4ce5198040",
+"bytes": 334877
+},
+"normas/gpc-inmp-trastornos-hipertensivos/norma.html": {
+"sha256": "5403dbb99c0ad68017fe31264edf495f319f8afe56aaaa9a10d003d0df25e24e",
+"bytes": 97864
+},
+"normas/gpc-inmp-trastornos-hipertensivos/secciones.json": {
+"sha256": "5a23cb20865af41f23fc1feb51d42deffb1ed1f1390a7e575a835eb2661184a5",
+"bytes": 82990
+},
+"normas/gpc-minsa-hemorragia-intraparto-postparto/norma.html": {
+"sha256": "4487bf0d5bddb2352f0b362580133cb87db88c1f7113fdf0572b7da514e1757d",
+"bytes": 17490
+},
+"normas/gpc-minsa-hemorragia-intraparto-postparto/secciones.json": {
+"sha256": "d13dc2044ea3583a0e8f11f6fbd4a9eaa539b7efcdf6a578bc683f46dc666232",
+"bytes": 14836
+},
+"normas/gpc-minsa-sepsis/norma.html": {
+"sha256": "91f24a46d0ebf810bbda3b772bd31933ed02036ae96ec6d13206561808260ca9",
+"bytes": 8499
+},
+"normas/gpc-minsa-sepsis/secciones.json": {
+"sha256": "104cec07146ca025488715bf037242e816fb65b992bcca02d3fc079bda0dc703",
+"bytes": 7362
+},
+"normas/gpc-minsa-shock-hipovolemico/norma.html": {
+"sha256": "b3d1a28f0d9028f60064f804b484c1199d7ee526b574981d911ecadc06bd0896",
+"bytes": 10129
+},
+"normas/gpc-minsa-shock-hipovolemico/secciones.json": {
+"sha256": "28a27d08419f2dfd951486b19cf62776e4a91b84f734ac7a48663fff3bde7307",
+"bytes": 8655
+},
+"normas/gpc-minsa-trastornos-hipertensivos/norma.html": {
+"sha256": "51d4a3d09685e4db2f90012a4696514e32f66f3585c59c6e480ceb73bece6520",
+"bytes": 18160
+},
+"normas/gpc-minsa-trastornos-hipertensivos/secciones.json": {
+"sha256": "af91c2227c970378cf548effb31456dfff77e27538a8f1edd5e0ff0d7a476966",
+"bytes": 15629
+},
+"normas/manual-consejeria-ssr/imagenes/modelo-5-pasos-consejeria.png": {
+"sha256": "3a1035026b0902a50cf2d086f8e3ee6a62851d8901529df12cda09168c0d535f",
+"bytes": 253795
+},
+"normas/manual-consejeria-ssr/norma.html": {
+"sha256": "09b548da29f28cd044f657f216b5bdf39e898d367ad727c54b0414ae4d38bb69",
+"bytes": 168379
+},
+"normas/manual-consejeria-ssr/secciones.json": {
+"sha256": "7b3c04f0e4f706dee4e4eef7efd96cb815a412165ea75ae5f9a824b07a663417",
+"bytes": 156805
+},
+"normas/nts-029-auditoria-calidad/norma.html": {
+"sha256": "8b902c99b7725cb6a4ad44f7cb54c8762bff855cc1907cff193268f228b4c532",
+"bytes": 91490
+},
+"normas/nts-029-auditoria-calidad/secciones.json": {
+"sha256": "88120db9e628ea970597970f1b86a25866478bd2ab5ee27c385fc22c237002f7",
+"bytes": 85435
+},
+"normas/nts-105-salud-materna/imagenes/anexo-03-hcmp-aborto.png": {
+"sha256": "9afbd0d3619b8fe96d200ccb0656699b99e684bd81a1a0983c06ad490ca30ab6",
+"bytes": 988182
+},
+"normas/nts-105-salud-materna/imagenes/anexo-03-hcmp-atenciones-prenatales.png": {
+"sha256": "3578efc86caf2903176a03032efce536e953052b9deadf90cdddf6207ff248b7",
+"bytes": 835717
+},
+"normas/nts-105-salud-materna/imagenes/anexo-03-hcmp-epicrisis-codigos.png": {
+"sha256": "5087571f45b31476bf5b4d633cbca9763f33eeb0d448e2453c4846472cbfef09",
+"bytes": 1155136
+},
+"normas/nts-105-salud-materna/imagenes/anexo-03-hcmp-filiacion-antecedentes.png": {
+"sha256": "1a38b57554a9c0a8c1dbb9bdf91f1d87311b3e0908bc59ebbf7285f52eb201e0",
+"bytes": 878839
+},
+"normas/nts-105-salud-materna/imagenes/anexo-03-hcmp-parto-recien-nacido-puerperio.png": {
+"sha256": "f015b0ce3dd1cfc85a08750a00991ad9fca26e4d285f214c2e12cd638045d565",
+"bytes": 936704
+},
+"normas/nts-105-salud-materna/imagenes/anexo-04-fluxograma-atencion-gestante.png": {
+"sha256": "dc9cd1a15aa4031dd788b2b35e8b949966ffd3b3ba35bab725a4fb1eae042244",
+"bytes": 692047
+},
+"normas/nts-105-salud-materna/imagenes/anexo-05-plan-de-parto.png": {
+"sha256": "afc4b5e5d7a20f9a4c2d3b3de403c42bbd670bae15534561b8497430e021ae9e",
+"bytes": 901564
+},
+"normas/nts-105-salud-materna/imagenes/anexo-06-reporte-mensual-1.png": {
+"sha256": "f9978e4342f16e168b4429891c1592391bcadffca27b162b2b0467c6342d0cca",
+"bytes": 917141
+},
+"normas/nts-105-salud-materna/imagenes/anexo-06-reporte-mensual-2.png": {
+"sha256": "7e7d0a560114e9ffcf90f776a0c4ac9a961220743093d7569ee6648bd53df36d",
+"bytes": 767144
+},
+"normas/nts-105-salud-materna/imagenes/anexo-07-libro-seguimiento-gestante-puerpera.jpg": {
+"sha256": "62712d70dfbd61541b84f25041ea3a270fa6d74e58a13598a9e26cdae0a25084",
+"bytes": 744263
+},
+"normas/nts-105-salud-materna/imagenes/anexo-08-libro-registro-atencion-parto.jpg": {
+"sha256": "98aa077d0f4b174064ac5a6ebd3f0e012394263b2917c0b9a098c5586bd8d80f",
+"bytes": 618744
+},
+"normas/nts-105-salud-materna/imagenes/anexo-09-visita-domiciliaria-hc-general.png": {
+"sha256": "f521acccd4e5f4742901c673f3904454472d2dea2b366918ca7b5cb496bdb30a",
+"bytes": 359855
+},
+"normas/nts-105-salud-materna/imagenes/anexo-09-visita-domiciliaria-hcmp.png": {
+"sha256": "65804ab0d5f71c3ef0d26a5466ad97b00f784e7e2ed5e5d9f40ef5bf78a899bd",
+"bytes": 891632
+},
+"normas/nts-105-salud-materna/imagenes/anexo-10-flujo-proceso-informacion.png": {
+"sha256": "24c579d5a9a8037d41c39d15190ac915fcd73f6c5a94e69fd59ddec04cd1d259",
+"bytes": 382753
+},
+"normas/nts-105-salud-materna/norma.html": {
+"sha256": "0a7dc7eb57c13f64f9e8841c0bdea250500936e18cd9e84d673d0c3dffc133bb",
+"bytes": 167810
+},
+"normas/nts-105-salud-materna/secciones.json": {
+"sha256": "519fc1e1b0c79f39d87accbee8fe852b935576e41889039a0a78816c77cbd5e4",
+"bytes": 143146
+},
+"normas/nts-115-vigilancia-vih-its/imagenes/anexo-02-ficha-notificacion-vih-sida.png": {
+"sha256": "d214bc6a9544e3d75cad1926c03bef02de1ebd8ec1d220db7cca6a1f3185a218",
+"bytes": 2310867
+},
+"normas/nts-115-vigilancia-vih-its/imagenes/anexo-04-registro-semanal-its.png": {
+"sha256": "494b2d1c97eac1071fa74df15238083b5994de2ab5c275ba3167e88659f6d4f7",
+"bytes": 1095076
+},
+"normas/nts-115-vigilancia-vih-its/imagenes/anexo-06-ficha-investigacion-gestante-nino-expuesto.png": {
+"sha256": "34abf661100f45247ec78fd4541c00646e66293a8d88a300894956e040f85a0a",
+"bytes": 2697576
+},
+"normas/nts-115-vigilancia-vih-its/imagenes/anexo-08-ficha-investigacion-sifilis-gonorrea.png": {
+"sha256": "20d9ab63a7ee4f681cce5e811ade5a6c1f411e5dfb95b663d93f1fe698a6f774",
+"bytes": 1927124
+},
+"normas/nts-115-vigilancia-vih-its/imagenes/anexo-10-flujograma-notificacion-vih.png": {
+"sha256": "b3ae017422125dc07ed6b5f6539f4b73b3fded47ec91cdf96dbb9928805f4db8",
+"bytes": 874591
+},
+"normas/nts-115-vigilancia-vih-its/imagenes/anexo-11-flujograma-stmn-vih.png": {
+"sha256": "5f0de2ef5d9494791594971bd8853ea9391711c60d95ee8278f44962da674c32",
+"bytes": 1137753
+},
+"normas/nts-115-vigilancia-vih-its/imagenes/anexo-12-formulario-busqueda-activa.png": {
+"sha256": "406d11114917cc6f6fbbaf143ed91ae10d3ed85c021cb77dcf5efa1123f8238c",
+"bytes": 963029
+},
+"normas/nts-115-vigilancia-vih-its/imagenes/anexo-13-eventos-notificables-vih.png": {
+"sha256": "d45a38c003659f268429f961fdbea539967da1c2b41f2fe15416a37ee2da57f9",
+"bytes": 986492
+},
+"normas/nts-115-vigilancia-vih-its/norma.html": {
+"sha256": "56b3dad4f2b6543b885ab7ec992a29cded461c3df3017ba1729459b18ca2dafa",
+"bytes": 110802
+},
+"normas/nts-115-vigilancia-vih-its/secciones.json": {
+"sha256": "d219e4736141752c20f5dba085476976423adbf7900d522b367dff49edd4409b",
+"bytes": 93769
+},
+"normas/nts-121-parto-vertical/imagenes/anexo1-esperando-mi-parto.jpg": {
+"sha256": "199f128697c63a4d962f538d862b77aa718bc283937113fba604c78207ab5380",
+"bytes": 567193
+},
+"normas/nts-121-parto-vertical/imagenes/anexo1-ficha-plan-de-parto.jpg": {
+"sha256": "d719122ddfe52071ab35c9505583b4d8d7602b9bc53e6bf3b0d097328735bfad",
+"bytes": 512644
+},
+"normas/nts-121-parto-vertical/imagenes/anexo5-historia-clinica-materno-perinatal-1.jpg": {
+"sha256": "5e134a325b299e08a9faacfb65f4f3947c6aac360f5d61c5b0f976b476a8f971",
+"bytes": 658101
+},
+"normas/nts-121-parto-vertical/imagenes/anexo5-historia-clinica-materno-perinatal-2.jpg": {
+"sha256": "bd686f1eac6e8d4e378b9a36d7740482f42cc1b386cf1de65c618700634b252e",
+"bytes": 658020
+},
+"normas/nts-121-parto-vertical/imagenes/anexo5-historia-clinica-materno-perinatal-3.jpg": {
+"sha256": "650480e56e2c7c910465d79ae7d21fe2a3ed5fd4992d5834d977951adcdc332a",
+"bytes": 835113
+},
+"normas/nts-121-parto-vertical/imagenes/anexo5-historia-clinica-materno-perinatal-4.jpg": {
+"sha256": "96d0896e722ab0cb04f844cfde17278e4b61eae19c35bfffb15c4627b31b8b04",
+"bytes": 665146
+},
+"normas/nts-121-parto-vertical/imagenes/anexo6-descenso-cefalico-quintos.png": {
+"sha256": "5212971a2fcbba7e27f1b02ca3e27b79089e0d295aea1d44e76bf543b33acafc",
+"bytes": 569641
+},
+"normas/nts-121-parto-vertical/imagenes/anexo6-dilatacion-alerta-accion.png": {
+"sha256": "a52a4ff583472110d586a2f19c2995755f4f8fddbc9906a1d8c552966fe50051",
+"bytes": 248039
+},
+"normas/nts-121-parto-vertical/imagenes/anexo6-partograma-oms-modificado.png": {
+"sha256": "e656c8ef4096af52e053962092cd76196100886038a28f35c30218ed285a639e",
+"bytes": 1261137
+},
+"normas/nts-121-parto-vertical/imagenes/anexo6-pulso-presion-temperatura-orina.png": {
+"sha256": "000f026655b22266860b3443ec0ea9e3be9c48a235d899f734e7828c40a8f7ec",
+"bytes": 525823
+},
+"normas/nts-121-parto-vertical/imagenes/anexo6-registro-contracciones.png": {
+"sha256": "2110dfa6f430a7307f2120a6a0d74061e70cbbe531ffa0eb473d9317d3973aed",
+"bytes": 223802
+},
+"normas/nts-121-parto-vertical/imagenes/anexo6-registro-fcf.png": {
+"sha256": "737c1374b2a13f23ebff40b0ef6013d32647026af6b391002f61f60217d82cbd",
+"bytes": 124104
+},
+"normas/nts-121-parto-vertical/imagenes/anexo7-descenso-fetal-quintos.png": {
+"sha256": "6b3e42245598b2bc85ab58056dddf42155748dcd96a6bc1037b54d775b5e67f3",
+"bytes": 272996
+},
+"normas/nts-121-parto-vertical/imagenes/anexo8-compresion-bimanual-externa.jpg": {
+"sha256": "b4ad8e0b9a034b436b0857814c12a615be974b4ac1cc12df95de2fb659971ac9",
+"bytes": 71049
+},
+"normas/nts-121-parto-vertical/imagenes/evidencia-columna-vertical.png": {
+"sha256": "83885921172205ab913b9f133bfff6cc794d3f93c6bf209baadc9258f7d221d8",
+"bytes": 35191
+},
+"normas/nts-121-parto-vertical/imagenes/evidencia-feto-encajado.jpg": {
+"sha256": "845243b07315caea3d838af7f89a608496aca42972b6fbe4592d8c679fc96cc7",
+"bytes": 76181
+},
+"normas/nts-121-parto-vertical/imagenes/evidencia-fluidez-vasos-sanguineos.jpg": {
+"sha256": "421e508a64a39ae6b60a8cbaef515263d58f537ffb9ec5ba043424e12473bf00",
+"bytes": 70150
+},
+"normas/nts-121-parto-vertical/imagenes/evidencia-pelvis-sinfisis.png": {
+"sha256": "44a425fcd213001662426339bccb3f2aa4b622725140a624dc43bfe758df9e2a",
+"bytes": 115055
+},
+"normas/nts-121-parto-vertical/imagenes/flujograma-atencion-parto-vertical.png": {
+"sha256": "62c561d29ff030de4a3e75a58b14815849afb1031e11ee6352372e341bd0c264",
+"bytes": 1690978
+},
+"normas/nts-121-parto-vertical/norma.html": {
+"sha256": "e29e94a33fcae9cf422cd6719ec21fd55046680637a8ded0b1a73118147fdc01",
+"bytes": 192654
+},
+"normas/nts-121-parto-vertical/secciones.json": {
+"sha256": "3170403eba00d5842fe46e685b2994aba243e388732b7c62926c0efbdbae85ea",
+"bytes": 129828
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-01-flujograma-consulta-pf.png": {
+"sha256": "9bf924f391de0901c3a402cd095f5b19910f75bb6b317bfccc7fb20a19358171",
+"bytes": 179152
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-02-eleccion-metodo-pf.png": {
+"sha256": "5921e46e806ce194c907ca56df113687eeb67b3f6010d6205f71934212f54230",
+"bytes": 338234
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-03-otras-necesidades-ssr.png": {
+"sha256": "ed4e1c517d4808ec28c44680b95fafb2d9b7771a59a4be19e738ac28731b0901",
+"bytes": 228048
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-07-formato-his.png": {
+"sha256": "90118bc9c9fce886d10e86d2c90ba17d3c962b4c0f30a3cc702626605e950616",
+"bytes": 371510
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-09-formato-diario-sis-240-d.png": {
+"sha256": "91529fb04d460b15699fe151804af7078ce055333e1ee2f85402ac8094a6aee3",
+"bytes": 245087
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-10-reporte-mensual-sis-240-m.png": {
+"sha256": "86823784fc8521bbb573fb5c012793d9d475fb5cd414f22e35a31f7076cf2e70",
+"bytes": 585144
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-11-tarjeta-control-citas.png": {
+"sha256": "38e0a6f503850dbac79ecbfbf3393dd43dba4f5041d2c62b39053461ade0a327",
+"bytes": 189088
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-12-formato-seguimiento.png": {
+"sha256": "bd77487c59d9cb06aa6f6df413a00093ed67606248dcd3ccb4b7033a966fe916",
+"bytes": 272116
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-13-hcmp-sip2000-p1.png": {
+"sha256": "2d9fb14bb25dde000b88ba27479f26f68c48e0e50d5d7c3d83030a7d60b015b0",
+"bytes": 578582
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-13-hcmp-sip2000-p2.png": {
+"sha256": "2a3d227b8f479a704be3d24fd6478faaca6b114c497b9940400c4f2ec171be9a",
+"bytes": 459621
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-13-hcmp-sip2000-p3.png": {
+"sha256": "c17df478894257396549442453ae289bdc21e3ab3a1e170aef379da923ebc317",
+"bytes": 653054
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-13-hcmp-sip2000-p4.png": {
+"sha256": "34d9912f8cbd1dca33c551e889e7e947f9c67ec1d478c686340219dc86a6332b",
+"bytes": 679689
+},
+"normas/nts-124-planificacion-familiar/imagenes/anexo-14-encuesta-satisfaccion.png": {
+"sha256": "7a46067760852a8d3895595811f68806091d1ff1fcda28fd1a23010c87c83b96",
+"bytes": 409033
+},
+"normas/nts-124-planificacion-familiar/imagenes/consentimiento-ligadura-trompas-autorizacion.png": {
+"sha256": "1f528603e352ada4537faeb010da139ff884b7b5f345ee79e1b3cffb6b6b92ce",
+"bytes": 75164
+},
+"normas/nts-124-planificacion-familiar/imagenes/consentimiento-ligadura-trompas-solicitud.png": {
+"sha256": "3c7ec6ec6e592f5bfc89e5bbfdbe9145fa4e170b49d85c5d267e6af3350d145b",
+"bytes": 282085
+},
+"normas/nts-124-planificacion-familiar/imagenes/consentimiento-vasectomia.png": {
+"sha256": "4305e6c42702b4a205a4ab344d0660563a8df23aa5a973ddae464a2373d75a7f",
+"bytes": 362217
+},
+"normas/nts-124-planificacion-familiar/imagenes/lista-verificacion-bloqueo-tubario-bilateral.jpg": {
+"sha256": "a3016aeedbf1ac9873e946e6ffce81b7d44ca1b36f207232d48a9d4814399733",
+"bytes": 993425
+},
+"normas/nts-124-planificacion-familiar/imagenes/tabla-eficacia-metodos-anticonceptivos.png": {
+"sha256": "a6d132f2d425f49bc995765fa595ad3e357ea8c124914f22fe8519da88e83503",
+"bytes": 401679
+},
+"normas/nts-124-planificacion-familiar/norma.html": {
+"sha256": "f680dae16315ae56607546f3785c1c8c2d67c929829fba26c811da07e5342b3f",
+"bytes": 378783
+},
+"normas/nts-124-planificacion-familiar/secciones.json": {
+"sha256": "5b7b6a6fff7c579806e41ad3ecb2bd22092cee9e6e011dc3fe6299b7308d90bc",
+"bytes": 308053
+},
+"normas/nts-126-poblacion-trans-femenina/imagenes/anexo-01-flujograma-brigada-itinerante.png": {
+"sha256": "88eddd31d989fadf3218396584eb59b0e26ac4f014a534f2e0abd7dd0e39263d",
+"bytes": 249013
+},
+"normas/nts-126-poblacion-trans-femenina/imagenes/anexo-04-posicion-examen-anorrectal.png": {
+"sha256": "75448da6ab0ad0bfaf4f633a19edb8b45d71d3dc8a5406058f82d43d57bb3794",
+"bytes": 28641
+},
+"normas/nts-126-poblacion-trans-femenina/imagenes/anexo-05-hoja-de-referencia.png": {
+"sha256": "e666a1c476e970a98648cc4eb793c831dcdeb4887464ce7deaf7db5260bf31a3",
+"bytes": 363337
+},
+"normas/nts-126-poblacion-trans-femenina/imagenes/anexo-06-flujograma-abordaje-its.png": {
+"sha256": "0b2a7e5c9d780cd8ded7ea0b8317d93e957dd77c5a75020b0d7dbaba1160dbed",
+"bytes": 170734
+},
+"normas/nts-126-poblacion-trans-femenina/imagenes/anexo-08-consentimiento-firmas.png": {
+"sha256": "11d4e9f2bee143b8317433205f98213cce9ff7d09cb8c9cd54616a026122dab5",
+"bytes": 65671
+},
+"normas/nts-126-poblacion-trans-femenina/norma.html": {
+"sha256": "3f8b7ea8ccd9e09c6a06ce97b4b065dc841e6e3fff979b601cbfcb72dbd0e1cd",
+"bytes": 109790
+},
+"normas/nts-126-poblacion-trans-femenina/secciones.json": {
+"sha256": "e36c238089529fd802d1c93e7d4c0bc335d5ec8a745a6eb374721a4784016255",
+"bytes": 96219
+},
+"normas/nts-129-vih-pueblos-indigenas/imagenes/anexo-4-formato-notificacion-ram.png": {
+"sha256": "271499ecd55b40472da66e16c6a8aada147ab1ae1d90e3a0a78a2b82201f6907",
+"bytes": 409249
+},
+"normas/nts-129-vih-pueblos-indigenas/norma.html": {
+"sha256": "ae647c041eaa9ce50946b6e903809c500bd1e6089e033f40f90bca241f4c2967",
+"bytes": 98445
+},
+"normas/nts-129-vih-pueblos-indigenas/secciones.json": {
+"sha256": "b4cc1aaeb62348c551eaf81ab37633c1c7d787309570d181ebf68cdfd708eeef",
+"bytes": 91510
+},
+"normas/nts-130-gestante-adolescente/imagenes/anexo-01-fluxograma-atencion-prenatal.png": {
+"sha256": "1e4c2b9d05e8c0811d7d46ce8d50a89200042a7856b62076502628336287fed2",
+"bytes": 335543
+},
+"normas/nts-130-gestante-adolescente/imagenes/anexo-02-fluxograma-embarazo-parto-puerperio.png": {
+"sha256": "61a7e12d9941d348b8713ff8a5fddb7dac546f5a962edb0aacdbd48be16d0104",
+"bytes": 270363
+},
+"normas/nts-130-gestante-adolescente/norma.html": {
+"sha256": "08b2f0f593bd57d6414470c31b398eabfdb7100fb64ec33a5b1f9e03c31f6092",
+"bytes": 133928
+},
+"normas/nts-130-gestante-adolescente/secciones.json": {
+"sha256": "7db8483d46be55068af861a81b141db194fd228f36ee4cf87fd39747b850cdf1",
+"bytes": 115631
+},
+"normas/nts-139-historia-clinica/imagenes/anexo-10-acta-comite-evaluacion-documentos.png": {
+"sha256": "686028b6cae12de1a680dd677d714ea99e77e33502e34a31b3424050b76652ad",
+"bytes": 237187
+},
+"normas/nts-139-historia-clinica/imagenes/anexo-11-clausula-consentimiento-datos-personales.png": {
+"sha256": "55725b8facf2c6ef94c14eacb0b69eaea2f94b2298bc1efeaa9066d117227a31",
+"bytes": 319219
+},
+"normas/nts-139-historia-clinica/imagenes/anexo-12-consentimiento-informado-docencia.jpg": {
+"sha256": "b49c4ce79ff42743083d1f7a584b05a230727051ebffc8ed6cc411703f1bacc5",
+"bytes": 930493
+},
+"normas/nts-139-historia-clinica/imagenes/anexo-13-acta-comite-institucional-historias-clinicas.png": {
+"sha256": "b3c1847b6e94eb83739ac68b9906b4beb8ec51ce2599f6eb1881716d178180f6",
+"bytes": 181893
+},
+"normas/nts-139-historia-clinica/imagenes/anexo01-ficha-familiar-datos-generales.png": {
+"sha256": "02bafd2ab0eea882cabc6d9d36190abf8c16dffcd6d608a74c415d5122355fd7",
+"bytes": 575422
+},
+"normas/nts-139-historia-clinica/imagenes/anexo01-ficha-familiar-discapacidad-vivienda.png": {
+"sha256": "0f999d5b8e0f49d0208c9da687c4f78eb9678091d42a542f472c199ae479d31f",
+"bytes": 890756
+},
+"normas/nts-139-historia-clinica/imagenes/anexo01-ficha-familiar-instrumentos-riesgos.png": {
+"sha256": "f566a8c891a1a8a64f8775e6c2c6341c7afc93e2a430043bc2517909105439c3",
+"bytes": 735508
+},
+"normas/nts-139-historia-clinica/imagenes/anexo01-paifam-intervenciones.png": {
+"sha256": "562105eb5f41bb1dff8df69b0ce715525c41da711b06e890f1c7f59d1ec6de1d",
+"bytes": 534685
+},
+"normas/nts-139-historia-clinica/imagenes/anexo02-consultas.png": {
+"sha256": "38d5a63a723e8af263aebc7b13c3dbad6132ef245427b735883085f9bb620d51",
+"bytes": 672261
+},
+"normas/nts-139-historia-clinica/imagenes/anexo02-evaluacion-alimentacion-consulta.png": {
+"sha256": "3bd951c4ffbdc2aca0e370539d2a49e5ffb2117a9b9c5b9086d2d92e6830fb4e",
+"bytes": 659803
+},
+"normas/nts-139-historia-clinica/imagenes/anexo02-formato-atencion-integral-nina-nino.jpg": {
+"sha256": "714e9828e40e018cbeb5da47bdeba67b7486c11663b25b6567317596f89c92a1",
+"bytes": 849652
+},
+"normas/nts-139-historia-clinica/imagenes/anexo02-graficos-crecimiento-ninas.jpg": {
+"sha256": "79ca7c970edec605c6663983fee20569f77a0aaa6bedf4f3709df7abaa93c34c",
+"bytes": 552993
+},
+"normas/nts-139-historia-clinica/imagenes/anexo02-graficos-crecimiento-ninos.jpg": {
+"sha256": "2d012fc8548674245345c63b51ded6d0f687893df21dfbd96242d7c47505beb5",
+"bytes": 703967
+},
+"normas/nts-139-historia-clinica/imagenes/anexo02-perimetro-cefalico-ninas.jpg": {
+"sha256": "bea5deb52d1beb955146b7e8ee1ca192da62e3bdcf8a9ae7a5d4a96f317c65ad",
+"bytes": 639942
+},
+"normas/nts-139-historia-clinica/imagenes/anexo02-perimetro-cefalico-ninos.jpg": {
+"sha256": "1b84851e59287959b19026d7c3ff769be47556d1ea2d9a548efbdcdb6b49f6dd",
+"bytes": 760088
+},
+"normas/nts-139-historia-clinica/imagenes/anexo02-plan-atencion-integral-nino.jpg": {
+"sha256": "46abe1cc59bd98b17964831fb3e338d59f72d4ce9d49619fda9bb4ea31639660",
+"bytes": 776610
+},
+"normas/nts-139-historia-clinica/imagenes/anexo02-tamizaje-violencia-maltrato-infantil.png": {
+"sha256": "adb334bfe6374760272b9a8876a9cfd0bbd744ca3ae43d16349f912694226b2a",
+"bytes": 558320
+},
+"normas/nts-139-historia-clinica/imagenes/anexo03-adolescente-consulta.png": {
+"sha256": "4b8325bbeb2d7ee10519f04b0c7632ebd2c41d0e0956e4262eb4f192c365887f",
+"bytes": 407194
+},
+"normas/nts-139-historia-clinica/imagenes/anexo03-adolescente-seguimiento-cuidados-1.jpg": {
+"sha256": "117332e647de658ade5bc0b80d0919fa46bb720dc61912d7ea8aad08f444f192",
+"bytes": 481939
+},
+"normas/nts-139-historia-clinica/imagenes/anexo03-adolescente-seguimiento-cuidados-2.jpg": {
+"sha256": "e114296ec8162226e814c5e8c0b72eff5ad2090c35a0764329254ceb0b373222",
+"bytes": 461950
+},
+"normas/nts-139-historia-clinica/imagenes/anexo03-formato-atencion-integral-adolescente.jpg": {
+"sha256": "8bffff7c02360ab0f4fb5611d1b038abc550dea71df1f4c9fdb0a640ad838641",
+"bytes": 704835
+},
+"normas/nts-139-historia-clinica/imagenes/anexo03-grafica-imc-talla-mujeres-12-18.jpg": {
+"sha256": "4b1a19173176fe35aaa108954da9e457a1ae98f9b4d8ea99525bca94d9238e60",
+"bytes": 632240
+},
+"normas/nts-139-historia-clinica/imagenes/anexo03-grafica-imc-talla-varones-12-18.jpg": {
+"sha256": "d1b9b08d324d641da6037c794054d092d23d0a32b9273b8717a4ef15c3a5d66c",
+"bytes": 607887
+},
+"normas/nts-139-historia-clinica/imagenes/anexo03-grafica-talla-edad-mujeres-5-20.jpg": {
+"sha256": "9ed2d14840a9b04462132f67ddb4fb1d7566a72a395f595ba811854287ec0d6b",
+"bytes": 483724
+},
+"normas/nts-139-historia-clinica/imagenes/anexo03-grafica-talla-edad-varones-5-20.jpg": {
+"sha256": "484f1771360d6f3a5912692e9279600dd7d837b7336818bcb01b5aaf43912d73",
+"bytes": 432076
+},
+"normas/nts-139-historia-clinica/imagenes/anexo03-plan-atencion-integral-adolescente.jpg": {
+"sha256": "c1ea513cfe8e4df0d375f90b2e167491b6be160c7dd738b9ab14a49cc750c0bc",
+"bytes": 662664
+},
+"normas/nts-139-historia-clinica/imagenes/anexo04-ficha-evaluacion-odontologica.png": {
+"sha256": "130a6171befd1c5a6321bb381cb01ceb287f5387a93f0ef996848908a6167179",
+"bytes": 561698
+},
+"normas/nts-139-historia-clinica/imagenes/anexo04-hombre-joven-control-anual-1.png": {
+"sha256": "bcc763d90d3a037d1d8d886c88983b3e8f6e8d921618739805e55f1b4d032837",
+"bytes": 361265
+},
+"normas/nts-139-historia-clinica/imagenes/anexo04-hombre-joven-control-anual-2.png": {
+"sha256": "8b9d1db8e159a6e2c931e29406b9632b69390327880c33ed5300318b3f130944",
+"bytes": 147488
+},
+"normas/nts-139-historia-clinica/imagenes/anexo04-joven-plan-atencion-integral.jpg": {
+"sha256": "94c9290464051338ccf452d4904c7911edbe790edf37b5b5c8ef9a37789cc974",
+"bytes": 487493
+},
+"normas/nts-139-historia-clinica/imagenes/anexo04-jovenes-consulta.png": {
+"sha256": "573c07e29925373890b0341e1bc0887fab699e282da2e11c004176bccac24460",
+"bytes": 273593
+},
+"normas/nts-139-historia-clinica/imagenes/anexo04-jovenes-datos-generales-antecedentes.png": {
+"sha256": "ece58ca9733a2c0080d5b03a3a22197b4f50b67b877b560feec4e6decee03455",
+"bytes": 371280
+},
+"normas/nts-139-historia-clinica/imagenes/anexo04-jovenes-lista-problemas-plan.png": {
+"sha256": "6523b2f113ee096f594db7a139b52638ca4d249c01c58bb0d0b85bc1ce077fb9",
+"bytes": 280549
+},
+"normas/nts-139-historia-clinica/imagenes/anexo04-mujer-joven-control-anual-1.png": {
+"sha256": "f22696c1c4179e800bea90fc710e8a97d0d6b2f4069bbb69749ba714e02697d1",
+"bytes": 371694
+},
+"normas/nts-139-historia-clinica/imagenes/anexo04-mujer-joven-control-anual-2.png": {
+"sha256": "d73cf57b8da02b2810fee10b7e5d014aa88557216fa3c264266afe8655fabf5b",
+"bytes": 155970
+},
+"normas/nts-139-historia-clinica/imagenes/anexo5-adulto-consulta.png": {
+"sha256": "cc5b53fc4649d59ca60481cca25e24783e067678f730e74fca5b7f045875bd31",
+"bytes": 226131
+},
+"normas/nts-139-historia-clinica/imagenes/anexo5-adulto-cuidados-preventivos-mujer.png": {
+"sha256": "d5b9143a740e17a53440ee9d52a259ef9a1ad8a0006c6c693db2b7a9d58e4129",
+"bytes": 257706
+},
+"normas/nts-139-historia-clinica/imagenes/anexo5-adulto-cuidados-preventivos-varon.png": {
+"sha256": "beb917dfa77f78d0190628db002cbd808c65941df86b1dc8b39afafc6153636a",
+"bytes": 238029
+},
+"normas/nts-139-historia-clinica/imagenes/anexo5-adulto-datos-generales-antecedentes.png": {
+"sha256": "a9cf94bfabef6498697dc9803ecafc69646c30c24a6d97e509a54d31f73513da",
+"bytes": 261331
+},
+"normas/nts-139-historia-clinica/imagenes/anexo5-adulto-lista-problemas-plan-atencion.png": {
+"sha256": "1320817a22ad0856e6c24b2ed32576de56bdf33f94152245bd0273bc33a03585",
+"bytes": 253129
+},
+"normas/nts-139-historia-clinica/imagenes/anexo6-adulto-mayor-consulta.png": {
+"sha256": "70d584bca6c310d1e6cb1ba522e812d0a0cdd61682f0c86fb538670c0e730d6e",
+"bytes": 235280
+},
+"normas/nts-139-historia-clinica/imagenes/anexo6-adulto-mayor-cuidados-preventivos.png": {
+"sha256": "8faba958620cf6029ce617a73a74cef723c11563322ca549405dff587b0c9b1c",
+"bytes": 290022
+},
+"normas/nts-139-historia-clinica/imagenes/anexo6-adulto-mayor-datos-generales-valoracion-funcional.png": {
+"sha256": "c8704c477cdad4110b22742c4dd1380d96eb11282d5702b4937ab1cb497452fd",
+"bytes": 294451
+},
+"normas/nts-139-historia-clinica/imagenes/anexo6-adulto-mayor-lista-problemas-plan-atencion.png": {
+"sha256": "2bfa83ffec3a7b07f6b9160fc262c481bbe5e5811f6d4ba0bb735615cf1f5994",
+"bytes": 262777
+},
+"normas/nts-139-historia-clinica/imagenes/anexo6-adulto-mayor-valoracion-mental-sociofamiliar.png": {
+"sha256": "b495dcd5965b394c3c8f97122a86594781d4606fdca95123c6d14c45fe8338d2",
+"bytes": 426938
+},
+"normas/nts-139-historia-clinica/imagenes/anexo8-consentimiento-compartir-informacion-discapacidad.png": {
+"sha256": "cf43eed1a535c06dccd1942905a26927663b5731ebc2147df1eabc0df72eac11",
+"bytes": 197790
+},
+"normas/nts-139-historia-clinica/imagenes/anexo9-acta-entrega-documentos-archivo-general.png": {
+"sha256": "26be8346b52bef0b8682a67dbc1df66f0e30d17173a2eb7fe7c50fef63b53eb6",
+"bytes": 305890
+},
+"normas/nts-139-historia-clinica/imagenes/ficha-tamizaje-violencia-basada-genero.png": {
+"sha256": "bdeebbd744cba47cf3f2df95a790d0c8a0169c0e25414eaa7622053177080239",
+"bytes": 514665
+},
+"normas/nts-139-historia-clinica/imagenes/ficha-tamizaje-violencia-familiar-maltrato-infantil.png": {
+"sha256": "6d49967459ee76c150249a03fcc02399b4b308835c2bf7be4faeba0b23c2b09b",
+"bytes": 375068
+},
+"normas/nts-139-historia-clinica/norma.html": {
+"sha256": "5d6a2599a9a933cc0ad9542e374197402ac76754cfadae606c3cd7465e3476a6",
+"bytes": 279774
+},
+"normas/nts-139-historia-clinica/secciones.json": {
+"sha256": "2c00fddc08363ba6467d32a7a44357595273dde83beda218943946b77c2bcb05",
+"bytes": 209879
+},
+"normas/nts-146-hepatitis-b/imagenes/anexo-1-orden-tamizaje-hepatitis-viral.png": {
+"sha256": "92ad007835345effac1f71181ebc0633a2e937f340d82b6c4d49730b6fb1834c",
+"bytes": 323789
+},
+"normas/nts-146-hepatitis-b/imagenes/anexo-2-orden-carga-viral-vhb.png": {
+"sha256": "7dbcdcc85deb25a7f190b4c9795a174d737597ef11d7bfde6aa7fa3fd23b1465",
+"bytes": 388654
+},
+"normas/nts-146-hepatitis-b/imagenes/anexo-3-evaluacion-ingreso-tratamiento-p1.png": {
+"sha256": "2ce6d233d0a2134d02f29330ea694a0b650d3ca4bde6398b8c22f40569595b5a",
+"bytes": 446499
+},
+"normas/nts-146-hepatitis-b/imagenes/anexo-3-evaluacion-ingreso-tratamiento-p2.png": {
+"sha256": "e802005a6902b36c608928f05bfcdace74adc5fe9faa7f00c0d59d05cf379585",
+"bytes": 317104
+},
+"normas/nts-146-hepatitis-b/imagenes/anexo-5-formato-notificacion-ram.png": {
+"sha256": "d9d293d192229fb9ed4395dedf1228fbaddd4e693840223649b05117a2a38499",
+"bytes": 755695
+},
+"normas/nts-146-hepatitis-b/imagenes/anexo-5-instructivo-notificacion-ram.png": {
+"sha256": "ebec5a59c07f458637a6cde4add99eaaff834d98f48d594c05dd93d65d772a72",
+"bytes": 1237154
+},
+"normas/nts-146-hepatitis-b/imagenes/anexo-6-ficha-investigacion-hepatitis-p1.png": {
+"sha256": "9855025b6e7260c1923da508ebe43ecf0c5b2b81645751e4ba2b3d4727d56169",
+"bytes": 744276
+},
+"normas/nts-146-hepatitis-b/imagenes/anexo-6-ficha-investigacion-hepatitis-p2.png": {
+"sha256": "4b9d0041251619fec5d599418cae8b9a48731c87424431a82c206d627cf6aa41",
+"bytes": 160926
+},
+"normas/nts-146-hepatitis-b/norma.html": {
+"sha256": "2d0c6a9d5f682e6c7a4a93932a5d28a51de30d0da5c2b5c792a9d6fc96d81963",
+"bytes": 151472
+},
+"normas/nts-146-hepatitis-b/secciones.json": {
+"sha256": "3a0b170c223b703627b83347d72de5456531b8cdbac0cf304026f1ea48e09ea3",
+"bytes": 126224
+},
+"normas/nts-157-salud-adolescentes/imagenes/anexo8-grafica-crecimiento-oms-mujeres-12-18.png": {
+"sha256": "dfea8b99e6dc3fad8dff07c7509967b9d2182564a18253fe8bb1650754e82ffe",
+"bytes": 2565976
+},
+"normas/nts-157-salud-adolescentes/norma.html": {
+"sha256": "67c14de609a23160925de1a7aafbefe2f12763ee94352a4cadc24e112ebe1afc",
+"bytes": 162082
+},
+"normas/nts-157-salud-adolescentes/secciones.json": {
+"sha256": "a93d7615d1326e44db99ff29e7f3d20c11f9cab62c4e225539e3fec3cc5b465d",
+"bytes": 138391
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-01-flujograma-diagnostico-vih-gestante-pareja.png": {
+"sha256": "f8063375979febbcec123de8ad4be616834a96da0a58917881df67905438b2a6",
+"bytes": 410740
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-07-diagnostico-nino-expuesto-vih.png": {
+"sha256": "34dedffd69868dbe0d06bc8e5df20a8ecf64359b1bb4be82799d61895e956718",
+"bytes": 497976
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-10-flujograma-reporte-ram-antirretrovirales.png": {
+"sha256": "0e2b1ff8d4840f41df244d7c761f8437a54ebd75e6b8672662a593835ca6c035",
+"bytes": 228776
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-11-ficha-notificacion-ram.jpg": {
+"sha256": "2f49211787ce5cb0b912f309de5e9fee38fad681a422cf0981e163424e2f163a",
+"bytes": 423429
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-12-flujograma-tamizaje-sifilis-prueba-rapida.png": {
+"sha256": "2586dff79b925b1fd01226d392cc72c8ff66fcb9811f56759574117b95cce59a",
+"bytes": 519123
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-14-enfoque-tratamiento-sifilis-congenita-a.png": {
+"sha256": "3816fca9a0135dbd92500245ca6b052cddb69152dbd27bc856a6361f23791f24",
+"bytes": 985306
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-14-enfoque-tratamiento-sifilis-congenita-b.png": {
+"sha256": "0e636bbf7cfa84e7876746d159a7e3aa221a36af6bb4077ec2f2f216ba89a884",
+"bytes": 906065
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-18-flujograma-hepatitis-b-gestante.png": {
+"sha256": "86e4520e246cc7bf772f52c8e4c5b120dedb08f4a3786bf0105a1864b85a9cf9",
+"bytes": 525977
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-20-ficha-pcr-adn-vih1.jpg": {
+"sha256": "02cc72f48362b5d1e73b2713194d1a3f2028de5bb518b5bf2e197a5581a5c7b6",
+"bytes": 268496
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-21-ficha-cd4-cv.jpg": {
+"sha256": "71edf94463ecf1a81d25c1a3eba61151f60721ef4d29fc888ca44019e06c38c2",
+"bytes": 231061
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-22-ficha-sifilis.jpg": {
+"sha256": "4145e34cc49a8f045fc1e6e01309117febe6aafb088a558228575acc05eefc7f",
+"bytes": 286057
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-23-ficha-sifilis-congenita.jpg": {
+"sha256": "507faccf971306f8ff388834e83be64de2a33b3374da2b20ea4215eef9199edc",
+"bytes": 241505
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-24-ficha-carga-viral-hepatitis-b.jpg": {
+"sha256": "0e8f57ddacb607a84286e68ec84d3759e78ad819d1c56099185b0deb227879d0",
+"bytes": 320614
+},
+"normas/nts-159-transmision-materno-infantil/imagenes/anexo-25-ficha-tamizaje-hepatitis-viral.jpg": {
+"sha256": "39aac7baf8645c71ccd8977d262049be5f2a04f3b4248996905a3492b1977082",
+"bytes": 393115
+},
+"normas/nts-159-transmision-materno-infantil/norma.html": {
+"sha256": "50393cd50f88c4666f6d96fd35e03b0147665cc2a2fc6fa9fe906591e1aa5f39",
+"bytes": 216149
+},
+"normas/nts-159-transmision-materno-infantil/secciones.json": {
+"sha256": "9415a9be6dc35c05a048a94c66a5fd9964e5e256a89f9049bf6ccb45293077d6",
+"bytes": 184136
+},
+"normas/nts-213-anemia/imagenes/anexo1-flujograma-suplementacion.png": {
+"sha256": "79994a1044a36cef026bc6d2594062162767bb26a7844115a68a654edcf80cef",
+"bytes": 260246
+},
+"normas/nts-213-anemia/imagenes/anexo5-flujograma-diagnostico-anemia.png": {
+"sha256": "473ba2b39aface6ee1018d88dddd70caabad707a94e1f7807fee8646a4fa06b0",
+"bytes": 209896
+},
+"normas/nts-213-anemia/imagenes/anexo6-flujograma-tratamiento-seguimiento.png": {
+"sha256": "9c51f438ff5d49caf791ce7f2d5c8a6ef777a2b47746a2402c4341c4d74565d1",
+"bytes": 327677
+},
+"normas/nts-213-anemia/norma.html": {
+"sha256": "61da81b17480d6935a978ca2fa73121dc265b6e7e4df772ee55cb4ce9281e2ac",
+"bytes": 152359
+},
+"normas/nts-213-anemia/secciones.json": {
+"sha256": "51d07df6237581e22290ea4f866cd34413a937dc2f5aa6cf75cd451fcf3f9ab7",
+"bytes": 123623
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-10-hoja-evaluacion-medica-neonatal.jpg": {
+"sha256": "84c8ea7d43a991e497abf8b5c56406f29f581f16c93ff559a73cc184218193a1",
+"bytes": 691544
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-11-registro-enfermeria-lado-a.jpg": {
+"sha256": "63328641f8e5aacec43ecc8558f6c8ef5c06169fa8b5e069d23313c4364f794d",
+"bytes": 1040761
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-11-registro-enfermeria-lado-b.jpg": {
+"sha256": "699110d418ac3c9b19a0262c2e7ab5f98744dc46b8bd1e40f61526a1686a598b",
+"bytes": 802585
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-12-registro-enfermeria-ucin-lado-a.jpg": {
+"sha256": "29a29c586e505128aac82a82e48ee19904f7e2546b392c68e355757d46923133",
+"bytes": 608012
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-12-registro-enfermeria-ucin-lado-b.jpg": {
+"sha256": "45fb0e261ac9e476801b364d9f4c10fe0ddf6f5e929a04665d51c0ada0dd7654",
+"bytes": 919988
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-13-formato-notificacion-ram-1.jpg": {
+"sha256": "e815cf5c44defce52c9754d7895944c773ed8bdce0117f1166712e96deb5cb87",
+"bytes": 763781
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-13-formato-notificacion-ram-2.jpg": {
+"sha256": "391c21ee046bb61adea552c9b1782c2580ba1938114a3220bd616d180830159e",
+"bytes": 502649
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-14-formato-notificacion-incidentes-dm.jpg": {
+"sha256": "f87a0b81ce441a511c55209643a3ee08b36f212d75042bec958ed960771182cd",
+"bytes": 841832
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-15-flujo-recien-nacido-sano.jpg": {
+"sha256": "5f97fbf2a9b89ae0b71b2978049afaee94d9cc642bd22c329204f79c7baab4e7",
+"bytes": 376175
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo-16-flujo-recien-nacido-enfermo.jpg": {
+"sha256": "01ba58190b7f85cc3c8495d44b7fe3a7f4194aa67ece9d1988d22742609bc2de",
+"bytes": 153699
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo4-test-capurro.png": {
+"sha256": "8b2a4ae6931a8346630b49a5a2e48ce53d97b3322c3926bf1206071c1dfa7344",
+"bytes": 1206619
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo5-ballard-madurez-neuromuscular.png": {
+"sha256": "97fe1715e077d7e430ccffcef1580b0e0b5785c1cca8d2680371bef3b1757b07",
+"bytes": 621576
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo9-ficha-visita-domiciliaria-1.png": {
+"sha256": "49b97e3fc72bfd3f3ad0eb8786ab9773d1e2932f58dd3609d94ea18fde93c6ed",
+"bytes": 943345
+},
+"normas/nts-214-salud-neonatal/imagenes/anexo9-ficha-visita-domiciliaria-2.png": {
+"sha256": "1a2f4f48d952d385b1df65d793c3901e593d6d092fdbbba06eddf2300cbe2cce",
+"bytes": 893758
+},
+"normas/nts-214-salud-neonatal/imagenes/pinza-umbilical-clamp.jpg": {
+"sha256": "edec8f96fb1b17ba2514193fe51ff2f6a19522b444daab571581d8ce659080bd",
+"bytes": 11700
+},
+"normas/nts-214-salud-neonatal/norma.html": {
+"sha256": "51ec09cf4b50d0ef972c0167f95ddabee11c79c594de8f19959efcad1182af5e",
+"bytes": 183408
+},
+"normas/nts-214-salud-neonatal/secciones.json": {
+"sha256": "d0333d9c0a1238c1283eb39010a5a1ae6a2fe62544b8f283cd0ef65b7c0081fc",
+"bytes": 150024
+},
+"normas/nts-240-its/imagenes/anexo-03-preguntas-evaluacion-riesgo-its.png": {
+"sha256": "3e3c6788bf22c12e3ae4d0d449ef4ea0518a5e779bb1e12f092c4962564e00ac",
+"bytes": 1523965
+},
+"normas/nts-240-its/imagenes/anexo-04-flujograma-ulcera-genital.png": {
+"sha256": "36c9abc910b66eb88da903ff1e78b41f02adbd03d5aefd815e3338a560f01b85",
+"bytes": 930573
+},
+"normas/nts-240-its/imagenes/anexo-05-flujograma-descarga-uretral-rectal.png": {
+"sha256": "3deb488edcecdad2a58851ad00bc4d2e758faf6aba23e31e41f555ea8f2cb2b1",
+"bytes": 995796
+},
+"normas/nts-240-its/imagenes/anexo-06-flujograma-flujo-vaginal.png": {
+"sha256": "20cc470720dc608b135f1a8d72b8b0527524055a7be524de61102f5df38d6eff",
+"bytes": 1189159
+},
+"normas/nts-240-its/imagenes/anexo-07-flujograma-dolor-abdominal-bajo.png": {
+"sha256": "74a82e06c04a64af6cf525ea53bcd2f03166590a18c23b3a792ea507fc64e0d0",
+"bytes": 1518458
+},
+"normas/nts-240-its/imagenes/anexo-08-flujograma-diagnostico-sifilis.png": {
+"sha256": "5c9f7dbfbf6408b455994debea69e64d6b935f2055851fd9c50eb42f18356bb1",
+"bytes": 1125986
+},
+"normas/nts-240-its/imagenes/anexo-09-sifilis-estadios-tratamiento.png": {
+"sha256": "fba2affed05ea983b8e8822fa4160db37d787851d4291f472ba7f0432a23e4be",
+"bytes": 2083622
+},
+"normas/nts-240-its/imagenes/anexo-11-formato-notificacion-ram.jpg": {
+"sha256": "e1f6e2e1443ff4296bba67d62420b7c6259ff887258550e61edbeffb22ded4e1",
+"bytes": 1110392
+},
+"normas/nts-240-its/imagenes/anexo-12-formato-notificacion-esavi.jpg": {
+"sha256": "093649c2ad1e74a957142df1f46b33679f1f0b0069b34bdac7459f514b0e1dfe",
+"bytes": 791685
+},
+"normas/nts-240-its/imagenes/anexo-13-formato-notificacion-iadm.jpg": {
+"sha256": "d2acd6be2b1a99ba48502338eabfd137992832c7d11c32ae7b0ec9ec477c263f",
+"bytes": 1126832
+},
+"normas/nts-240-its/norma.html": {
+"sha256": "6d51aacd128d591176fa05af8afd9b47deb655cce269e24155e43ad22f9458b4",
+"bytes": 97889
+},
+"normas/nts-240-its/secciones.json": {
+"sha256": "d9b36dd98653c143371a8b5217501aff0aeef253d0e77482c3b9a6685564898d",
+"bytes": 80125
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-aplicacion-subcutanea.jpg": {
+"sha256": "6eafcf74a691e18f405b3e4dccbdfa303be38e1f13bbcac2a05ca63a882faf82",
+"bytes": 35996
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-bcg-aplicacion-intradermica.jpg": {
+"sha256": "0d0b5172923ce9cfff56f61396e4020e79ff7193bb25b41403c5831c0262ef55",
+"bytes": 90832
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-bcg-preparacion.jpg": {
+"sha256": "aa0c93ca2665e41fb9fc7b6018ff67ba7f25fb387d5a5f9719601850e1c951f6",
+"bytes": 60814
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-deltoides-aplicacion.jpg": {
+"sha256": "c929b28bd229a4774cc54cfa6b825a197d40f37835281ff1a35ff9e6429a1ec1",
+"bytes": 72543
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-deltoides-esquema.png": {
+"sha256": "34490ac19977b21eb0a7fc66367e73f523e36570835d5d63e300a6c7c7e79ec9",
+"bytes": 161425
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-figura1-via-intradermica.png": {
+"sha256": "2462ab5b0970ef81a00832acb1c28defff5606eab86254a5a781e7ef6bd3c43c",
+"bytes": 332421
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-figura2-via-subcutanea.png": {
+"sha256": "54840d5d902afa9d2a4dd272e349db569a6b0749dd65384fb7e6d19cef1b859a",
+"bytes": 328557
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-figura3-via-intramuscular.png": {
+"sha256": "9d233d625262f832dcef206c2cd7baf517c247e8d26c8603dfc4f73b0187bfb1",
+"bytes": 169393
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-vacuna-polio-oral-gotas.jpg": {
+"sha256": "59cef52a83a18301d67b34f67754f2723bea6225e86bff52e9e5f89f8cf33e1d",
+"bytes": 24540
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-vacuna-rotavirus-oral.jpg": {
+"sha256": "194e6e473e673c63979f885a4af3a14fee7fcdeb60cacd96467d0cdf5985d6a6",
+"bytes": 56353
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-vasto-externo-aplicacion.jpg": {
+"sha256": "bea0353caeaaac288e42997eb15c75939317cad4b0c621b8d896cb73ccd9f426",
+"bytes": 85839
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo06-vasto-externo-esquema.png": {
+"sha256": "60934e3a0880c3a6b266234f80897bcb3772fb21fe5b6164fda8c1678e2cb1d9",
+"bytes": 288097
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo10-registro-diario-vacunacion-unificado.png": {
+"sha256": "b8a9e842715fe34e9ce163599d2effa8b43cb3adf8d749cca2a928eb7984bbc8",
+"bytes": 1917045
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo11-registro-diario-bloqueo-vacunal.png": {
+"sha256": "e1f6a6a94b53dde508df26ceebb8d14ba05dad8ec59ebcf59fdb119b84408448",
+"bytes": 2323135
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo12-consolidado-bloqueo-vacunal.png": {
+"sha256": "8d7ef8eba9c5074b5ce1ff9f170fbc1689ad4fea6845e0e8a20a45bf2d8c63b5",
+"bytes": 1447758
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo13-formato-notificacion-esavi-1.png": {
+"sha256": "d678cd2ff1c8346bc31055ca75a24e93dddfcebcc7f03496cf17467900b4daf1",
+"bytes": 1314609
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo13-formato-notificacion-esavi-2.png": {
+"sha256": "4e2523de9e79df7a92c9b6127da6befdcfb4797cfd61d6590179b91255e8eee9",
+"bytes": 545176
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo14-ficha-error-programatico-1.png": {
+"sha256": "c08b4b529bcaf4ef320bdc9984a1589b5492e29d1c17510ce9dc06991bb7eaa4",
+"bytes": 979633
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo14-ficha-error-programatico-2.png": {
+"sha256": "7e35b7678eff2a3daf2e467849ac321659217e2041fa5a57b4c1d58079d61f58",
+"bytes": 697163
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo15-croquis-vacunatorio.png": {
+"sha256": "4c4b593a17e331f09c679d6229335540e7050d3edb48786857a1b3f46cb44905",
+"bytes": 47143
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo16-formula-acceso.png": {
+"sha256": "57f0180a3f6b6da5c05355b21936aafc88177bb697d2f839bc30bd91bdbaae2b",
+"bytes": 103754
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo16-formula-cobertura.png": {
+"sha256": "2e12fdbb05c9a4263008ff75afed750e922b62155f109666060aec53a1c0fe00",
+"bytes": 41450
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo16-formula-desercion-pentavalente.png": {
+"sha256": "fbff43f0ab9d0f5acf4bd4f78e1449ce1531836781b79d91fffc5fcc96a93393",
+"bytes": 93584
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo16-formula-desercion-spr1.png": {
+"sha256": "52b5e3f2993210b465259257149ca1805dcc7878c1ac5ca4ad1f8cf251bf8c20",
+"bytes": 107860
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo16-formula-seguimiento.png": {
+"sha256": "f6d3b719ae3b69783c9111b309c0c107d2b6130222c853295fce205eeae18ff7",
+"bytes": 41541
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo18-carne-vacunacion-nina-nino.jpg": {
+"sha256": "d52b68778ad22eccbea87b8fcd5fb28bbd95b2bbbe9b82989a5b9e0e6da51987",
+"bytes": 917596
+},
+"normas/nts-246-inmunizaciones/imagenes/anexo19-carne-vacunacion-mayores-5-anos.jpg": {
+"sha256": "96f48bfbc3c8fe3befba106f13d19783a2c0fbcfce7184333c740832fa2e8edf",
+"bytes": 695693
+},
+"normas/nts-246-inmunizaciones/imagenes/bloqueo-vacunal-manzanas.png": {
+"sha256": "91e4307c86d07653f71ea01e0e0dadea4a49ff82d2c6cb1fe4a76c509b03d9c7",
+"bytes": 149614
+},
+"normas/nts-246-inmunizaciones/norma.html": {
+"sha256": "ee23ca5f8c70feb925a1703e2a735c612643f80a0f189e224dc4c6f330725606",
+"bytes": 376331
+},
+"normas/nts-246-inmunizaciones/secciones.json": {
+"sha256": "b22c0411ccca04326691c975077b4f05aec02b1600096cf3faf825f76c0a443f",
+"bytes": 303752
+},
+"novedades.json": {
+"sha256": "a69e03ae23516556ca1fddffc316227bb2fe99b4d00409dd99a82b97d5462d8f",
+"bytes": 4157
+},
+"repaso.json": {
+"sha256": "52bed230b0922e6a1bc36a9742a266e250afeac63fbe1f1d14cb53d24c7b4d93",
+"bytes": 30283
+}
+}
+}

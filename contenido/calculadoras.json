@@ -1,0 +1,403 @@
+{
+ "aviso": "Solo aritmética: los rangos y su interpretación son citas literales de la guía o norma, con su página. Si un valor cae entre dos rangos del original, la app lo dice en vez de clasificarlo. No sustituye el juicio clínico.",
+ "indice_choque": {
+  "titulo": "Índice de choque",
+  "detalle": "Frecuencia cardiaca entre presión sistólica",
+  "documento": "gpc-inmp-choque-hemorragico",
+  "definicion": {
+   "texto": "Una manera rápida para establecer la severidad del choque de manera rápida es el índice de choque que corresponde a la relación: Frecuencia cardiaca / Presión arterial sistólica, siendo la valoración de resultados de:",
+   "fuente": {
+    "documento": "gpc-inmp-choque-hemorragico",
+    "pagina": 33
+   }
+  },
+  "decimales": 2,
+  "bandas": [
+   {
+    "desde": 0.7,
+    "hasta": 0.89,
+    "texto": "Índice de: 0.7 – 0.89, probablemente no requiere trasfusión",
+    "fuente": {
+     "documento": "gpc-inmp-choque-hemorragico",
+     "pagina": 33
+    }
+   },
+   {
+    "desde": 0.9,
+    "hasta": 1.2,
+    "texto": "Índice de: ≥ 0.9 – 1.2, es posible que requiera transfusión",
+    "fuente": {
+     "documento": "gpc-inmp-choque-hemorragico",
+     "pagina": 33
+    }
+   },
+   {
+    "desde": 1.3,
+    "texto": "Índice de: ≥ 1.3, Requiere reposición de sangre y posiblemente de hemoderivados",
+    "fuente": {
+     "documento": "gpc-inmp-choque-hemorragico",
+     "pagina": 33
+    }
+   }
+  ]
+ },
+ "hemoglobina": {
+  "titulo": "Hemoglobina ajustada por altitud",
+  "detalle": "Ajuste por msnm y nivel de anemia",
+  "documento": "nts-213-anemia",
+  "indicacion": {
+   "texto": "El/la profesional de salud realiza el ajuste del valor de Hb en zonas con altitudes >500 metros sobre el nivel del mar, considerando la residencia de los últimos 4 meses.",
+   "fuente": {
+    "documento": "nts-213-anemia",
+    "pagina": 7
+   }
+  },
+  "tabla_ajustes": {
+   "texto": "Tabla N° 1 AJUSTES A LA CORRECCIÓN DE HEMOGLOBINA (g/dL) EN INCREMENTOS DE 500 M DE ELEVACIÓN",
+   "fuente": {
+    "documento": "nts-213-anemia",
+    "pagina": 7
+   }
+  },
+  "ajustes": [
+   {
+    "desde": 1,
+    "hasta": 499,
+    "ajuste": 0,
+    "texto": "1- 499 0",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   },
+   {
+    "desde": 500,
+    "hasta": 999,
+    "ajuste": 0.4,
+    "texto": "500 - 999 0.4",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   },
+   {
+    "desde": 1000,
+    "hasta": 1499,
+    "ajuste": 0.8,
+    "texto": "1000 - 1499 0.8",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   },
+   {
+    "desde": 1500,
+    "hasta": 1999,
+    "ajuste": 1.1,
+    "texto": "1500 - 1999 1.1",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   },
+   {
+    "desde": 2000,
+    "hasta": 2499,
+    "ajuste": 1.4,
+    "texto": "2000 – 2499 1.4",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   },
+   {
+    "desde": 2500,
+    "hasta": 2999,
+    "ajuste": 1.8,
+    "texto": "2500 – 2999 1.8",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   },
+   {
+    "desde": 3000,
+    "hasta": 3499,
+    "ajuste": 2.1,
+    "texto": "3000 – 3499 2.1",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   },
+   {
+    "desde": 3500,
+    "hasta": 3999,
+    "ajuste": 2.5,
+    "texto": "3500 – 3999 2.5",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   },
+   {
+    "desde": 4000,
+    "hasta": 4499,
+    "ajuste": 2.9,
+    "texto": "4000 – 4499 2.9",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   },
+   {
+    "desde": 4500,
+    "hasta": 4999,
+    "ajuste": 3.3,
+    "texto": "4500 - 4999 3.3",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 7
+    }
+   }
+  ],
+  "regla": {
+   "texto": "Los ajustes son la cantidad restada del nivel de hemoglobina observado de un individuo o agregada al límite de hemoglobina que define la anemia (en g/dL)",
+   "fuente": {
+    "documento": "nts-213-anemia",
+    "pagina": 7
+   }
+  },
+  "tabla_niveles": {
+   "texto": "Tabla N° 13 Valores normales de concentración de hemoglobina y niveles de anemia (Hasta 500 msnm)",
+   "fuente": {
+    "documento": "nts-213-anemia",
+    "pagina": 17
+   }
+  },
+  "columnas": {
+   "texto": "Severa Moderada Leve",
+   "fuente": {
+    "documento": "nts-213-anemia",
+    "pagina": 17
+   }
+  },
+  "decimales": 1,
+  "poblaciones": [
+   {
+    "id": "t1",
+    "nombre": "Gestante, primer trimestre",
+    "texto": "Primer Trimestre < 7.0 7.0 – 9.9 10.0 – 10.5 >11.0",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 17
+    },
+    "bandas": [
+     {
+      "etiqueta": "Anemia severa",
+      "valor": "< 7.0",
+      "hasta": 6.9
+     },
+     {
+      "etiqueta": "Anemia moderada",
+      "valor": "7.0 – 9.9",
+      "desde": 7.0,
+      "hasta": 9.9
+     },
+     {
+      "etiqueta": "Anemia leve",
+      "valor": "10.0 – 10.5",
+      "desde": 10.0,
+      "hasta": 10.5
+     },
+     {
+      "etiqueta": "Sin anemia",
+      "valor": ">11.0",
+      "desde": 11.1
+     }
+    ]
+   },
+   {
+    "id": "t2",
+    "nombre": "Gestante, segundo trimestre",
+    "texto": "Segundo Trimestre < 7.0 7.0 – 9.4 9.5 – 10.4 ≥ 10.5",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 17
+    },
+    "bandas": [
+     {
+      "etiqueta": "Anemia severa",
+      "valor": "< 7.0",
+      "hasta": 6.9
+     },
+     {
+      "etiqueta": "Anemia moderada",
+      "valor": "7.0 – 9.4",
+      "desde": 7.0,
+      "hasta": 9.4
+     },
+     {
+      "etiqueta": "Anemia leve",
+      "valor": "9.5 – 10.4",
+      "desde": 9.5,
+      "hasta": 10.4
+     },
+     {
+      "etiqueta": "Sin anemia",
+      "valor": "≥ 10.5",
+      "desde": 10.5
+     }
+    ]
+   },
+   {
+    "id": "t3",
+    "nombre": "Gestante, tercer trimestre",
+    "texto": "Tercer trimestre < 7.0 7.0 -9.9 10.0 – 10.9 >11.0",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 17
+    },
+    "bandas": [
+     {
+      "etiqueta": "Anemia severa",
+      "valor": "< 7.0",
+      "hasta": 6.9
+     },
+     {
+      "etiqueta": "Anemia moderada",
+      "valor": "7.0 -9.9",
+      "desde": 7.0,
+      "hasta": 9.9
+     },
+     {
+      "etiqueta": "Anemia leve",
+      "valor": "10.0 – 10.9",
+      "desde": 10.0,
+      "hasta": 10.9
+     },
+     {
+      "etiqueta": "Sin anemia",
+      "valor": ">11.0",
+      "desde": 11.1
+     }
+    ]
+   },
+   {
+    "id": "puerpera",
+    "nombre": "Puérpera",
+    "texto": "Puérpera < 8.0 8.0 – 10.9 11.0 - 11.9 ≥ 12.0",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 17
+    },
+    "bandas": [
+     {
+      "etiqueta": "Anemia severa",
+      "valor": "< 8.0",
+      "hasta": 7.9
+     },
+     {
+      "etiqueta": "Anemia moderada",
+      "valor": "8.0 – 10.9",
+      "desde": 8.0,
+      "hasta": 10.9
+     },
+     {
+      "etiqueta": "Anemia leve",
+      "valor": "11.0 - 11.9",
+      "desde": 11.0,
+      "hasta": 11.9
+     },
+     {
+      "etiqueta": "Sin anemia",
+      "valor": "≥ 12.0",
+      "desde": 12.0
+     }
+    ]
+   },
+   {
+    "id": "mujer",
+    "nombre": "Mujer no gestante (15 años a más)",
+    "texto": "Mujeres NO Gestantes (15 años a más) < 8.0 8.0 - 10.9 11.0 - 11.9 ≥ 12.0",
+    "fuente": {
+     "documento": "nts-213-anemia",
+     "pagina": 17
+    },
+    "bandas": [
+     {
+      "etiqueta": "Anemia severa",
+      "valor": "< 8.0",
+      "hasta": 7.9
+     },
+     {
+      "etiqueta": "Anemia moderada",
+      "valor": "8.0 - 10.9",
+      "desde": 8.0,
+      "hasta": 10.9
+     },
+     {
+      "etiqueta": "Anemia leve",
+      "valor": "11.0 - 11.9",
+      "desde": 11.0,
+      "hasta": 11.9
+     },
+     {
+      "etiqueta": "Sin anemia",
+      "valor": "≥ 12.0",
+      "desde": 12.0
+     }
+    ]
+   }
+  ]
+ },
+ "qsofa": {
+  "titulo": "qSOFA obstétrico modificado",
+  "detalle": "Tres criterios de la Tabla 1 de la guía de sepsis",
+  "documento": "gpc-inmp-sepsis",
+  "tabla": {
+   "texto": "Tabla 1. Score qSOFA Obstétrico Modificado",
+   "fuente": {
+    "documento": "gpc-inmp-sepsis",
+    "pagina": 189
+   }
+  },
+  "nota_idioma": "La tabla está en inglés en la guía. La etiqueta en español es una ayuda; debajo va la fila original.",
+  "criterios": [
+   {
+    "id": "pas",
+    "etiqueta": "Presión sistólica menor de 90 mmHg",
+    "texto": "Systolic Blood Pressure(mmHg) ≥90 <90",
+    "fuente": {
+     "documento": "gpc-inmp-sepsis",
+     "pagina": 189
+    }
+   },
+   {
+    "id": "fr",
+    "etiqueta": "Frecuencia respiratoria de 25 o más por minuto",
+    "texto": "Respiratory Rate <25 breaths/minute ≥25 breaths/minute",
+    "fuente": {
+     "documento": "gpc-inmp-sepsis",
+     "pagina": 189
+    }
+   },
+   {
+    "id": "mental",
+    "etiqueta": "Estado mental alterado (no alerta)",
+    "texto": "Altered Mentation Alert Not alert",
+    "fuente": {
+     "documento": "gpc-inmp-sepsis",
+     "pagina": 189
+    }
+   }
+  ],
+  "interpretacion": {
+   "texto": "Altered mentation alone or a score of 2 or more may be associated with significant morbidity in a pregnant patient with suspected sepsis and should trigger senior medical input (obstetrican/ physician).",
+   "fuente": {
+    "documento": "gpc-inmp-sepsis",
+    "pagina": 189
+   }
+  }
+ }
+}

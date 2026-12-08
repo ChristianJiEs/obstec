@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Obstec · Soporte</title>
+<meta name="description" content="Soporte de Obstec, guía de consulta para obstetras del Perú.">
+<link rel="icon" href="icono.png">
+<style>
+  :root {
+    --guinda: #7B1E3A;
+    --dorado: #B8893B;
+    --texto: #1f1a1c;
+    --suave: #5e5458;
+    --fondo: #fbf8f6;
+    --tarjeta: #ffffff;
+    --linea: #e8e0dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --guinda: #e48aa4;
+      --dorado: #d9b36e;
+      --texto: #efe9eb;
+      --suave: #b8adb1;
+      --fondo: #161214;
+      --tarjeta: #201a1d;
+      --linea: #3a3034;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+  header { display: flex; gap: 1rem; align-items: center; border-bottom: 3px solid var(--guinda); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+  header img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+  h1 { font-size: 1.8rem; line-height: 1.2; margin: 0; color: var(--guinda); }
+  .lema { margin: .2rem 0 0; color: var(--suave); }
+  h2 { color: var(--guinda); font-size: 1.15rem; margin: 2rem 0 .5rem; }
+  h3 { font-size: 1rem; margin: 1.25rem 0 .25rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .35rem; }
+  a { color: var(--guinda); }
+  a:focus-visible { outline: 3px solid var(--dorado); outline-offset: 2px; border-radius: 2px; }
+  .contacto {
+    background: var(--tarjeta);
+    border: 1px solid var(--linea);
+    border-left: 4px solid var(--dorado);
+    border-radius: 10px;
+    padding: 1rem 1.25rem .25rem;
+  }
+  .contacto h2 { margin-top: 0; }
+  footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--linea); color: var(--suave); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icono.png" alt="">
+    <div>
+      <h1>Obstec</h1>
+      <p class="lema">Guía de consulta para obstetras del Perú</p>
+    </div>
+  </header>
+
+  <p>Obstec reúne normas técnicas del Ministerio de Salud (MINSA) con su texto literal y una base de farmacología obstétrica en la que cada dato lleva su documento y su página. Funciona sin conexión a internet.</p>
+  <p>Obstec no es una app oficial del MINSA ni de ninguna otra institución, y no reemplaza el juicio clínico ni la lectura de la norma oficial.</p>
+
+  <section class="contacto">
+    <h2>Contacto</h2>
+    <p>Christian Jimenez<br>Correo: <a href="mailto:christian.jies@gmail.com">christian.jies@gmail.com</a></p>
+  </section>
+
+  <h2>Informar un error en el contenido</h2>
+  <p>Si encuentra un texto que no coincide con la norma oficial o un dato de fármaco que le parezca equivocado, escriba al correo de contacto indicando:</p>
+  <ul>
+    <li>la norma o el fármaco;</li>
+    <li>la sección y la página que muestra la app;</li>
+    <li>lo que dice la app y lo que dice el documento oficial.</li>
+  </ul>
+  <p>Una captura de pantalla ayuda. Los textos no se corrigen a mano: si el documento oficial tiene una errata, la app muestra un aviso junto al texto original.</p>
+
+  <h2>Preguntas frecuentes</h2>
+  <h3>¿Necesito internet?</h3>
+  <p>No. Todo el contenido viene incluido en la app. Solo se usa internet para descargar actualizaciones de contenido.</p>
+  <h3>¿Cómo actualizo las normas y los fármacos?</h3>
+  <p>La app revisa si hay contenido nuevo una vez al día al abrirse. También puede hacerlo en <em>Acerca de</em> con el botón <em>Buscar actualizaciones</em>. El contenido nuevo se aplica la próxima vez que abra la app.</p>
+  <h3>¿La app guarda o envía mis datos?</h3>
+  <p>No. No hay cuentas, publicidad ni analítica. Los detalles están en la <a href="privacidad/">política de privacidad</a>.</p>
+
+  <footer>
+    Contenido publicado: versión 2026-12-08.4 · <a href="privacidad/">Política de privacidad</a>
+  </footer>
+</main>
+</body>
+</html>

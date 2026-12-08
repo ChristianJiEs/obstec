@@ -1,0 +1,631 @@
+{
+ "aviso": "Las respuestas son citas literales de las normas y guías, con su página. Las preguntas son una ayuda para repasar: no forman parte de los documentos.",
+ "mazos": [
+  {
+   "id": "hemorragia",
+   "titulo": "Hemorragia postparto y choque",
+   "tarjetas": [
+    {
+     "pregunta": "¿Cómo define la OMS la hemorragia postparto, según la guía?",
+     "texto": "la pérdida de sangre de 500 ml o más en el término de 24 horas después del parto",
+     "fuente": {
+      "documento": "gpc-inmp-hemorragia-postparto",
+      "pagina": 100
+     }
+    },
+    {
+     "pregunta": "¿Qué se entiende por hemorragia postparto primaria o precoz y cuál es su causa más frecuente en la primera hora?",
+     "texto": "Primaria o Precoz: La que ocurre dentro de las primeras 24 horas post parto. Aproximadamente el 70% de las HPP inmediatas al parto, en la primera hora, son causadas por una atonía uterina.",
+     "fuente": {
+      "documento": "gpc-inmp-hemorragia-postparto",
+      "pagina": 100
+     }
+    },
+    {
+     "pregunta": "¿Qué causas agrupa la regla de las «4 T» y qué porcentaje asigna la guía a cada una?",
+     "texto": "TONO 70% Atonía uterina TRAUMA 19% Lesiones del canal del parto TEJIDO 10% Retención de productos de la concepción TROMBINA 1% Trastornos de la coagulación",
+     "fuente": {
+      "documento": "gpc-inmp-hemorragia-postparto",
+      "pagina": 101
+     }
+    },
+    {
+     "pregunta": "¿Qué tiempo de placenta adherida corresponde a la causa «tejido» en la tabla de criterios clínicos de la HPP?",
+     "texto": "Placenta aun adherida por más de 30 minutos en alumbramiento espontáneo y por más de 15 minutos si se realizó alumbramiento activo.",
+     "fuente": {
+      "documento": "gpc-inmp-hemorragia-postparto",
+      "pagina": 103
+     }
+    },
+    {
+     "pregunta": "¿Cuáles son las premisas básicas en el diagnóstico y manejo de la hemorragia postparto?",
+     "texto": "A. Diagnóstico Precoz. B. Corrección y restitución rápida de la volemia. C. Identificación y control del origen de la hemorragia. D. Ante la persistencia del cuadro clínico no demorar el proceder quirúrgico.",
+     "fuente": {
+      "documento": "gpc-inmp-hemorragia-postparto",
+      "pagina": 104
+     }
+    },
+    {
+     "pregunta": "¿Qué relación define el índice de choque?",
+     "texto": "es el índice de choque que corresponde a la relación: Frecuencia cardiaca / Presión arterial sistólica",
+     "fuente": {
+      "documento": "gpc-inmp-hemorragia-postparto",
+      "pagina": 105
+     }
+    },
+    {
+     "pregunta": "En el manejo activo del tercer periodo, ¿cuál es el uterotónico de elección, en qué dosis, por qué vía y en qué momento?",
+     "texto": "Oxitocina es el medicamento de elección: 10 unidades intramuscular. A la salida del hombro anterior o inmediatamente luego del nacimiento.",
+     "fuente": {
+      "documento": "gpc-inmp-hemorragia-postparto",
+      "pagina": 106
+     }
+    },
+    {
+     "pregunta": "¿Con qué criterio recomienda la guía de choque hemorrágico clasificar el grado de choque e iniciar el manejo?",
+     "texto": "Se recomienda clasificar el grado de choque e iniciar el manejo con el peor parámetro clínico encontrado",
+     "fuente": {
+      "documento": "gpc-inmp-choque-hemorragico",
+      "pagina": 32
+     }
+    },
+    {
+     "pregunta": "¿Qué objetivo de presión arterial plantea la guía en el manejo general del shock hemorrágico obstétrico?",
+     "texto": "Mantener una PAS sobre 90 mm Hg o la PAM ≥ 65 mm Hg",
+     "fuente": {
+      "documento": "gpc-inmp-choque-hemorragico",
+      "pagina": 34
+     }
+    },
+    {
+     "pregunta": "¿Qué componentes tiene la triada letal del shock que la guía indica evitar?",
+     "texto": "Evitar la evolución hacia la triada letal del Shock. • Hipotermia. • Acidosis metabólica. • Trastorno de la coagulación.",
+     "fuente": {
+      "documento": "gpc-inmp-hemorragia-postparto",
+      "pagina": 110
+     }
+    },
+    {
+     "pregunta": "¿Qué parámetro de coagulación es el más sensible para indicar compromiso de la hemostasia durante la hemorragia postparto?",
+     "texto": "El nivel de fibrinógeno es el parámetro de coagulación más sensible para indicar compromiso de la hemostasia durante la hemorragia postparto, con un valor predictivo positivo de 100% cuando el valor es menor a 200 mg/dl",
+     "fuente": {
+      "documento": "gpc-inmp-hemorragia-postparto",
+      "pagina": 110
+     }
+    }
+   ]
+  },
+  {
+   "id": "hipertension",
+   "titulo": "Trastornos hipertensivos del embarazo",
+   "tarjetas": [
+    {
+     "pregunta": "¿Cuándo se diagnostica hipertensión crónica según los criterios de la guía?",
+     "texto": "Cuando la presencia de hipertensión arterial es diagnosticada previa al embarazo o antes de las 20 semanas de gestación, o no se resuelve en el periodo post parto.",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 208
+     }
+    },
+    {
+     "pregunta": "¿Cómo se recataloga el diagnóstico de hipertensión gestacional según la evolución de la presión arterial después del parto?",
+     "texto": "Este diagnóstico es momentáneo: si la PA vuelve a la normalidad antes de las 12 semanas post-parto, se cataloga como hipertensión transitoria, y si persiste después de dichas semanas, se cataloga como hipertensión crónica.",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 208
+     }
+    },
+    {
+     "pregunta": "¿Cómo define la guía la preeclampsia con criterios de severidad?",
+     "texto": "Aquella preeclampsia asociada a PA sistólica ≥160 mmHg y/o diastólica ≥110 mmHg y/o con evidencia daño de órgano blanco materno (con o sin proteinuria) o disfunción útero placentaria",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 209
+     }
+    },
+    {
+     "pregunta": "¿A partir de qué cifra de presión arterial se recomienda el uso de antihipertensivos, independientemente del tipo de trastorno hipertensivo?",
+     "texto": "Independientemente al tipo de desorden hipertensivo del embarazo, se recomienda el uso de antihipertensivos si la PA ≥ 140/90 mm Hg.",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 213
+     }
+    },
+    {
+     "pregunta": "¿Qué grupos de antihipertensivos no deben usarse en mujeres embarazadas?",
+     "texto": "Los inhibidores de la enzima convertidora de angiotensina (IECA)s y los bloqueadores de receptores de angiotensina (ARA)s no deben ser usados en mujeres embarazadas (Categoría D de la FDA).",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 214
+     }
+    },
+    {
+     "pregunta": "¿Qué dosis de ataque de sulfato de magnesio indica la Tabla N° 5 de la guía?",
+     "texto": "Dosis de ataque 4 g (40cc)",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 217
+     }
+    },
+    {
+     "pregunta": "¿Qué indica la guía ante signos y síntomas claros de toxicidad por sulfato de magnesio?",
+     "texto": "administrar gluconato de calcio 10% (10mL en 100mL de solución salina EV en 10 minutos) de manera inmediata hasta que pasen los síntomas y se puede repetir a los 20 minutos.",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 217
+     }
+    },
+    {
+     "pregunta": "¿En qué pacientes debe considerarse la neuroprotección fetal y con qué esquema?",
+     "texto": "La neuroprotección fetal debe estar considerada para pacientes con parto inminente con edad gestacional menor a 34 semanas. El esquema de tratamiento debe ser el mismo aplicado como profilaxis de convulsiones.",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 217
+     }
+    },
+    {
+     "pregunta": "¿En qué gestaciones deben administrarse corticoides antenatales y con qué esquema de betametasona?",
+     "texto": "Los corticoides antenatales deben ser administrados en caso de gestaciones menores a 34+0 semanas que están en riesgo de parto dentro de los siguientes 7 días. Betametasona 12 mg IM cada 24 horas por 2 dosis.",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 218
+     }
+    },
+    {
+     "pregunta": "Según la guía de trastornos hipertensivos, ¿qué fármacos están contraindicados en el control postparto?",
+     "texto": "Están contraindicados los fármacos ergóticos, aunque la paciente presente la PA normal en el parto.",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 219
+     }
+    },
+    {
+     "pregunta": "En la preeclampsia severa, ¿cuándo puede darse de alta a la puérpera?",
+     "texto": "En caso de preeclampsia severa no dar de alta antes de las 72 horas postparto, aunque esté asintomática.",
+     "fuente": {
+      "documento": "gpc-inmp-trastornos-hipertensivos",
+      "pagina": 219
+     }
+    }
+   ]
+  },
+  {
+   "id": "sepsis",
+   "titulo": "Sepsis obstétrica",
+   "tarjetas": [
+    {
+     "pregunta": "¿Cómo definió el tercer consenso internacional la sepsis, según la guía?",
+     "texto": "La disfunción orgánica potencialmente mortal causada por una respuesta desregulada del huésped a la infección dañando sus propios tejidos",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 188
+     }
+    },
+    {
+     "pregunta": "¿Qué implica el shock séptico según la definición que recoge la guía?",
+     "texto": "hipotensión persistente (definido como la necesidad de vasopresores para mantener la tensión arterial media ≥ 65 mmHg), y un nivel de lactato sérico > 2 mmol/L [18 mg/dL] a pesar de la reposición adecuada del volumen",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 188
+     }
+    },
+    {
+     "pregunta": "¿En qué plazo debe iniciarse la administración de antimicrobianos IV tras reconocer la sepsis o el shock séptico?",
+     "texto": "La administración de antimicrobianos IV debe hacerse tan pronto como sea posible después del reconocimiento de la sepsis y el shock séptico, dentro de la primera hora.",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 196
+     }
+    },
+    {
+     "pregunta": "¿Qué deben incluir siempre los cultivos microbiológicos de rutina en la sepsis?",
+     "texto": "Los cultivos microbiológicos de rutina apropiados siempre deben incluir al menos 2 hemocultivos (para aerobios y anaerobios).",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 196
+     }
+    },
+    {
+     "pregunta": "¿Qué duración del tratamiento antimicrobiano sugiere la guía para las infecciones más graves asociadas a sepsis?",
+     "texto": "La duración adecuada sugerida para el tratamiento antimicrobiano es 7 a 10 días para las infecciones más graves asociadas a la sepsis y el shock séptico.",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 196
+     }
+    },
+    {
+     "pregunta": "¿Qué presión arterial media inicial se recomienda en el shock séptico que requiere vasopresores?",
+     "texto": "Se recomienda una presión arterial media inicial de 65 mm Hg en pacientes con shock séptico que requieren vasopresores.",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 196
+     }
+    },
+    {
+     "pregunta": "¿Qué líquidos son de elección para la reanimación en la sepsis y el shock séptico?",
+     "texto": "Se recomiendan los cristaloides ya que son los líquidos de elección para la reanimación y el subsiguiente reemplazo del volumen intravascular en pacientes con sepsis y shock séptico.",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 197
+     }
+    },
+    {
+     "pregunta": "¿Cuál es el vasopresor de primera elección en el shock séptico?",
+     "texto": "Se recomienda la norepinefrina como vasopresor de primera elección.",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 197
+     }
+    },
+    {
+     "pregunta": "¿Qué sugiere la guía sobre el uso de hidrocortisona IV en el shock séptico?",
+     "texto": "Se sugiere no utilizar hidrocortisona IV para el tratamiento de los pacientes en shock séptico si la reanimación adecuada con líquido y vasopresores logra restaurar la estabilidad hemodinámica. En caso contrario, se sugiere administrar 200 mg/día de hidrocortisona IV.",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 197
+     }
+    },
+    {
+     "pregunta": "¿Con qué nivel de hemoglobina se recomienda transfundir glóbulos rojos en la sepsis?",
+     "texto": "Se recomienda transfundir glóbulos rojos cuando la hemoglobina sea <7,0 g/dl en los adultos, en ausencia de circunstancias extenuantes, como la isquemia miocárdica, la hipoxemia severa o la hemorragia aguda.",
+     "fuente": {
+      "documento": "gpc-inmp-sepsis",
+      "pagina": 197
+     }
+    }
+   ]
+  },
+  {
+   "id": "prenatal",
+   "titulo": "Atención prenatal",
+   "tarjetas": [
+    {
+     "pregunta": "¿Cómo define la norma la atención prenatal reenfocada?",
+     "texto": "Es la vigilancia y evaluación integral de la gestante y el feto, idealmente antes de las catorce semanas de gestación, para brindar un paquete básico de intervenciones que permita la detección oportuna de signos de alarma, factores de riesgo, la educación para el autocuidado y la participación de la familia, así como para el manejo adecuado de las complicaciones",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 4
+     }
+    },
+    {
+     "pregunta": "¿Qué es el plan de parto y de cuántas entrevistas consta?",
+     "texto": "Es un instrumento utilizado como una estrategia efectiva que busca detallar, organizar y movilizar los recursos institucionales, familiares y comunitarios para la atención oportuna de la gestante en el momento del parto. Consta de 3 entrevistas.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 6
+     }
+    },
+    {
+     "pregunta": "¿Cuántas atenciones prenatales debe recibir como mínimo cada gestante y quién debe realizar la primera o segunda?",
+     "texto": "Cumplir con lo establecido en las normas para lograr que cada gestante reciba como mínimo 6 atenciones prenatales, de las cuales por lo menos la primera o segunda atención debe ser realizada por profesional médico gineco-obstetra, en su ausencia por médico cirujano",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 8
+     }
+    },
+    {
+     "pregunta": "¿Qué incluye el examen vaginal recomendado en la primera atención prenatal?",
+     "texto": "Es recomendable realizar el examen vaginal en la primera atención prenatal, esto incluye especuloscopía para detección de vaginosis bacteriana, toma de muestra para Papanicolaou y valoración de pelvis.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 11
+     }
+    },
+    {
+     "pregunta": "¿Qué datos se precisan en la anamnesis de la primera atención prenatal?",
+     "texto": "Precisar los datos de filiación, antecedentes familiares, antecedentes personales, antecedentes obstétricos, evaluar la edad gestacional e indagar sobre violencia y salud mental.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 12
+     }
+    },
+    {
+     "pregunta": "¿En qué plazo debe programarse la segunda atención prenatal y con qué fin?",
+     "texto": "Programar la cita de la segunda atención prenatal con el médico para evaluar los resultados de exámenes de laboratorio, dicha cita no deberá exceder los 15 días de la primera consulta",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 14
+     }
+    },
+    {
+     "pregunta": "¿Qué prueba debe realizarse a toda gestante en las atenciones prenatales posteriores para detectar proteinuria?",
+     "texto": "Realizar prueba de proteinuria con ácido sulfosalicílico o tira reactiva en toda gestante.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    },
+    {
+     "pregunta": "¿Qué debe determinarse en la atención prenatal a partir de las 28 semanas?",
+     "texto": "A partir de las 28 semanas: Determinar la situación, posición, presentación fetal y número de fetos.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    },
+    {
+     "pregunta": "¿Qué implica la presencia de signos y síntomas de alarma durante la gestación y cuáles enumera la norma en primer lugar?",
+     "texto": "Su presencia obliga a referir inmediatamente al establecimiento de salud con mayor capacidad resolutiva, según el caso para su atención: Náuseas y vómitos incoercibles. Disuria. Fiebre/escalofríos. Sangrado vaginal. Desmayo o mareos. Convulsiones.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "pregunta": "¿Qué indica la norma para la gestante que no ha tenido su parto al cumplir las 40 semanas?",
+     "texto": "Se debe referir a las gestantes que no han tenido su parto hasta cumplidas las 40 semanas, a los establecimientos que cumplen FONE informándoles previamente el motivo de la referencia.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "parto-puerperio",
+   "titulo": "Parto y puerperio",
+   "tarjetas": [
+    {
+     "pregunta": "¿Cómo define la norma el parto?",
+     "texto": "Es la expulsión o extracción fuera del útero del producto de la concepción de 22 o más semanas de edad gestacional y de 500 gramos o más de peso, más los anexos (placenta, cordón umbilical y membranas).",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 6
+     }
+    },
+    {
+     "pregunta": "¿Qué deben considerar los establecimientos sin casa de espera respecto al internamiento de la gestante en trabajo de parto?",
+     "texto": "Los establecimientos que no cuentan con casa de espera deben considerar el internamiento antes de los 4 cm de dilatación considerando las siguientes variables: distancia del establecimiento a la casa, la accesibilidad geográfica, el grado de estrés de la gestante (adolescente, pródromo prolongado, feto valioso, gestante no controlada, etc.) y otros factores de riesgo.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 17
+     }
+    },
+    {
+     "pregunta": "¿Desde cuántos centímetros de dilatación se elabora el partograma de la OMS?",
+     "texto": "Elaborar el partograma de la OMS a partir de los 4 cm. de dilatación, controlando la evolución del trabajo de parto y funciones vitales.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 18
+     }
+    },
+    {
+     "pregunta": "¿Qué prácticas deben evitarse durante el trabajo de parto normal?",
+     "texto": "Durante el trabajo de parto normal se debe evitar: Realizar más de 4 tactos vaginales. Realizar ruptura artificial de membrana Rutinas innecesarias como: hidratación endovenosa, rasurado, enema evacuante.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 18
+     }
+    },
+    {
+     "pregunta": "¿A qué gestantes se realiza el tamizaje con prueba rápida para VIH y sífilis durante la atención del parto?",
+     "texto": "Realizar el tamizaje con prueba rápida para VIH y sífilis a toda gestante que no cuenta con resultados previos o con una antigüedad mayor de 6 meses.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 19
+     }
+    },
+    {
+     "pregunta": "Durante el expulsivo, ¿qué indica la norma sobre la maniobra de Kristeler, el control de la cabeza y el periné?",
+     "texto": "Evitar realizar maniobras de Kristeler Controlar la expulsión de la cabeza colocando la palma de la mano entre los parietales y el occipital, manteniendo la cabeza flexionada. Proteger el periné (con la otra mano) y restringir la episiotomía",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 19
+     }
+    },
+    {
+     "pregunta": "¿Qué se hace si hay cordón alrededor del cuello del bebé tras la expulsión de la cabeza?",
+     "texto": "Verificar si hay presencia de cordón alrededor del cuello. En caso de encontrarse cordón suelto deslícelo por encima de la cabeza y si está ajustado píncelo con dos pinzas y córtelo.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 19
+     }
+    },
+    {
+     "pregunta": "¿En qué consiste la maniobra de Brandt Andrews?",
+     "texto": "Realizar la maniobra de Brandt Andrews, que consta de una tracción controlada del cordón umbilical con una mano y con la palma de la otra mano realizar la contra tracción para evitar la inversión uterina.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 20
+     }
+    },
+    {
+     "pregunta": "¿Cuándo empieza y cuánto dura el puerperio, según la norma?",
+     "texto": "Etapa biológica que se inicia al término de la expulsión de la placenta y se considera que dura seis semanas o 42 días.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 6
+     }
+    },
+    {
+     "pregunta": "En el puerperio mediato, ¿qué signos se vigilan para detectar tempranamente hemorragia e infección puerperal?",
+     "texto": "Detectar tempranamente las complicaciones como hemorragia e infección puerperal, vigilando los signos vitales y detectando la presencia de taquicardia, fiebre, taquipnea, sub involución uterina, hipersensibilidad a la palpación uterina y loquios fétidos.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 22
+     }
+    },
+    {
+     "pregunta": "¿Qué atención se brinda a la puérpera que ha sufrido el fallecimiento de su recién nacido?",
+     "texto": "Brindar atención diferenciada y apoyo emocional a las puérperas que han sufrido la pérdida (fallecimiento) de su recién nacida/o. Se recomendará la supresión de la lactancia por medios disponibles.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 22
+     }
+    }
+   ]
+  },
+  {
+   "id": "anemia",
+   "titulo": "Anemia y suplementación en la gestante",
+   "tarjetas": [
+    {
+     "pregunta": "¿Cuál es la principal causa de anemia en las gestantes, según la directiva sanitaria?",
+     "texto": "En las gestantes, la principal causa de la anemia es la deficiencia de hierro (75-80% de los casos), en una fracción más pequeña, se encuentran otras causas, como la deficiencia de folato y/o de la vitamina B12, así como por la presencia de enfermedades inflamatorias o infecciosas",
+     "fuente": {
+      "documento": "ds-069-anemia-gestantes",
+      "pagina": 20
+     }
+    },
+    {
+     "pregunta": "¿Cuál es la prueba primaria para identificar anemia?",
+     "texto": "La medición de la concentración sérica de hemoglobina es la prueba primaria para identificar anemia.",
+     "fuente": {
+      "documento": "ds-069-anemia-gestantes",
+      "pagina": 16
+     }
+    },
+    {
+     "pregunta": "¿Desde qué semana, con qué dosis y hasta cuándo se suplementa a la gestante para prevenir la anemia?",
+     "texto": "Se inicia a partir de la semana 14 de gestación, previo descarte de anemia por deficiencia de hierro, con 60 mg de hierro elemental + 400 ug de ácido fólico hasta 30 días después del parto.",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 14
+     }
+    },
+    {
+     "pregunta": "¿Qué se hace si la gestante no inició la suplementación preventiva en la semana 14?",
+     "texto": "De no iniciar en la semana 14 de gestación, se suplementa en la primera atención prenatal, independientemente de la edad gestacional.",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 14
+     }
+    },
+    {
+     "pregunta": "¿Cómo se ajusta la dosis si la gestante presenta efectos adversos al sulfato ferroso?",
+     "texto": "De presentar la gestante, efectos adversos al sulfato ferroso, se disminuye la dosis a 30 mg de hierro elemental por día y se aumenta gradualmente en un lapso de 4 a 5 días, según tolerancia, hasta completar la dosis de 60 mg.",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 14
+     }
+    },
+    {
+     "pregunta": "¿Qué debe acompañar a la indicación de la suplementación en la gestante?",
+     "texto": "La indicación de la suplementación debe ir acompañada de la consejería nutricional, debiendo recibir al menos una atención nutricional en cada trimestre",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 14
+     }
+    },
+    {
+     "pregunta": "¿Con qué dosis diaria se inicia el tratamiento de la anemia por deficiencia de hierro en gestantes y puérperas?",
+     "texto": "Iniciar oportunamente con una dosis diaria de 120 mg de hierro elemental más 800 ug de ácido fólico",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 20
+     }
+    },
+    {
+     "pregunta": "Durante el tratamiento de la anemia, ¿con qué frecuencia se controla la hemoglobina en la gestante y la puérpera?",
+     "texto": "En la gestante y puérpera se realiza cada 4 semanas hasta que la hemoglobina alcance el valor normal.",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 23
+     }
+    },
+    {
+     "pregunta": "¿Qué cantidad de alimentos ricos en hierro de origen animal deben consumir diariamente las gestantes para prevenir la anemia?",
+     "texto": "Para prevenir la anemia, las gestantes deben consumir diariamente preparaciones que contengan 5 cucharadas o un filete (como la palma de la mano) de sangrecita, hígado, carne de res, y otras vísceras oscuras.",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 32
+     }
+    },
+    {
+     "pregunta": "¿Qué riesgos describe la norma para el bebé y la madre si la gestante presenta anemia durante el embarazo?",
+     "texto": "Si la gestante presenta anemia durante el embarazo, el/la bebé tiene más riesgo de nacer prematuramente o con bajo peso y con muy pocas reservas de este mineral, aumenta las probabilidades de que su bebe presente anemia en los primeros meses de vida, así mismo aumenta el riesgo de mortalidad de la madre.",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 32
+     }
+    }
+   ]
+  },
+  {
+   "id": "vacunas",
+   "titulo": "Vacunas en la gestante",
+   "tarjetas": [
+    {
+     "pregunta": "¿Cuál es la indicación de la vacuna Tdap?",
+     "texto": "Vacunación en cada embarazo para la inmunización pasiva contra la tos ferina.",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 36
+     }
+    },
+    {
+     "pregunta": "¿En qué semanas de gestación se aplica la Tdap y con qué frecuencia?",
+     "texto": "Gestantes una dosis de Tdap entre 20 a 36 semanas de gestación y en cada gestación,",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 36
+     }
+    },
+    {
+     "pregunta": "¿Cuál es la vía y el sitio de administración de la Tdap?",
+     "texto": "Vía intramuscular en la parte superior de la cara lateral externa del brazo, (región deltoides).",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 36
+     }
+    },
+    {
+     "pregunta": "¿Cuáles son las contraindicaciones de la vacuna Tdap?",
+     "texto": "Hipersensibilidad a los principios activos o algún excipiente. Hipersensibilidad después de la administración previa de una vacuna contra la difteria, el tétano y la tos ferina.",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 36
+     }
+    },
+    {
+     "pregunta": "¿Qué esquema de vacuna contra el virus respiratorio sincitial (VRS) se aplica a la gestante?",
+     "texto": "Dosis única de 0.5 ml para gestantes entre 32 a 36 semanas de gestación, en periodo estacional (Abril – septiembre)",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 42
+     }
+    },
+    {
+     "pregunta": "¿Qué es el periodo estacional del VRS y qué meses comprende en el Perú?",
+     "texto": "Tiempo en el cual se concentra la mayor circulación y cantidad de casos por VRS (ambulatorios y hospitalizaciones), en el Perú comprendido entre los meses de abril y septiembre, según vigilancia epidemiológica nacional.",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 11
+     }
+    },
+    {
+     "pregunta": "¿Qué grupos poblacionales incluye la intervención estratégica contra el VRS?",
+     "texto": "La intervención estratégica incluye 02 grupos poblacionales: Gestantes de 32 a 36 semanas de embarazo en el periodo estacional. Recién nacidos y lactantes menores de 6 meses, nacidos en el periodo estacional.",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 11
+     }
+    },
+    {
+     "pregunta": "Si una gestante inicia el esquema de hepatitis B durante el embarazo, ¿qué indica la norma respecto al parto?",
+     "texto": "Una vez iniciado el esquema debe completar su esquema, aún después del parto.",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 48
+     }
+    },
+    {
+     "pregunta": "¿Cuáles son las contraindicaciones de la vacuna SPR (sarampión, paperas, rubéola)?",
+     "texto": "Reacción alérgica severa (anafilaxia) a una dosis previa de la vacuna. Reacción a los componentes de la vacuna. (Huevo, gelatina, Neomicina). Paciente con inmunodeficiencia grave, gestantes",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 28
+     }
+    },
+    {
+     "pregunta": "¿Qué recomienda la norma sobre la vacunación contra la rubéola en el embarazo y por qué?",
+     "texto": "En el embarazo, la recomendación es no vacunar contra la rubeola es para no asociar la vacuna con complicaciones que eventualmente pueden ocurrir durante la gestación.",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 30
+     }
+    }
+   ]
+  }
+ ]
+}

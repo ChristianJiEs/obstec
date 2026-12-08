@@ -1,0 +1,30 @@
+{
+ "_nota": "Citas literales que acompañan a la calculadora de edad gestacional. Cada texto se cotejó con la imagen de su página (PDF). El cálculo en sí es aritmética de fechas: semanas y días cumplidos desde la FUR; las fechas de 37, 40 y 42 semanas suman 259, 280 y 294 días a la FUR.",
+ "citas": [
+  {
+   "titulo": "Qué es la FUR",
+   "texto": "Se define la FUR como el primer día del último periodo menstrual y para tener mayor exactitud con la fecha considerar que los ciclos menstruales sean regulares de 24 a 32 días y que no haya uso de anticonceptivos hormonales ni lactancia materna por lo menos dos meses antes de la FUR.",
+   "fuente": {"documento": "INMP_GPC-obstetricia-2023", "pagina": 338}
+  },
+  {
+   "titulo": "FUR y ecografía",
+   "texto": "Si la discrepancia entre la edad gestacional obtenida por la FUR y la LCN fue menor o igual a 7 días consideramos la edad gestacional por la FUR como correcta.",
+   "fuente": {"documento": "INMP_GPC-obstetricia-2023", "pagina": 338}
+  },
+  {
+   "titulo": "Parto pretérmino",
+   "texto": "Se denomina así al que ocurre entre las 22 y 37 semanas de gestación (entre los 154 de 258 días, contados a partir del 1er día de la última menstruación normal y con fecha confiable).",
+   "fuente": {"documento": "INMP_GPC-obstetricia-2023", "pagina": 11}
+  },
+  {
+   "titulo": "Recién nacido normal o sano",
+   "texto": "Todo recién nacido con peso mayor o igual a 2,500 g hasta 3,999 g, cuya edad gestacional es igual o mayor de 37 semanas y menor de 42 semanas, nacido de parto eutócico o distócico y que no presenta patología o alguna manifestación clínica detectada.",
+   "fuente": {"documento": "nts-214-salud-neonatal", "pagina": 7}
+  },
+  {
+   "titulo": "Gestantes que llegan a 40 semanas",
+   "texto": "Se debe referir a las gestantes que no han tenido su parto hasta cumplidas las 40 semanas, a los establecimientos que cumplen FONE informándoles previamente el motivo de la referencia.",
+   "fuente": {"documento": "nts-105-salud-materna", "pagina": 16}
+  }
+ ]
+}

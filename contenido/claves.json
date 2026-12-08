@@ -1,0 +1,178 @@
+{
+ "aviso": "Cada paso es una cita literal de la guía, con su página: tócalo para verla en el original. La selección y el orden de los pasos son una ayuda de consulta rápida; no reemplazan la guía completa ni el juicio clínico.",
+ "claves": [
+  {
+   "id": "roja",
+   "nombre": "Clave roja",
+   "condicion": "Hemorragia obstétrica y choque hemorrágico",
+   "documentos": [
+    "gpc-inmp-hemorragia-postparto",
+    "gpc-inmp-choque-hemorragico",
+    "gpc-minsa-hemorragia-intraparto-postparto",
+    "gpc-minsa-shock-hipovolemico"
+   ],
+   "condiciones_farmacos": ["Hemorragia postparto", "Choque hemorrágico"],
+   "bloques": [
+    {
+     "titulo": "Reconocer",
+     "pasos": [
+      {"texto": "la pérdida de sangre de 500 ml o más en el término de 24 horas después del parto", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 100}},
+      {"texto": "algunos autores definen la HPP, como aquella hemorragia de una cuantía tal, que produce compromiso hemodinámico de la paciente.", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 100}},
+      {"texto": "Las causas de la HPP pueden ser simplificadas en el análisis de acción, conocido como las “4 T”, para la búsqueda de la causa de una hemorragia durante la activación de una Clave Roja:", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 100}}
+     ]
+    },
+    {
+     "titulo": "Minuto 0: activar la clave roja",
+     "pasos": [
+      {"texto": "Requiere presencia de Equipo de Respuesta a CLAVE: Ginecobstetra, Anestesiólogo, Intensivista, Obstetriz, Enfermera, Técnico de Enfermería, Técnico de laboratorio.", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 109}},
+      {"texto": "Alerta a UCIM, CENTRO QUIRURGICO, LABORATORIO Y BANCO DE SANGRE", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 109}}
+     ]
+    },
+    {
+     "titulo": "Minuto 1: oxigenar y restablecer la volemia",
+     "pasos": [
+      {"texto": "Verificar y garantizar vía aérea permeable y Administrar Oxígeno al 100% a 10 litros por minuto", "fuente": {"documento": "gpc-inmp-choque-hemorragico", "pagina": 35}},
+      {"texto": "Canalizar DOS vías venosas periféricas con catéter N° 16-18, de no ser posible valorar con intensivista y/o anestesiólogo colocar vía central.", "fuente": {"documento": "gpc-inmp-choque-hemorragico", "pagina": 35}},
+      {"texto": "Cubrir con mantas para evitar hipotermia.", "fuente": {"documento": "gpc-inmp-choque-hemorragico", "pagina": 35}},
+      {"texto": "Colocar sonda vesical y medir diuresis cada 30 minutos.", "fuente": {"documento": "gpc-inmp-choque-hemorragico", "pagina": 35}},
+      {"texto": "Solución de Cristaloides (ClNa 0.9% o Solución poli electrolítica), Colocar infusión de 1000 cc, pasa 500 cc a chorro en 10 minutos, regular goteo de acuerdo a respuesta en los signos vitales.", "fuente": {"documento": "gpc-inmp-choque-hemorragico", "pagina": 35}},
+      {"texto": "Si resultado de hemoglobina inferior a 8 g, pasar 02 paquetes globulares", "fuente": {"documento": "gpc-inmp-choque-hemorragico", "pagina": 35}}
+     ]
+    },
+    {
+     "titulo": "Tratar la causa: atonía uterina",
+     "pasos": [
+      {"texto": "Instalar vía endovenosa segura con NaCl 0,9% 1000 ml más 40 UI de oxitocina. e infundir a una velocidad inicial de 40 gotas por minuto e ir aumentando según el tono uterino y el sangrado.", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 107}},
+      {"texto": "Administrar 0.2 mg de Ergometrina por vía intramuscular, que se puede repetir en a los 20 minutos", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 107}},
+      {"texto": "Aplicar de manera simultánea, Misoprostol 800 a 1000 µg intrarectal", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 107}},
+      {"texto": "Si persiste sangrado valorar conducta quirúrgica: sutura compresiva y/o histerectomía", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 107}}
+     ]
+    },
+    {
+     "titulo": "Minuto 20 a 60: estabilizar",
+     "pasos": [
+      {"texto": "Dosis de 1 gramo en 10 ml (100 mg/mL) intravenoso a 1mL/ min (a pasar en 10 minutos), con una segunda dosis de 1 gramo intravenoso a los 30 minutos si el sangrado continúa.", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 110}},
+      {"texto": "Evitar la evolución hacia la triada letal del Shock.", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 110}},
+      {"texto": "Si sangrado persiste procede a intervención quirúrgica", "fuente": {"documento": "gpc-inmp-hemorragia-postparto", "pagina": 110}}
+     ]
+    },
+    {
+     "titulo": "Primer nivel de atención (MINSA 2006)",
+     "pasos": [
+      {"texto": "Colocar vía endovenosa segura con ClNa 9‰ 1000 cc con oxitocina (20 UI o 2 ampollas de 10 UI), a razón de 40 a 60 gotas por minuto, por catéter endovenoso N° 18.", "fuente": {"documento": "gpc-minsa-hemorragia-intraparto-postparto", "pagina": 44}},
+      {"texto": "Si el sangrado es abundante, colocar segunda vía solo con ClNa 9‰ 1000 cc, pasar 500 cc a chorro y continuar a 30 gotas por minuto.", "fuente": {"documento": "gpc-minsa-hemorragia-intraparto-postparto", "pagina": 44}},
+      {"texto": "Masaje uterino externo y bimanual si se encuentra personal profesional capacitado.", "fuente": {"documento": "gpc-minsa-hemorragia-intraparto-postparto", "pagina": 44}},
+      {"texto": "Aplicar Ergometrina 1 ampolla (0,2 mg) intramuscular con presión arterial en valores normales, sin preeclampsia. Se puede repetir a los 15 minutos.", "fuente": {"documento": "gpc-minsa-hemorragia-intraparto-postparto", "pagina": 45}},
+      {"texto": "Referir con monitoreo continuo y con profesional capacitado en manejo del shock hipovolémico.", "fuente": {"documento": "gpc-minsa-hemorragia-intraparto-postparto", "pagina": 45}}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "azul",
+   "nombre": "Clave azul",
+   "condicion": "Preeclampsia con criterios de severidad y eclampsia",
+   "documentos": [
+    "gpc-inmp-trastornos-hipertensivos",
+    "gpc-minsa-trastornos-hipertensivos"
+   ],
+   "condiciones_farmacos": ["Preeclampsia con criterios de severidad", "Eclampsia"],
+   "bloques": [
+    {
+     "titulo": "Reconocer",
+     "pasos": [
+      {"texto": "La PA requiere tratamiento urgente en un ambiente monitorizado cuando es ≥ 160/110 mmHg.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 215}}
+     ]
+    },
+    {
+     "titulo": "Sulfato de magnesio",
+     "pasos": [
+      {"texto": "Mujeres con eclampsia deben recibir sulfato de magnesio para prevenir convulsiones recurrentes.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 216}},
+      {"texto": "Mujeres con preeclampsia con hipertensión severa, o signos, síntomas de severidad por alteración materna deben recibir sulfato de magnesio para prevenir eclampsia.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 216}},
+      {"texto": "Dosis de ataque 4 g (40cc)", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 217}},
+      {"texto": "Dosis de mantenimiento 1 g (10cc)/hora", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 217}},
+      {"texto": "En caso de eclampsia se administrará 40cc (4gr) en 20 minutos y se continuará con 20cc (2 gr) por hora.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 217}},
+      {"texto": "administrar gluconato de calcio 10% (10mL en 100mL de solución salina EV en 10 minutos) de manera inmediata hasta que pasen los síntomas y se puede repetir a los 20 minutos.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 217}},
+      {"texto": "La infusión de SO4Mg se mantendrá hasta 24 horas post-parto.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 219}}
+     ]
+    },
+    {
+     "titulo": "Antihipertensivos",
+     "pasos": [
+      {"texto": "Usar nifedipino de 10mg VO condicional a hipertensión severa (PA sistólica ≥160mmHg y/o diastólica ≥ 110mmHg).", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 215}},
+      {"texto": "La hipertensión severa debe ser tratada con los agentes de primera línea: nifedipino oral, labetalol oral, labetalol EV.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 218}},
+      {"texto": "No exceder la dosis máxima de labetalol EV de 300mg en total de un curso de tratamiento", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 218}},
+      {"texto": "Los fármacos antihipertensivos deben reducirse o suspenderse si la PA diastólica cae <80 mm Hg.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 215}}
+     ]
+    },
+    {
+     "titulo": "Vigilancia y otras medidas",
+     "pasos": [
+      {"texto": "Diuresis horaria mediante sonda Foley y balance hídrico cada 24 horas.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 215}},
+      {"texto": "Los corticoides antenatales deben ser administrados en caso de gestaciones menores a 34+0 semanas que están en riesgo de parto dentro de los siguientes 7 días. Betametasona 12 mg IM cada 24 horas por 2 dosis.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 218}},
+      {"texto": "Todas las pacientes con un episodio de eclampsia deben tener una evaluación imagenológica cerebral.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 219}},
+      {"texto": "Están contraindicados los fármacos ergóticos, aunque la paciente presente la PA normal en el parto.", "fuente": {"documento": "gpc-inmp-trastornos-hipertensivos", "pagina": 219}}
+     ]
+    },
+    {
+     "titulo": "Primer nivel de atención (MINSA 2006)",
+     "pasos": [
+      {"texto": "Colocar dos vías endovenosas seguras: Una con ClNa 9‰ a 40 gotas por minuto.", "fuente": {"documento": "gpc-minsa-trastornos-hipertensivos", "pagina": 64}},
+      {"texto": "Otra vía con 10 gr de sulfato de magnesio (5 ampollas al 20%) diluidos en 1 litro de ClNa 9‰, pasar 400 cc. a chorro y luego mantener a 30 gotas/minutos.", "fuente": {"documento": "gpc-minsa-trastornos-hipertensivos", "pagina": 64}},
+      {"texto": "El uso del sulfato de magnesio obliga a monitorizar estrictamente la frecuencia respiratoria, los reflejos osteotendinosos y la diuresis materna.", "fuente": {"documento": "gpc-minsa-trastornos-hipertensivos", "pagina": 64}},
+      {"texto": "Si la presión sistólica y/o diastólica se eleva en 30 mmHg en relación con la presión arterial inicial, o la presión arterial es mayor de 160/110 mmHg, administrar Nifedipino 10 mg vía oral, se puede repetir a los 30 minutos.", "fuente": {"documento": "gpc-minsa-trastornos-hipertensivos", "pagina": 64}},
+      {"texto": "Asegurar permeabilidad de la vía aérea (tubo de Mayo).", "fuente": {"documento": "gpc-minsa-trastornos-hipertensivos", "pagina": 64}}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "amarilla",
+   "nombre": "Clave amarilla",
+   "condicion": "Sepsis y shock séptico",
+   "documentos": [
+    "gpc-inmp-sepsis",
+    "gpc-minsa-sepsis"
+   ],
+   "condiciones_farmacos": ["Sepsis y shock séptico"],
+   "bloques": [
+    {
+     "titulo": "Reconocer",
+     "pasos": [
+      {"texto": "Criterios de Síndrome de Respuesta Inflamatoria Sistémica (SIRS): Temperatura: Mayor de 38 o menor de 36º C. Taquicardia materna: FC mayor de 90 x min. Taquípnea: FR mayor de 20 x min. Fórmula leucocitaria: mayor de 12,000 o menor de 4,000 ó desviación izquierda (abastonados mayor de 10%).", "fuente": {"documento": "gpc-minsa-sepsis", "pagina": 71}},
+      {"texto": "En shock séptico: Pulso rápido y débil. Presión arterial baja: sistólica menor de 90 mmHg. Palidez. Sudoración o piel fría y húmeda. Ansiedad, confusión o inconciencia. Oliguria (orina menor de 0,5 ml x kg de peso x hora).", "fuente": {"documento": "gpc-minsa-sepsis", "pagina": 71}},
+      {"texto": "Comenzar inmediatamente el tratamiento y la reanimación de la sepsis y el shock séptico ya que son emergencias médicas.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 195}}
+     ]
+    },
+    {
+     "titulo": "Primera hora: cultivos y antibióticos",
+     "pasos": [
+      {"texto": "La administración de antimicrobianos IV debe hacerse tan pronto como sea posible después del reconocimiento de la sepsis y el shock séptico, dentro de la primera hora.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 196}},
+      {"texto": "En los pacientes con sospecha de sepsis o shock séptico se recomienda realizar cultivos microbiológicos (incluyendo el hemocultivo) antes de comenzar la terapia antimicrobiana, si es que esta elección no provoca un retraso en el inicio de los antimicrobianos.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 196}},
+      {"texto": "Se sugiere la terapia combinada empírica (usando al menos 2 antibióticos de diferentes clases) para los patógenos bacterianos más probables involucrados en el shock séptico.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 196}},
+      {"texto": "Corioamnionitis Ceftriaxona + clindamicina. Agregar cobertura anaeróbica con metronidazol si se requiere parto por cesárea.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 200}},
+      {"texto": "Endometritis Ampicilina, gentamicina y metronidazol (o clindamicina). Alternativamente puede usar cefotaxima o ceftriaxona más metronidazol.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 200}}
+     ]
+    },
+    {
+     "titulo": "Fluidos y vasopresores",
+     "pasos": [
+      {"texto": "En la reanimación de la hipoperfusión inducida por sepsis se recomienda administrar al menos 30 ml/kg de líquidos cristaloides IV en las primeras 3 horas.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 195}},
+      {"texto": "Se recomienda una presión arterial media inicial de 65 mm Hg en pacientes con shock séptico que requieren vasopresores.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 196}},
+      {"texto": "Guiar la reanimación para normalizar el lactato en pacientes con niveles elevados de lactato como marcador de hipoperfusión tisular.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 196}},
+      {"texto": "Se recomienda la norepinefrina como vasopresor de primera elección.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 197}},
+      {"texto": "Se sugiere no utilizar hidrocortisona IV para el tratamiento de los pacientes en shock séptico si la reanimación adecuada con líquido y vasopresores logra restaurar la estabilidad hemodinámica. En caso contrario, se sugiere administrar 200 mg/día de hidrocortisona IV.", "fuente": {"documento": "gpc-inmp-sepsis", "pagina": 197}}
+     ]
+    },
+    {
+     "titulo": "Primer nivel de atención (MINSA 2006)",
+     "pasos": [
+      {"texto": "Iniciar tratamiento antibiótico si cuenta con personal capacitado: Ampicilina 1 gr EV, Gentamicina 80 mg EV, si la paciente no manifiesta alergia medicamentosa.", "fuente": {"documento": "gpc-minsa-sepsis", "pagina": 72}},
+      {"texto": "Continuar tratamiento antibiótico: Ampicilina 1 gr EV cada 6 horas, más Gentamicina 5 mg/kg peso corporal. EV cada 24 horas.", "fuente": {"documento": "gpc-minsa-sepsis", "pagina": 72}},
+      {"texto": "Referir inmediatamente a establecimiento con FONE con oxígenoterapia a través de cánula nasal a 3 litros por minuto.", "fuente": {"documento": "gpc-minsa-sepsis", "pagina": 73}}
+     ]
+    }
+   ]
+  }
+ ]
+}

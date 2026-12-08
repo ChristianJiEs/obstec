@@ -1,0 +1,8855 @@
+{
+ "version": "2026-12-08.4",
+ "temas": [
+  {
+   "id": "emergencias",
+   "nombre": "Emergencias obstétricas"
+  },
+  {
+   "id": "materna",
+   "nombre": "Embarazo y parto"
+  },
+  {
+   "id": "neonatal",
+   "nombre": "Recién nacido"
+  },
+  {
+   "id": "ssr",
+   "nombre": "Salud sexual y reproductiva"
+  },
+  {
+   "id": "its",
+   "nombre": "ITS, VIH y hepatitis"
+  },
+  {
+   "id": "prevencion",
+   "nombre": "Vacunas, anemia y prevención"
+  },
+  {
+   "id": "gestion",
+   "nombre": "Gestión y calidad"
+  }
+ ],
+ "urgencias": [
+  "Hemorragia postparto",
+  "Preeclampsia con criterios de severidad",
+  "Eclampsia",
+  "Sepsis y shock séptico",
+  "Choque hemorrágico",
+  "Amenaza de parto pretérmino",
+  "Rotura prematura de membranas"
+ ],
+ "normas": [
+  {
+   "id": "nts-246-inmunizaciones",
+   "codigo": "NTS N° 246-MINSA/DGIESP-2026",
+   "titulo": "Norma Técnica de Salud que establece el Esquema Nacional de Inmunizaciones",
+   "resolucion": "R.M. N° 561-2026/MINSA",
+   "fecha": "2026-06-12",
+   "tieneModificatorias": false,
+   "corto": "Esquema Nacional de Inmunizaciones",
+   "tema": "prevencion",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 143,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 561-2026/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1 Objetivo General:",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2 Objetivo Específico:",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1. DEFINICIONES OPERATIVAS:",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.2. ACRÓNIMOS/SIGLAS/SÍMBOLOS",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 14
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.1. VACUNAS DEL ESQUEMA NACIONAL:",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s38",
+     "titulo": "6.2. ESQUEMA DE VACUNACIÓN POR CURSO DE VIDA",
+     "nivel": 2,
+     "pagina": 48
+    },
+    {
+     "ancla": "s45",
+     "titulo": "6.3. ESQUEMA DE VACUNACIÓN PARA CASOS ESPECIALES",
+     "nivel": 2,
+     "pagina": 51
+    },
+    {
+     "ancla": "s50",
+     "titulo": "6.4. ESTRATEGIAS DE INTERVENCIÓN EN LA VACUNACIÓN",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s58",
+     "titulo": "6.5. INTERVENCIÓN POR NIVELES DE ATENCIÓN",
+     "nivel": 2,
+     "pagina": 61
+    },
+    {
+     "ancla": "s59",
+     "titulo": "6.6. COMPONENTES:",
+     "nivel": 2,
+     "pagina": 62
+    },
+    {
+     "ancla": "s73",
+     "titulo": "6.7. FACTOR PÉRDIDA DE FRASCOS MULTIDOSIS/DOSIS NO UTILIZADAS",
+     "nivel": 2,
+     "pagina": 75
+    },
+    {
+     "ancla": "s77",
+     "titulo": "6.8. MANEJO DE RIESGOS EN LAS VACUNAS",
+     "nivel": 2,
+     "pagina": 77
+    },
+    {
+     "ancla": "s80",
+     "titulo": "6.9. MANEJO DE RESIDUOS SÓLIDOS",
+     "nivel": 2,
+     "pagina": 78
+    },
+    {
+     "ancla": "s81",
+     "titulo": "6.10. ACCIONES DE PROMOCION DE LA SALUD",
+     "nivel": 2,
+     "pagina": 78
+    },
+    {
+     "ancla": "s85",
+     "titulo": "VII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 79
+    },
+    {
+     "ancla": "s86",
+     "titulo": "7.1 Nivel Nacional",
+     "nivel": 2,
+     "pagina": 79
+    },
+    {
+     "ancla": "s87",
+     "titulo": "7.2 Nivel Regional",
+     "nivel": 2,
+     "pagina": 79
+    },
+    {
+     "ancla": "s88",
+     "titulo": "7.3 Nivel Local",
+     "nivel": 2,
+     "pagina": 80
+    },
+    {
+     "ancla": "s89",
+     "titulo": "VIII. DISPOSICIONES FINALES (SITUACIONES ESPECIALES)",
+     "nivel": 1,
+     "pagina": 80
+    },
+    {
+     "ancla": "s90",
+     "titulo": "8.1 Vacunación Frente a enfermedades emergentes",
+     "nivel": 2,
+     "pagina": 80
+    },
+    {
+     "ancla": "s91",
+     "titulo": "IX. ANEXOS",
+     "nivel": 1,
+     "pagina": 80
+    },
+    {
+     "ancla": "s92",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 82
+    },
+    {
+     "ancla": "s93",
+     "titulo": "ANEXO 2",
+     "nivel": 2,
+     "pagina": 83
+    },
+    {
+     "ancla": "s94",
+     "titulo": "ANEXO 3",
+     "nivel": 2,
+     "pagina": 85
+    },
+    {
+     "ancla": "s95",
+     "titulo": "ANEXO 4",
+     "nivel": 2,
+     "pagina": 86
+    },
+    {
+     "ancla": "s96",
+     "titulo": "ANEXO 5",
+     "nivel": 2,
+     "pagina": 88
+    },
+    {
+     "ancla": "s97",
+     "titulo": "ANEXO 6",
+     "nivel": 2,
+     "pagina": 93
+    },
+    {
+     "ancla": "s98",
+     "titulo": "ANEXO 7",
+     "nivel": 2,
+     "pagina": 99
+    },
+    {
+     "ancla": "s99",
+     "titulo": "ANEXO 8",
+     "nivel": 2,
+     "pagina": 101
+    },
+    {
+     "ancla": "s100",
+     "titulo": "ANEXO 9",
+     "nivel": 2,
+     "pagina": 103
+    },
+    {
+     "ancla": "s101",
+     "titulo": "ANEXO 10",
+     "nivel": 2,
+     "pagina": 104
+    },
+    {
+     "ancla": "s102",
+     "titulo": "ANEXO 11",
+     "nivel": 2,
+     "pagina": 105
+    },
+    {
+     "ancla": "s103",
+     "titulo": "ANEXO 12",
+     "nivel": 2,
+     "pagina": 106
+    },
+    {
+     "ancla": "s104",
+     "titulo": "ANEXO 13",
+     "nivel": 2,
+     "pagina": 107
+    },
+    {
+     "ancla": "s105",
+     "titulo": "ANEXO 14",
+     "nivel": 2,
+     "pagina": 110
+    },
+    {
+     "ancla": "s106",
+     "titulo": "ANEXO 15",
+     "nivel": 2,
+     "pagina": 113
+    },
+    {
+     "ancla": "s107",
+     "titulo": "ANEXO 16",
+     "nivel": 2,
+     "pagina": 115
+    },
+    {
+     "ancla": "s108",
+     "titulo": "ANEXO 17",
+     "nivel": 2,
+     "pagina": 124
+    },
+    {
+     "ancla": "s109",
+     "titulo": "ANEXO 18",
+     "nivel": 2,
+     "pagina": 134
+    },
+    {
+     "ancla": "s110",
+     "titulo": "ANEXO 19",
+     "nivel": 2,
+     "pagina": 135
+    },
+    {
+     "ancla": "s111",
+     "titulo": "ANEXO 20",
+     "nivel": 2,
+     "pagina": 136
+    },
+    {
+     "ancla": "s112",
+     "titulo": "ANEXO 21",
+     "nivel": 2,
+     "pagina": 141
+    },
+    {
+     "ancla": "s113",
+     "titulo": "X. BIBLIOGRAFIA",
+     "nivel": 1,
+     "pagina": 142
+    }
+   ]
+  },
+  {
+   "id": "manual-consejeria-ssr",
+   "codigo": "Manual (sin código NTS)",
+   "titulo": "Manual de Consejería en Salud Sexual y Reproductiva",
+   "resolucion": "R.M. N° 361-2026/MINSA",
+   "fecha": "2026-04-08",
+   "tieneModificatorias": false,
+   "corto": "Consejería en salud sexual y reproductiva",
+   "tema": "ssr",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 48,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 361-2026/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. INTRODUCCIÓN",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. FINALIDAD",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s4",
+     "titulo": "III. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s5",
+     "titulo": "3.1. OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s6",
+     "titulo": "3.2. OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 8
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 8
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 8
+    },
+    {
+     "ancla": "s9",
+     "titulo": "VI. CONTENIDO",
+     "nivel": 1,
+     "pagina": 9
+    },
+    {
+     "ancla": "s10",
+     "titulo": "6.1. DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 9
+    },
+    {
+     "ancla": "s11",
+     "titulo": "6.2. PRINCIPIOS QUE SE PRACTICAN EN LA CONSEJERÍA EN SALUD SEXUAL Y REPRODUCTIVA",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.3. ENFOQUES DE LA CONSEJERÍA EN SALUD SEXUAL Y REPRODUCTIVA",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s18",
+     "titulo": "6.4. POBLACIÓN OBJETIVO PARA LA CONSEJERÍA",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s19",
+     "titulo": "6.5. RECURSOS A TENER EN CUENTA PARA LA CONSEJERÍA EN SALUD SEXUAL Y REPRODUCTIVA",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.6. PROCEDIMIENTO GENERAL PARA LA CONSEJERÍA EN SALUD SEXUAL Y REPRODUCTIVA - MODELO DE LOS 5 PASOS",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s24",
+     "titulo": "6.7. CONSEJERÍA EN TEMAS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 17
+    },
+    {
+     "ancla": "s39",
+     "titulo": "6.8. CONSEJERÍA EN SALUD SEXUAL Y REPRODUCTIVA A GRUPOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s44",
+     "titulo": "6.9. REGISTRO E INFORMACIÓN",
+     "nivel": 2,
+     "pagina": 43
+    },
+    {
+     "ancla": "s45",
+     "titulo": "VII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 43
+    },
+    {
+     "ancla": "s46",
+     "titulo": "VIII. ANEXOS",
+     "nivel": 1,
+     "pagina": 44
+    },
+    {
+     "ancla": "s47",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 45
+    },
+    {
+     "ancla": "s48",
+     "titulo": "ANEXO 2",
+     "nivel": 2,
+     "pagina": 46
+    },
+    {
+     "ancla": "s49",
+     "titulo": "ANEXO 3",
+     "nivel": 2,
+     "pagina": 47
+    },
+    {
+     "ancla": "s50",
+     "titulo": "ANEXO 4",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s51",
+     "titulo": "IX. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 50
+    }
+   ]
+  },
+  {
+   "id": "nts-240-its",
+   "codigo": "NTS N° 240-MINSA/DGIESP-2026",
+   "titulo": "Norma Técnica de Salud para la Prevención y Control de las Infecciones de Transmisión Sexual",
+   "resolucion": "R.M. N° 035-2026/MINSA",
+   "fecha": "2026-01-14",
+   "tieneModificatorias": true,
+   "corto": "Infecciones de transmisión sexual",
+   "tema": "its",
+   "vigencia": {
+    "estado": "Vigente, con modificatorias",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 39,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 035-2026/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1 OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2 OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.2 CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS EN SALUD",
+     "nivel": 2,
+     "pagina": 6
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.3 ENFOQUE DE DERECHOS HUMANOS.",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1 PREVENCIÓN.",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s17",
+     "titulo": "6.2 ATENCIÓN DE LAS ITS.",
+     "nivel": 2,
+     "pagina": 8
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.3 COMPONENTES",
+     "nivel": 2,
+     "pagina": 18
+    },
+    {
+     "ancla": "s31",
+     "titulo": "VII. RESPONSABILIDADES.",
+     "nivel": 1,
+     "pagina": 22
+    },
+    {
+     "ancla": "s32",
+     "titulo": "7.1 DEL NIVEL NACIONAL.",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s33",
+     "titulo": "7.2 DEL NIVEL REGIONAL.",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s34",
+     "titulo": "7.3 DEL NIVEL LOCAL.",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s35",
+     "titulo": "VIII. ANEXOS",
+     "nivel": 1,
+     "pagina": 23
+    },
+    {
+     "ancla": "s36",
+     "titulo": "ANEXO N° 1",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s37",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 25
+    },
+    {
+     "ancla": "s38",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s39",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 27
+    },
+    {
+     "ancla": "s40",
+     "titulo": "ANEXO N° 5",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s41",
+     "titulo": "ANEXO N° 6",
+     "nivel": 2,
+     "pagina": 29
+    },
+    {
+     "ancla": "s42",
+     "titulo": "ANEXO N° 7",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s43",
+     "titulo": "ANEXO N° 8",
+     "nivel": 2,
+     "pagina": 31
+    },
+    {
+     "ancla": "s44",
+     "titulo": "ANEXO N° 9",
+     "nivel": 2,
+     "pagina": 32
+    },
+    {
+     "ancla": "s45",
+     "titulo": "ANEXO N° 10",
+     "nivel": 2,
+     "pagina": 33
+    },
+    {
+     "ancla": "s46",
+     "titulo": "ANEXO N° 11",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s47",
+     "titulo": "ANEXO N° 12",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s48",
+     "titulo": "ANEXO N° 13",
+     "nivel": 2,
+     "pagina": 36
+    },
+    {
+     "ancla": "s49",
+     "titulo": "ANEXO N° 14",
+     "nivel": 2,
+     "pagina": 37
+    },
+    {
+     "ancla": "s50",
+     "titulo": "IX. BIBLIOGRAFIA",
+     "nivel": 1,
+     "pagina": 38
+    },
+    {
+     "ancla": "s51",
+     "titulo": "Modificatorias",
+     "nivel": 1,
+     "pagina": 39
+    },
+    {
+     "ancla": "s52",
+     "titulo": "Resolución Ministerial N° 625-2026/MINSA",
+     "nivel": 2,
+     "pagina": 39
+    }
+   ]
+  },
+  {
+   "id": "ds-165-cancer-cuello-uterino",
+   "codigo": "Directiva Sanitaria N° 165-MINSA/DGIESP-2025",
+   "titulo": "Directiva Sanitaria para la prevención del cáncer de cuello uterino",
+   "resolucion": "R.M. N° 480-2025/MINSA",
+   "fecha": "2025-07-17",
+   "tieneModificatorias": false,
+   "corto": "Prevención del cáncer de cuello uterino",
+   "tema": "prevencion",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 43,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 480-2025/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1 OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2 OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1 ACRÓNIMOS:",
+     "nivel": 2,
+     "pagina": 5
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.2 DEFINICIONES OPERATIVAS:",
+     "nivel": 2,
+     "pagina": 6
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 10
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.1 INTERVENCIONES PARA LA PREVENCIÓN PRIMARIA Y SECUNDARIA DEL CÁNCER DE CUELLO UTERINO:",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s25",
+     "titulo": "VII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 23
+    },
+    {
+     "ancla": "s26",
+     "titulo": "7.1 NIVEL NACIONAL",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s27",
+     "titulo": "7.2 NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s28",
+     "titulo": "7.3 NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s29",
+     "titulo": "VIII. ANEXOS",
+     "nivel": 1,
+     "pagina": 25
+    },
+    {
+     "ancla": "s30",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 25
+    },
+    {
+     "ancla": "s31",
+     "titulo": "ANEXO 2",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s32",
+     "titulo": "ANEXO 3",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s33",
+     "titulo": "ANEXO 4",
+     "nivel": 2,
+     "pagina": 29
+    },
+    {
+     "ancla": "s34",
+     "titulo": "ANEXO 5",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s35",
+     "titulo": "ANEXO 6",
+     "nivel": 2,
+     "pagina": 31
+    },
+    {
+     "ancla": "s36",
+     "titulo": "ANEXO 7",
+     "nivel": 2,
+     "pagina": 32
+    },
+    {
+     "ancla": "s37",
+     "titulo": "ANEXO 8",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s38",
+     "titulo": "ANEXO 9",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s39",
+     "titulo": "ANEXO 10",
+     "nivel": 2,
+     "pagina": 36
+    },
+    {
+     "ancla": "s40",
+     "titulo": "ANEXO 11",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s41",
+     "titulo": "ANEXO 12",
+     "nivel": 2,
+     "pagina": 40
+    },
+    {
+     "ancla": "s42",
+     "titulo": "IX. REFERENCIAS BIBLIOGRÁFICAS",
+     "nivel": 1,
+     "pagina": 42
+    }
+   ]
+  },
+  {
+   "id": "nts-214-salud-neonatal",
+   "codigo": "NTS N° 214-MINSA/DGIESP-2024",
+   "titulo": "Norma Técnica de Salud para la Atención Integral de Salud Neonatal",
+   "resolucion": "R.M. N° 545-2024/MINSA",
+   "fecha": "2024-08-14",
+   "tieneModificatorias": false,
+   "corto": "Atención integral de salud neonatal",
+   "tema": "neonatal",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 71,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 545-2024/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1 OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2 OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 5
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.2. CONSIDERACIONES GENERALES DE LA ATENCIÓN NEONATAL",
+     "nivel": 2,
+     "pagina": 8
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 9
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.1. Atención inmediata del recién nacido",
+     "nivel": 2,
+     "pagina": 9
+    },
+    {
+     "ancla": "s18",
+     "titulo": "6.2. Atención del recién nacido en alojamiento conjunto",
+     "nivel": 2,
+     "pagina": 16
+    },
+    {
+     "ancla": "s19",
+     "titulo": "6.3. Atención del recién nacido hospitalizado",
+     "nivel": 2,
+     "pagina": 17
+    },
+    {
+     "ancla": "s29",
+     "titulo": "6.4. Control de crecimiento y desarrollo del recién nacido",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s30",
+     "titulo": "6.5. Inmunización del recién nacido",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s31",
+     "titulo": "6.6. Seguimiento del recién nacido de riesgo",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s32",
+     "titulo": "6.7. Visita domiciliaria",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s33",
+     "titulo": "VII. COMPONENTES",
+     "nivel": 1,
+     "pagina": 25
+    },
+    {
+     "ancla": "s34",
+     "titulo": "7.1. Componente de gestión",
+     "nivel": 2,
+     "pagina": 25
+    },
+    {
+     "ancla": "s39",
+     "titulo": "7.2. Componente de organización",
+     "nivel": 2,
+     "pagina": 31
+    },
+    {
+     "ancla": "s47",
+     "titulo": "7.3. Componente de financiamiento",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s48",
+     "titulo": "7.4. Calidad de la atención",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s49",
+     "titulo": "VIII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 35
+    },
+    {
+     "ancla": "s50",
+     "titulo": "8.1. Nivel nacional",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s51",
+     "titulo": "8.2. Nivel regional",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s52",
+     "titulo": "8.3. Nivel local",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s53",
+     "titulo": "XI. ANEXOS",
+     "nivel": 1,
+     "pagina": 35
+    },
+    {
+     "ancla": "s54",
+     "titulo": "ANEXO N° 1",
+     "nivel": 2,
+     "pagina": 37
+    },
+    {
+     "ancla": "s55",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s56",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 40
+    },
+    {
+     "ancla": "s57",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s58",
+     "titulo": "ANEXO N° 5",
+     "nivel": 2,
+     "pagina": 43
+    },
+    {
+     "ancla": "s59",
+     "titulo": "ANEXO N° 6",
+     "nivel": 2,
+     "pagina": 44
+    },
+    {
+     "ancla": "s60",
+     "titulo": "ANEXO N° 7",
+     "nivel": 2,
+     "pagina": 45
+    },
+    {
+     "ancla": "s61",
+     "titulo": "ANEXO N° 8",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s62",
+     "titulo": "ANEXO N° 9",
+     "nivel": 2,
+     "pagina": 53
+    },
+    {
+     "ancla": "s63",
+     "titulo": "ANEXO N° 10",
+     "nivel": 2,
+     "pagina": 55
+    },
+    {
+     "ancla": "s64",
+     "titulo": "ANEXO N° 11",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s65",
+     "titulo": "ANEXO N° 12",
+     "nivel": 2,
+     "pagina": 58
+    },
+    {
+     "ancla": "s66",
+     "titulo": "ANEXO N° 13",
+     "nivel": 2,
+     "pagina": 60
+    },
+    {
+     "ancla": "s67",
+     "titulo": "ANEXO N° 14",
+     "nivel": 2,
+     "pagina": 64
+    },
+    {
+     "ancla": "s68",
+     "titulo": "ANEXO N° 15",
+     "nivel": 2,
+     "pagina": 68
+    },
+    {
+     "ancla": "s69",
+     "titulo": "ANEXO N° 16",
+     "nivel": 2,
+     "pagina": 69
+    },
+    {
+     "ancla": "s70",
+     "titulo": "X. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 70
+    }
+   ]
+  },
+  {
+   "id": "nts-213-anemia",
+   "codigo": "NTS N° 213-MINSA/DGIESP-2024",
+   "titulo": "Norma Técnica de Salud: Prevención y control de la anemia por deficiencia de hierro en el niño y la niña, adolescentes, mujeres en edad fértil, gestantes y puérperas",
+   "resolucion": "R.M. N° 251-2024/MINSA",
+   "fecha": "2024-04-08",
+   "tieneModificatorias": true,
+   "corto": "Anemia por deficiencia de hierro",
+   "tema": "prevencion",
+   "vigencia": {
+    "estado": "Vigente, con modificatorias",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 38,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 251-2024/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1. Objetivo General",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2. Objetivos Específicos",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 6
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1. Definiciones Operativas",
+     "nivel": 2,
+     "pagina": 6
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.2. Atención con pertinencia cultural",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.3. Atención en los establecimientos de salud",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s12",
+     "titulo": "5.4. Suplementación preventiva y terapéutica",
+     "nivel": 2,
+     "pagina": 8
+    },
+    {
+     "ancla": "s13",
+     "titulo": "5.5. Vigilancia de reacciones adversas",
+     "nivel": 2,
+     "pagina": 9
+    },
+    {
+     "ancla": "s14",
+     "titulo": "5.6. Suspensión de los suplementos de hierro.",
+     "nivel": 2,
+     "pagina": 9
+    },
+    {
+     "ancla": "s15",
+     "titulo": "5.7. Consideraciones para la suplementación preventiva y terapéutica de anemia en situaciones de emergencia o desastres",
+     "nivel": 2,
+     "pagina": 9
+    },
+    {
+     "ancla": "s16",
+     "titulo": "5.8. Bienes y servicios necesarios en el establecimiento de salud para la prevención y control de la anemia por deficiencia de hierro",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s17",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 11
+    },
+    {
+     "ancla": "s18",
+     "titulo": "6.1. INTERVENCIONES SANITARIAS EN LA ANEMIA POR DEFICIENCIA DE HIERRO",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.2. INTERVENCIONES POR NIVELES DE ATENCIÓN EN ANEMIA",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s25",
+     "titulo": "6.3. COMPONENTES",
+     "nivel": 2,
+     "pagina": 25
+    },
+    {
+     "ancla": "s30",
+     "titulo": "VII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 30
+    },
+    {
+     "ancla": "s31",
+     "titulo": "7.1. Nivel nacional",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s32",
+     "titulo": "7.2. Nivel regional",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s33",
+     "titulo": "7.3. Nivel local",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s34",
+     "titulo": "VIII. ANEXOS",
+     "nivel": 1,
+     "pagina": 30
+    },
+    {
+     "ancla": "s35",
+     "titulo": "ANEXO N° 1",
+     "nivel": 2,
+     "pagina": 31
+    },
+    {
+     "ancla": "s36",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 32
+    },
+    {
+     "ancla": "s37",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 33
+    },
+    {
+     "ancla": "s38",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s39",
+     "titulo": "ANEXO N° 5",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s40",
+     "titulo": "ANEXO N° 6",
+     "nivel": 2,
+     "pagina": 36
+    },
+    {
+     "ancla": "s41",
+     "titulo": "IX. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 37
+    },
+    {
+     "ancla": "s42",
+     "titulo": "Modificatorias",
+     "nivel": 1,
+     "pagina": 38
+    },
+    {
+     "ancla": "s43",
+     "titulo": "Resolución Ministerial N° 429-2024/MINSA",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s45",
+     "titulo": "Observaciones",
+     "nivel": 2,
+     "pagina": 11
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-amenaza-parto-pretermino",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Amenaza de parto pretérmino",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Amenaza de parto pretérmino (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 15,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD.",
+     "nivel": 1,
+     "pagina": 11
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO.",
+     "nivel": 1,
+     "pagina": 11
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 11
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. ENTIDAD A ESTANDARIZAR.",
+     "nivel": 1,
+     "pagina": 11
+    },
+    {
+     "ancla": "s5",
+     "titulo": "V. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 11
+    },
+    {
+     "ancla": "s6",
+     "titulo": "5.1. DEFINICIÓN:",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.2. ETIOLOGÍA",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.3. FISIOPATOLOGÍA:",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.4. ASPECTOS EPIDEMIOLÓGICOS.",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s12",
+     "titulo": "5.5. FACTORES DE RIESGO ASOCIADOS.",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s16",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS:",
+     "nivel": 1,
+     "pagina": 13
+    },
+    {
+     "ancla": "s17",
+     "titulo": "6.1. CUADRO CLÍNICO:",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s19",
+     "titulo": "6.2. DIAGNÓSTICO.",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.3. EXÁMENES AUXILIARES:",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s26",
+     "titulo": "6.4. MANEJO SEGÚN NIVEL DE COMPLEJIDAD Y CAPACIDAD RESOLUTIVA:",
+     "nivel": 2,
+     "pagina": 15
+    },
+    {
+     "ancla": "s33",
+     "titulo": "6.5. COMPLICACIONES",
+     "nivel": 2,
+     "pagina": 19
+    },
+    {
+     "ancla": "s34",
+     "titulo": "6.6. CRITERIOS DE REFERENCIA Y CONTRAREFERENCIA",
+     "nivel": 2,
+     "pagina": 19
+    },
+    {
+     "ancla": "s35",
+     "titulo": "6.7. FLUXOGRAMA",
+     "nivel": 2,
+     "pagina": 20
+    },
+    {
+     "ancla": "s36",
+     "titulo": "VII. ANEXOS:",
+     "nivel": 1,
+     "pagina": 21
+    },
+    {
+     "ancla": "s37",
+     "titulo": "ANEXO N° 01:",
+     "nivel": 2,
+     "pagina": 21
+    },
+    {
+     "ancla": "s38",
+     "titulo": "ANEXO N° 02:",
+     "nivel": 2,
+     "pagina": 21
+    },
+    {
+     "ancla": "s39",
+     "titulo": "ANEXO N° 03",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s40",
+     "titulo": "ANEXO 4",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s41",
+     "titulo": "ANEXO N° 05:",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s42",
+     "titulo": "VIII. REFERENCIAS BIBLIOGRÁFICAS:",
+     "nivel": 1,
+     "pagina": 25
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-anemia",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Anemia en el embarazo",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Anemia en el embarazo (INMP 2023)",
+   "tema": "prevencion",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 19,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "VIII. FINALIDAD.",
+     "nivel": 1,
+     "pagina": 234
+    },
+    {
+     "ancla": "s2",
+     "titulo": "IX. OBJETIVOS.",
+     "nivel": 1,
+     "pagina": 234
+    },
+    {
+     "ancla": "s3",
+     "titulo": "X. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 234
+    },
+    {
+     "ancla": "s4",
+     "titulo": "XI. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 234
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1.- Códigos en la CIE 10: O99.0 Anemia que complica el embarazo, el parto y el puerperio",
+     "nivel": 2,
+     "pagina": 234
+    },
+    {
+     "ancla": "s6",
+     "titulo": "XII. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 234
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1.- Definición.",
+     "nivel": 2,
+     "pagina": 234
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2.- Etiología. (Causas mas frecuentes de anemia en la gestante).",
+     "nivel": 2,
+     "pagina": 235
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3.- Fisiopatología.",
+     "nivel": 2,
+     "pagina": 235
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4.- Epidemiología.",
+     "nivel": 2,
+     "pagina": 236
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5.- Factores de Riesgo.",
+     "nivel": 2,
+     "pagina": 236
+    },
+    {
+     "ancla": "s12",
+     "titulo": "CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 237
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1.- Cuadro Clínico.",
+     "nivel": 2,
+     "pagina": 237
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.2.- Diagnóstico.",
+     "nivel": 2,
+     "pagina": 237
+    },
+    {
+     "ancla": "s18",
+     "titulo": "6.3.- Exámenes auxiliares.",
+     "nivel": 2,
+     "pagina": 239
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.4.- Manejo.",
+     "nivel": 2,
+     "pagina": 239
+    },
+    {
+     "ancla": "s33",
+     "titulo": "6.5.- Complicaciones.",
+     "nivel": 2,
+     "pagina": 246
+    },
+    {
+     "ancla": "s34",
+     "titulo": "6.6.- Criterios de referencia y contrarreferencia.",
+     "nivel": 2,
+     "pagina": 246
+    },
+    {
+     "ancla": "s35",
+     "titulo": "6.7.- FLUJOGRAMAS",
+     "nivel": 2,
+     "pagina": 247
+    },
+    {
+     "ancla": "s36",
+     "titulo": "VII.- ANEXOS.",
+     "nivel": 1,
+     "pagina": 249
+    },
+    {
+     "ancla": "s37",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 249
+    },
+    {
+     "ancla": "s38",
+     "titulo": "ANEXO 2",
+     "nivel": 2,
+     "pagina": 250
+    },
+    {
+     "ancla": "s39",
+     "titulo": "VIII.- BIBLIOGRAFÍA.",
+     "nivel": 1,
+     "pagina": 251
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-atencion-prenatal",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Atención prenatal",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Atención prenatal (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 18,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD.",
+     "nivel": 1,
+     "pagina": 303
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVOS.",
+     "nivel": 1,
+     "pagina": 303
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 303
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 303
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1.- Códigos en la CIE 10.",
+     "nivel": 2,
+     "pagina": 303
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 303
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1.- Definición:",
+     "nivel": 2,
+     "pagina": 303
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2.- Requisitos básicos de la atención prenatal.",
+     "nivel": 2,
+     "pagina": 303
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3.- Alcance e importancia",
+     "nivel": 2,
+     "pagina": 304
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4.- Aspectos epidemiológicos.",
+     "nivel": 2,
+     "pagina": 304
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5.- Factores de riesgo (FR), asociados.",
+     "nivel": 2,
+     "pagina": 304
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 305
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1.- Modelo de Atención.",
+     "nivel": 2,
+     "pagina": 305
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.2.- Líneas generales del Modelo de Atención.",
+     "nivel": 2,
+     "pagina": 305
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.3.- De la duración de las consultas.",
+     "nivel": 2,
+     "pagina": 306
+    },
+    {
+     "ancla": "s19",
+     "titulo": "6.4.- Del número y característica de los controles prenatales.",
+     "nivel": 2,
+     "pagina": 306
+    },
+    {
+     "ancla": "s20",
+     "titulo": "6.5.- De la información a la gestante.",
+     "nivel": 2,
+     "pagina": 306
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.6.- MODELO BÁSICO DE LA ATENCIÓN PRENATAL",
+     "nivel": 2,
+     "pagina": 307
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.7.- Exámenes auxiliares.",
+     "nivel": 2,
+     "pagina": 313
+    },
+    {
+     "ancla": "s27",
+     "titulo": "6.8.- Flujograma.",
+     "nivel": 2,
+     "pagina": 314
+    },
+    {
+     "ancla": "s28",
+     "titulo": "VII.- ANEXOS.",
+     "nivel": 1,
+     "pagina": 315
+    },
+    {
+     "ancla": "s29",
+     "titulo": "ANEXO N° 1",
+     "nivel": 2,
+     "pagina": 315
+    },
+    {
+     "ancla": "s30",
+     "titulo": "ANEXO 2",
+     "nivel": 2,
+     "pagina": 316
+    },
+    {
+     "ancla": "s31",
+     "titulo": "VIII. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 319
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-cerclaje",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Cerclaje cervical",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Cerclaje cervical (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 10,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I.- DEFINICION",
+     "nivel": 1,
+     "pagina": 321
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II.- OBJETIVO.",
+     "nivel": 1,
+     "pagina": 321
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III.- INDICACIONES",
+     "nivel": 1,
+     "pagina": 321
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV.- CONTRAINDICACIONES",
+     "nivel": 1,
+     "pagina": 321
+    },
+    {
+     "ancla": "s5",
+     "titulo": "V.- TIPOS DE CERCLAJE.",
+     "nivel": 1,
+     "pagina": 321
+    },
+    {
+     "ancla": "s6",
+     "titulo": "6.- TECNICAS DE CERCLAJE.",
+     "nivel": 1,
+     "pagina": 322
+    },
+    {
+     "ancla": "s7",
+     "titulo": "6.1.- VIA VAGINAL. Con cuello uterino",
+     "nivel": 2,
+     "pagina": 322
+    },
+    {
+     "ancla": "s8",
+     "titulo": "6.2.- VIA VAGINAL. Sin cuello uterino o cuello uterino hipoplásico.",
+     "nivel": 2,
+     "pagina": 323
+    },
+    {
+     "ancla": "s9",
+     "titulo": "6.3.- VIA ABDOMINAL",
+     "nivel": 2,
+     "pagina": 323
+    },
+    {
+     "ancla": "s10",
+     "titulo": "VII.- PROCEDIMIENTO.",
+     "nivel": 1,
+     "pagina": 324
+    },
+    {
+     "ancla": "s11",
+     "titulo": "7.1.- Preoperatorio",
+     "nivel": 2,
+     "pagina": 324
+    },
+    {
+     "ancla": "s12",
+     "titulo": "7.2.- Operatoria",
+     "nivel": 2,
+     "pagina": 324
+    },
+    {
+     "ancla": "s13",
+     "titulo": "7.3.- Postoperatorio",
+     "nivel": 2,
+     "pagina": 324
+    },
+    {
+     "ancla": "s14",
+     "titulo": "VIII.- COMPLICACIONES RELACIONADAS CON EL CERCLAJE CERVICAL",
+     "nivel": 1,
+     "pagina": 324
+    },
+    {
+     "ancla": "s15",
+     "titulo": "IX.- SEGUIMIENTO DE CERCLAJE.",
+     "nivel": 1,
+     "pagina": 324
+    },
+    {
+     "ancla": "s16",
+     "titulo": "X.- RETIRO DE CERCLAJE",
+     "nivel": 1,
+     "pagina": 325
+    },
+    {
+     "ancla": "s17",
+     "titulo": "ANEXO",
+     "nivel": 2,
+     "pagina": 326
+    },
+    {
+     "ancla": "s18",
+     "titulo": "X.- FLUXOGRAMA",
+     "nivel": 1,
+     "pagina": 328
+    },
+    {
+     "ancla": "s19",
+     "titulo": "XI.- BIBLIOGRAFIA",
+     "nivel": 1,
+     "pagina": 329
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-choque-hemorragico",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Choque hemorrágico obstétrico",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Choque hemorrágico obstétrico (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 19,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD.",
+     "nivel": 1,
+     "pagina": 26
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVOS.",
+     "nivel": 1,
+     "pagina": 26
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 26
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 26
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1.- CIE 10",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES",
+     "nivel": 1,
+     "pagina": 26
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1.- Definición",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2.- Etiología",
+     "nivel": 2,
+     "pagina": 27
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3.- Fisiopatología.",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4.- Aspectos epidemiológicos.",
+     "nivel": 2,
+     "pagina": 29
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5.- Factores de Riesgo.",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 30
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1. Cuadro clínico. –",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.2.- Diagnóstico.",
+     "nivel": 2,
+     "pagina": 31
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.3.- Exámenes auxiliares.",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s26",
+     "titulo": "6.4.- Manejo.",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s30",
+     "titulo": "6.4.- Efectos adversos o colaterales con el tratamiento.",
+     "nivel": 2,
+     "pagina": 37
+    },
+    {
+     "ancla": "s33",
+     "titulo": "6.5.- Complicaciones.",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s34",
+     "titulo": "6.6.- Criterios de referencia y contrarreferencia.",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s35",
+     "titulo": "6.7.- Flujograma: Fisiopatología del Shock Hipovolémico.",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s36",
+     "titulo": "VII. ANEXOS",
+     "nivel": 1,
+     "pagina": 41
+    },
+    {
+     "ancla": "s37",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 41
+    },
+    {
+     "ancla": "s38",
+     "titulo": "Anexo 2",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s39",
+     "titulo": "VIII.- BIBLIOGRAFÍA.",
+     "nivel": 1,
+     "pagina": 43
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-colestasis",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Colestasis intrahepática del embarazo",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Colestasis intrahepática del embarazo (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 15,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 45
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 45
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 45
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. DIAGNÓSTICO Y TRATAMIENTO",
+     "nivel": 1,
+     "pagina": 45
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1. Nombre: Colestasis intrahepática del embarazo",
+     "nivel": 2,
+     "pagina": 45
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES",
+     "nivel": 1,
+     "pagina": 45
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1. DEFINICIÓN",
+     "nivel": 2,
+     "pagina": 45
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2. ETIOLOGÍA:",
+     "nivel": 2,
+     "pagina": 45
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3. FISIOPATOLOGÍA",
+     "nivel": 2,
+     "pagina": 46
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4. ASPECTOS EPIDEMIOLÓGICOS",
+     "nivel": 2,
+     "pagina": 46
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5. FACTORES DE RIESGO ASOCIADOS:",
+     "nivel": 2,
+     "pagina": 47
+    },
+    {
+     "ancla": "s15",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 47
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.1. CUADRO CLINICO:",
+     "nivel": 2,
+     "pagina": 47
+    },
+    {
+     "ancla": "s19",
+     "titulo": "6.2. DIAGNÓSTICO:",
+     "nivel": 2,
+     "pagina": 47
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.3. EXÁMENES AUXILIARES",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s26",
+     "titulo": "6.4. MANEJO SEGÚN NIVEL DE COMPLEJIDAD Y CAPACIDAD RESOLUTIVA",
+     "nivel": 2,
+     "pagina": 50
+    },
+    {
+     "ancla": "s35",
+     "titulo": "6.5. COMPLICACIONES",
+     "nivel": 2,
+     "pagina": 54
+    },
+    {
+     "ancla": "s36",
+     "titulo": "6.6. CRITERIOS DE REFERENCIA Y CONTRARREFERENCIA",
+     "nivel": 2,
+     "pagina": 55
+    },
+    {
+     "ancla": "s37",
+     "titulo": "6.7. FLUXOGRAMA",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s38",
+     "titulo": "VII. ANEXOS",
+     "nivel": 1,
+     "pagina": 57
+    },
+    {
+     "ancla": "s39",
+     "titulo": "Anexo 1.",
+     "nivel": 2,
+     "pagina": 57
+    },
+    {
+     "ancla": "s40",
+     "titulo": "VIII. REFERENCIAS BIBLIOGRÁFICAS",
+     "nivel": 1,
+     "pagina": 58
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-corioamnionitis",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Corioamnionitis (Triple I)",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Corioamnionitis (Triple I) (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 15,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD.",
+     "nivel": 1,
+     "pagina": 60
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVOS.",
+     "nivel": 1,
+     "pagina": 60
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 60
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 60
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1.- Códigos en la CIE 10: O41.1",
+     "nivel": 2,
+     "pagina": 60
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 60
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1.- Definición.",
+     "nivel": 2,
+     "pagina": 60
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2.- Etiología.",
+     "nivel": 2,
+     "pagina": 60
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3.- Fisiopatología. (ver anexo 2)",
+     "nivel": 2,
+     "pagina": 61
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4.- Aspectos epidemiológicos.",
+     "nivel": 2,
+     "pagina": 61
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5.- Factores de Riesgo.",
+     "nivel": 2,
+     "pagina": 62
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI.- CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 63
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1.- Cuadro Clínico.",
+     "nivel": 2,
+     "pagina": 63
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.2.- Diagnóstico.",
+     "nivel": 2,
+     "pagina": 63
+    },
+    {
+     "ancla": "s17",
+     "titulo": "6.3.- Exámenes auxiliares.",
+     "nivel": 2,
+     "pagina": 63
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.4.- Manejo.",
+     "nivel": 2,
+     "pagina": 64
+    },
+    {
+     "ancla": "s29",
+     "titulo": "6.5.- Complicaciones.",
+     "nivel": 2,
+     "pagina": 67
+    },
+    {
+     "ancla": "s30",
+     "titulo": "6.6.- Criterios de referencia y contrarreferencia.",
+     "nivel": 2,
+     "pagina": 67
+    },
+    {
+     "ancla": "s31",
+     "titulo": "6.7.- Flujogramas.",
+     "nivel": 2,
+     "pagina": 68
+    },
+    {
+     "ancla": "s32",
+     "titulo": "VII.- ANEXOS.",
+     "nivel": 1,
+     "pagina": 70
+    },
+    {
+     "ancla": "s33",
+     "titulo": "Anexo .-",
+     "nivel": 2,
+     "pagina": 70
+    },
+    {
+     "ancla": "s34",
+     "titulo": "Anexo 2.-",
+     "nivel": 2,
+     "pagina": 71
+    },
+    {
+     "ancla": "s35",
+     "titulo": "Anexo 3:",
+     "nivel": 2,
+     "pagina": 72
+    },
+    {
+     "ancla": "s36",
+     "titulo": "VIII.- BIBLIOGRAFÍA.",
+     "nivel": 1,
+     "pagina": 73
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-diabetes",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Diabetes en gestación",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Diabetes en gestación (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 16,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 253
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 253
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 253
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. DIAGNÓSTICO Y TRATAMIENTO DE DIABETES EN EL EMBARAZO",
+     "nivel": 1,
+     "pagina": 253
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1. Nombre y código:",
+     "nivel": 2,
+     "pagina": 253
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES",
+     "nivel": 1,
+     "pagina": 253
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1.- DEFINICIÓN(3)",
+     "nivel": 2,
+     "pagina": 253
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2.- ETIOLOGÍA:",
+     "nivel": 2,
+     "pagina": 253
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3.- FISIOPATOLOGÍA(4)",
+     "nivel": 2,
+     "pagina": 254
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4.- EPIDEMIOLOGÍA.",
+     "nivel": 2,
+     "pagina": 254
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5.- FACTORES DE RIESGO. (5)",
+     "nivel": 2,
+     "pagina": 254
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 254
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1.- CUADRO CLINICO:",
+     "nivel": 2,
+     "pagina": 254
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.2.- DIAGNÓSTICO:",
+     "nivel": 2,
+     "pagina": 255
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.3.- EXÁMENES AUXILIARES",
+     "nivel": 2,
+     "pagina": 256
+    },
+    {
+     "ancla": "s20",
+     "titulo": "6.4.- MANEJO Y TRATAMIENTO",
+     "nivel": 2,
+     "pagina": 256
+    },
+    {
+     "ancla": "s34",
+     "titulo": "6.5.- COMPLICACIONES:",
+     "nivel": 2,
+     "pagina": 263
+    },
+    {
+     "ancla": "s37",
+     "titulo": "6.6.- CRITERIOS DE REFERENCIA y CONTRARREFERENCIA.",
+     "nivel": 2,
+     "pagina": 264
+    },
+    {
+     "ancla": "s38",
+     "titulo": "6.7.- FLUXOGRAMA",
+     "nivel": 2,
+     "pagina": 265
+    },
+    {
+     "ancla": "s39",
+     "titulo": "Anexo 1.",
+     "nivel": 2,
+     "pagina": 266
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-ecografia",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Ecografía obstétrica",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Ecografía obstétrica (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 38,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. ECOGRAFIA DE VIABILIDAD 76817.01 (feto único) 76817.02 (feto múltiple)",
+     "nivel": 1,
+     "pagina": 333
+    },
+    {
+     "ancla": "s2",
+     "titulo": "1. OBJETIVOS",
+     "nivel": 2,
+     "pagina": 333
+    },
+    {
+     "ancla": "s3",
+     "titulo": "2. METODOLOGIA",
+     "nivel": 2,
+     "pagina": 333
+    },
+    {
+     "ancla": "s4",
+     "titulo": "3. CORTES BASICOS",
+     "nivel": 2,
+     "pagina": 334
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4. EVALUACION DE RIESGOS",
+     "nivel": 2,
+     "pagina": 336
+    },
+    {
+     "ancla": "s6",
+     "titulo": "II. ECOGRAFIA DEL I TRIMESTRE O ECOGRAFIA GENETICA 76813.01 (feto único) 76814.01 (feto múltiple)",
+     "nivel": 1,
+     "pagina": 337
+    },
+    {
+     "ancla": "s7",
+     "titulo": "1. Objetivos (2)",
+     "nivel": 2,
+     "pagina": 337
+    },
+    {
+     "ancla": "s8",
+     "titulo": "2. Metodología (2)",
+     "nivel": 2,
+     "pagina": 337
+    },
+    {
+     "ancla": "s9",
+     "titulo": "3. Cortes Básicos",
+     "nivel": 2,
+     "pagina": 337
+    },
+    {
+     "ancla": "s10",
+     "titulo": "4. Evaluación de Riesgos",
+     "nivel": 2,
+     "pagina": 348
+    },
+    {
+     "ancla": "s11",
+     "titulo": "III. ECOGRAFIA MORFOLÓGICA 76811.01 (feto único) 76812.01 (feto múltiple)",
+     "nivel": 1,
+     "pagina": 351
+    },
+    {
+     "ancla": "s12",
+     "titulo": "1. OBJETIVOS",
+     "nivel": 2,
+     "pagina": 351
+    },
+    {
+     "ancla": "s13",
+     "titulo": "2. METODOLOGIA",
+     "nivel": 2,
+     "pagina": 351
+    },
+    {
+     "ancla": "s14",
+     "titulo": "3. CORTES BASICOS",
+     "nivel": 2,
+     "pagina": 351
+    },
+    {
+     "ancla": "s15",
+     "titulo": "IV. ECOGRAFIA DOPPPLER-CRECIMIENTO 76816.01 (feto único) 76816.02 (feto múltiple)",
+     "nivel": 1,
+     "pagina": 364
+    },
+    {
+     "ancla": "s16",
+     "titulo": "1. OBJETIVOS",
+     "nivel": 2,
+     "pagina": 364
+    },
+    {
+     "ancla": "s17",
+     "titulo": "2. METODOLOGIA",
+     "nivel": 2,
+     "pagina": 364
+    },
+    {
+     "ancla": "s18",
+     "titulo": "3. CORTES BASICOS",
+     "nivel": 2,
+     "pagina": 364
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-embarazo-multiple",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Atención prenatal del embarazo múltiple",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Atención prenatal del embarazo múltiple (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 26,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 277
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 277
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. AMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 277
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. NOMBRE Y CÓDIGO:",
+     "nivel": 1,
+     "pagina": 277
+    },
+    {
+     "ancla": "s5",
+     "titulo": "V. CONDICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 277
+    },
+    {
+     "ancla": "s6",
+     "titulo": "5.1 Definición",
+     "nivel": 2,
+     "pagina": 277
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.2 Etiología",
+     "nivel": 2,
+     "pagina": 277
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.3 Fisiopatología",
+     "nivel": 2,
+     "pagina": 278
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.4 Aspectos epidemiológicos",
+     "nivel": 2,
+     "pagina": 278
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.5 Factores de riesgo",
+     "nivel": 2,
+     "pagina": 278
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. CONDICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 278
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.1 Diagnóstico",
+     "nivel": 2,
+     "pagina": 278
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.2 Clasificación",
+     "nivel": 2,
+     "pagina": 278
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.3 Control prenatal",
+     "nivel": 2,
+     "pagina": 278
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.4 Complicaciones",
+     "nivel": 2,
+     "pagina": 292
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.5 Criterios de referencia y contrarreferencia",
+     "nivel": 2,
+     "pagina": 298
+    },
+    {
+     "ancla": "s17",
+     "titulo": "VII. FLUXOGRAMAS",
+     "nivel": 1,
+     "pagina": 299
+    },
+    {
+     "ancla": "s18",
+     "titulo": "VIII. BIBLIOGRAFIA:",
+     "nivel": 1,
+     "pagina": 301
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-endometritis",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Endometritis puerperal",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Endometritis puerperal (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 12,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD.",
+     "nivel": 1,
+     "pagina": 75
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVOS.",
+     "nivel": 1,
+     "pagina": 75
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 75
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 75
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1.- Códigos en la CIE 10.",
+     "nivel": 2,
+     "pagina": 75
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 75
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1.- Definición.",
+     "nivel": 2,
+     "pagina": 75
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2.- Etiología.",
+     "nivel": 2,
+     "pagina": 76
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3.- Fisiopatología.",
+     "nivel": 2,
+     "pagina": 76
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4.- Aspectos epidemiológicos.",
+     "nivel": 2,
+     "pagina": 76
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5.- Factores de Riesgo.",
+     "nivel": 2,
+     "pagina": 77
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 77
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1.- Cuadro Clínico.",
+     "nivel": 2,
+     "pagina": 77
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.2.- Diagnóstico.",
+     "nivel": 2,
+     "pagina": 77
+    },
+    {
+     "ancla": "s17",
+     "titulo": "6.3.- Exámenes auxiliares.",
+     "nivel": 2,
+     "pagina": 78
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.4.- Manejo.",
+     "nivel": 2,
+     "pagina": 79
+    },
+    {
+     "ancla": "s29",
+     "titulo": "6.5.- Complicaciones.",
+     "nivel": 2,
+     "pagina": 82
+    },
+    {
+     "ancla": "s30",
+     "titulo": "6.6.- Criterios de referencia y contrarreferencia.",
+     "nivel": 2,
+     "pagina": 82
+    },
+    {
+     "ancla": "s31",
+     "titulo": "6.7.- Flujograma.",
+     "nivel": 2,
+     "pagina": 83
+    },
+    {
+     "ancla": "s32",
+     "titulo": "VII.- ANEXOS.",
+     "nivel": 1,
+     "pagina": 84
+    },
+    {
+     "ancla": "s33",
+     "titulo": "VIII.- BIBLIOGRAFÍA.",
+     "nivel": 1,
+     "pagina": 85
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-hemorragia-postparto",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Hemorragia post parto",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Hemorragia post parto (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 25,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD.",
+     "nivel": 1,
+     "pagina": 99
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVOS.",
+     "nivel": 1,
+     "pagina": 99
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 99
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR.",
+     "nivel": 1,
+     "pagina": 99
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1.- Códigos en la CIE 10.T",
+     "nivel": 2,
+     "pagina": 99
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 100
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1.- Definición:",
+     "nivel": 2,
+     "pagina": 100
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.2.- Etiología.",
+     "nivel": 2,
+     "pagina": 100
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.3.- Fisiopatología.",
+     "nivel": 2,
+     "pagina": 101
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.4.- Aspectos epidemiológicos.",
+     "nivel": 2,
+     "pagina": 101
+    },
+    {
+     "ancla": "s12",
+     "titulo": "5.5.- Factores de Riesgo.",
+     "nivel": 2,
+     "pagina": 102
+    },
+    {
+     "ancla": "s13",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 103
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.1.- Cuadro Clínico.",
+     "nivel": 2,
+     "pagina": 103
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.2.- Diagnóstico.",
+     "nivel": 2,
+     "pagina": 104
+    },
+    {
+     "ancla": "s20",
+     "titulo": "6.3.- Exámenes auxiliares.",
+     "nivel": 2,
+     "pagina": 106
+    },
+    {
+     "ancla": "s24",
+     "titulo": "6.4.- MANEJO.",
+     "nivel": 2,
+     "pagina": 106
+    },
+    {
+     "ancla": "s32",
+     "titulo": "6.5.- Complicaciones.",
+     "nivel": 2,
+     "pagina": 114
+    },
+    {
+     "ancla": "s33",
+     "titulo": "6.6.- Referencia y Contrarreferencia.",
+     "nivel": 2,
+     "pagina": 114
+    },
+    {
+     "ancla": "s34",
+     "titulo": "VII.- ANEXOS.",
+     "nivel": 1,
+     "pagina": 117
+    },
+    {
+     "ancla": "s35",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 117
+    },
+    {
+     "ancla": "s36",
+     "titulo": "ANEXO 2",
+     "nivel": 2,
+     "pagina": 118
+    },
+    {
+     "ancla": "s37",
+     "titulo": "VIII.- BIBLIOGRAFÍA.",
+     "nivel": 1,
+     "pagina": 122
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-hiperemesis",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Hiperémesis gravídica",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Hiperémesis gravídica (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 13,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD.",
+     "nivel": 1,
+     "pagina": 124
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO.",
+     "nivel": 1,
+     "pagina": 124
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 124
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO Y PROCEDIMIENTO A ESTANDARIZAR.",
+     "nivel": 1,
+     "pagina": 124
+    },
+    {
+     "ancla": "s5",
+     "titulo": "V. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 124
+    },
+    {
+     "ancla": "s6",
+     "titulo": "5.1. DEFINICIÓN.",
+     "nivel": 2,
+     "pagina": 124
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.2. ETIOLOGÍA.",
+     "nivel": 2,
+     "pagina": 125
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.3. FISIOPATOLOGÍA:",
+     "nivel": 2,
+     "pagina": 125
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.4. ASPECTOS EPIDEMIOLÓGICOS:",
+     "nivel": 2,
+     "pagina": 126
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.5. FACTORES DE RIESGO ASOCIADOS:",
+     "nivel": 2,
+     "pagina": 126
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 126
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.1. CUADRO CLÍNICO:",
+     "nivel": 2,
+     "pagina": 126
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.2. DIAGNÓSTICO:",
+     "nivel": 2,
+     "pagina": 126
+    },
+    {
+     "ancla": "s17",
+     "titulo": "6.3. EXÁMENES AUXILIARES:",
+     "nivel": 2,
+     "pagina": 127
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.4. MANEJO.",
+     "nivel": 2,
+     "pagina": 127
+    },
+    {
+     "ancla": "s28",
+     "titulo": "6.5. COMPLICACIONES.",
+     "nivel": 2,
+     "pagina": 130
+    },
+    {
+     "ancla": "s29",
+     "titulo": "6.6. CRITERIOS DE REFERENCIA Y CONTRAREFERENCIA",
+     "nivel": 2,
+     "pagina": 130
+    },
+    {
+     "ancla": "s30",
+     "titulo": "6.7. FLUXOGRAMA",
+     "nivel": 2,
+     "pagina": 131
+    },
+    {
+     "ancla": "s31",
+     "titulo": "VII. ANEXOS:",
+     "nivel": 1,
+     "pagina": 132
+    },
+    {
+     "ancla": "s32",
+     "titulo": "ANEXO N° 01",
+     "nivel": 2,
+     "pagina": 132
+    },
+    {
+     "ancla": "s33",
+     "titulo": "Anexo N° 02",
+     "nivel": 2,
+     "pagina": 133
+    },
+    {
+     "ancla": "s34",
+     "titulo": "ANEXO N° 03:",
+     "nivel": 2,
+     "pagina": 134
+    },
+    {
+     "ancla": "s35",
+     "titulo": "ANEXO N° 04:",
+     "nivel": 2,
+     "pagina": 135
+    },
+    {
+     "ancla": "s36",
+     "titulo": "VIII. REFERENCIAS BIBLIOGRÁFICAS.",
+     "nivel": 1,
+     "pagina": 136
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-incompetencia-cervical",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Incompetencia cervical",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Incompetencia cervical (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 13,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD:",
+     "nivel": 1,
+     "pagina": 137
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 137
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 137
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR.:",
+     "nivel": 1,
+     "pagina": 137
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1.- Incompetencia cervical.",
+     "nivel": 2,
+     "pagina": 137
+    },
+    {
+     "ancla": "s6",
+     "titulo": "4.2.- CIE 10: O34.3 Atención materna por incompetencia del cuello uterino.",
+     "nivel": 2,
+     "pagina": 137
+    },
+    {
+     "ancla": "s7",
+     "titulo": "V. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 137
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.1.- DEFINICIÓN",
+     "nivel": 2,
+     "pagina": 137
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.2.- ETIOLOGÍA",
+     "nivel": 2,
+     "pagina": 137
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.3.- FISIOPATOLOGÍA",
+     "nivel": 2,
+     "pagina": 137
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.4.- EPIDEMIOLOGÍA.",
+     "nivel": 2,
+     "pagina": 138
+    },
+    {
+     "ancla": "s12",
+     "titulo": "5.5.- FACTORES DE RIESGO",
+     "nivel": 2,
+     "pagina": 138
+    },
+    {
+     "ancla": "s13",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 138
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.1.- CUADRO CLÍNICO",
+     "nivel": 2,
+     "pagina": 138
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.2.- DIAGNÓSTICO",
+     "nivel": 2,
+     "pagina": 138
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.3.- EXAMENES AUXILIARES",
+     "nivel": 2,
+     "pagina": 140
+    },
+    {
+     "ancla": "s20",
+     "titulo": "6.4.- MANEJO",
+     "nivel": 2,
+     "pagina": 140
+    },
+    {
+     "ancla": "s26",
+     "titulo": "6.5.- COMPLICACIONES.",
+     "nivel": 2,
+     "pagina": 141
+    },
+    {
+     "ancla": "s27",
+     "titulo": "6.6.- REFERENCIA Y CONTRARREFERENCIA",
+     "nivel": 2,
+     "pagina": 141
+    },
+    {
+     "ancla": "s28",
+     "titulo": "6.7.- FLUJOGRAMAS",
+     "nivel": 2,
+     "pagina": 142
+    },
+    {
+     "ancla": "s29",
+     "titulo": "VII. ANEXOS",
+     "nivel": 1,
+     "pagina": 144
+    },
+    {
+     "ancla": "s30",
+     "titulo": "Anexo 1:",
+     "nivel": 2,
+     "pagina": 144
+    },
+    {
+     "ancla": "s31",
+     "titulo": "Anexo 2:",
+     "nivel": 2,
+     "pagina": 145
+    },
+    {
+     "ancla": "s32",
+     "titulo": "ANEXO 3",
+     "nivel": 2,
+     "pagina": 146
+    },
+    {
+     "ancla": "s33",
+     "titulo": "VIII. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 148
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-itu",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Infección del tracto urinario en el embarazo",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Infección del tracto urinario en el embarazo (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 14,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 159
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVIOS.",
+     "nivel": 1,
+     "pagina": 159
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. AMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 159
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 159
+    },
+    {
+     "ancla": "s5",
+     "titulo": "V. CONSIDERACIONES GENERALES",
+     "nivel": 1,
+     "pagina": 159
+    },
+    {
+     "ancla": "s6",
+     "titulo": "5.1.- DEFINICIÓN.",
+     "nivel": 2,
+     "pagina": 159
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.2.- ETIOLOGÍA.",
+     "nivel": 2,
+     "pagina": 160
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.3.- FISIOPATOLOGÍA.",
+     "nivel": 2,
+     "pagina": 160
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.4.- EPIDEMIOLOGIA",
+     "nivel": 2,
+     "pagina": 161
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.5.- FACTORES DE RIESGO ASOCIADOS",
+     "nivel": 2,
+     "pagina": 161
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. CONSIDERACIONES ESPECIFÍCAS.",
+     "nivel": 1,
+     "pagina": 161
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.1.- Cuadro clínico",
+     "nivel": 2,
+     "pagina": 161
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.2.- DIAGNÓSTICO",
+     "nivel": 2,
+     "pagina": 163
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.3.- EXAMENES AUXILIARES",
+     "nivel": 2,
+     "pagina": 163
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.4.- MANEJO.",
+     "nivel": 2,
+     "pagina": 164
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.5.- Complicaciones.",
+     "nivel": 2,
+     "pagina": 166
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.6.- Referencia y contrarreferencia.",
+     "nivel": 2,
+     "pagina": 166
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.7.- Flujograma.",
+     "nivel": 2,
+     "pagina": 167
+    },
+    {
+     "ancla": "s24",
+     "titulo": "VII.- ANEXOS.",
+     "nivel": 1,
+     "pagina": 170
+    },
+    {
+     "ancla": "s25",
+     "titulo": "VIII.- BIBLIOGRAFÍA.",
+     "nivel": 1,
+     "pagina": 172
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-itu-blee",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Infecciones del tracto urinario por bacterias productoras de BLEE durante la gestación",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "ITU por bacterias BLEE en la gestación (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 9,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 150
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVIOS.",
+     "nivel": 1,
+     "pagina": 150
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. AMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 150
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 150
+    },
+    {
+     "ancla": "s5",
+     "titulo": "V. CONSIDERACIONES GENERALES",
+     "nivel": 1,
+     "pagina": 150
+    },
+    {
+     "ancla": "s6",
+     "titulo": "5.1.- DEFINICIÓN.",
+     "nivel": 2,
+     "pagina": 150
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.2.- ETIOLOGÍA",
+     "nivel": 2,
+     "pagina": 150
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.3.- FISIOPATOLOGÍA.",
+     "nivel": 2,
+     "pagina": 151
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.4.- EPIDEMIOLOGÍA.",
+     "nivel": 2,
+     "pagina": 151
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.5.- FACTORES DE RIESGO 13,14",
+     "nivel": 2,
+     "pagina": 151
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 152
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.1.- CUADRO CLÍNICO.",
+     "nivel": 2,
+     "pagina": 152
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.2.- DIAGNÓSTICO",
+     "nivel": 2,
+     "pagina": 152
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.3.- EXAMENES AUXILIARES.",
+     "nivel": 2,
+     "pagina": 152
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.4.- MANEJO SEGÚN NIVEL DE COMPLEJIDAD",
+     "nivel": 2,
+     "pagina": 153
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.5.- COMPLICACIONES.",
+     "nivel": 2,
+     "pagina": 155
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.6.- REFERENCIA Y CONTRAREFERENCIA.",
+     "nivel": 2,
+     "pagina": 155
+    },
+    {
+     "ancla": "s24",
+     "titulo": "6.7.- FLUXOGRAMA",
+     "nivel": 2,
+     "pagina": 156
+    },
+    {
+     "ancla": "s25",
+     "titulo": "VII. ANEXO.",
+     "nivel": 1,
+     "pagina": 156
+    },
+    {
+     "ancla": "s26",
+     "titulo": "VIII. BIBLIOGRAFÍA.",
+     "nivel": 1,
+     "pagina": 157
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-manejo-quirurgico-hpp",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Manejo quirúrgico conservador de la hemorragia post parto",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Manejo quirúrgico conservador de la hemorragia post parto (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 13,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 369
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. ALCANCE",
+     "nivel": 1,
+     "pagina": 369
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. DEFINICIONES Y/O ABREVIATURAS",
+     "nivel": 1,
+     "pagina": 369
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. CONTENIDO DE GUIA DE PROCEDIMIENTO",
+     "nivel": 1,
+     "pagina": 371
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1 PARTICIPANTES DE EQUIPO:",
+     "nivel": 2,
+     "pagina": 371
+    },
+    {
+     "ancla": "s6",
+     "titulo": "4.2 MATERIALES",
+     "nivel": 2,
+     "pagina": 371
+    },
+    {
+     "ancla": "s7",
+     "titulo": "4.3 DESCRIPCIÓN DE LA GUIA DE PROCEDIMIENTO",
+     "nivel": 2,
+     "pagina": 371
+    },
+    {
+     "ancla": "s25",
+     "titulo": "V. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 381
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-placenta-acreta",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Espectro de placenta acreta, acretismo placentario",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Espectro de placenta acreta, acretismo placentario (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 12,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 87
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 87
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. AMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 87
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 87
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1.- Acretismo placentario (Trastorno del espectro de la placenta acreta)",
+     "nivel": 2,
+     "pagina": 87
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES",
+     "nivel": 1,
+     "pagina": 87
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1 Definición",
+     "nivel": 2,
+     "pagina": 87
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2 Etiología",
+     "nivel": 2,
+     "pagina": 87
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3 Fisiopatología.",
+     "nivel": 2,
+     "pagina": 87
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4 Aspectos epidemiológicos.",
+     "nivel": 2,
+     "pagina": 87
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5.- Factores de riesgo asociados.",
+     "nivel": 2,
+     "pagina": 88
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 88
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1 Cuadro clínico",
+     "nivel": 2,
+     "pagina": 88
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.2 Diagnóstico",
+     "nivel": 2,
+     "pagina": 89
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.3 Exámenes auxiliares",
+     "nivel": 2,
+     "pagina": 90
+    },
+    {
+     "ancla": "s20",
+     "titulo": "6.4 Manejo",
+     "nivel": 2,
+     "pagina": 90
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.5 Complicaciones",
+     "nivel": 2,
+     "pagina": 95
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.6 Referencia y contrarreferencia",
+     "nivel": 2,
+     "pagina": 95
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.7 Flujograma",
+     "nivel": 2,
+     "pagina": 96
+    },
+    {
+     "ancla": "s24",
+     "titulo": "VII. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 97
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-placenta-previa",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Placenta previa",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Placenta previa (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 6,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD:",
+     "nivel": 1,
+     "pagina": 173
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 173
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 173
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 173
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1.- Diagnóstico y Tratamiento de la Placenta Previa.",
+     "nivel": 2,
+     "pagina": 173
+    },
+    {
+     "ancla": "s6",
+     "titulo": "4.2.- Clasificación por la CIE 10",
+     "nivel": 2,
+     "pagina": 173
+    },
+    {
+     "ancla": "s7",
+     "titulo": "V. CONSIDERACIONES GENERALES",
+     "nivel": 1,
+     "pagina": 173
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.1.- DEFINICIÓN:",
+     "nivel": 2,
+     "pagina": 173
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.2.- ETIOLOGÍA.",
+     "nivel": 2,
+     "pagina": 174
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.3.- FISIOPATOLOGÍA.",
+     "nivel": 2,
+     "pagina": 174
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.4.- ASPECTOS EPIDEMIOLÓGICOS.",
+     "nivel": 2,
+     "pagina": 174
+    },
+    {
+     "ancla": "s12",
+     "titulo": "5.5.- FACTORES DE RIESGO ASOCIADOS.",
+     "nivel": 2,
+     "pagina": 174
+    },
+    {
+     "ancla": "s13",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 174
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.1.- CUADRO CLÍNICO",
+     "nivel": 2,
+     "pagina": 174
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.2.- DIAGNÓSTICO.",
+     "nivel": 2,
+     "pagina": 175
+    },
+    {
+     "ancla": "s18",
+     "titulo": "6.3.- EXÁMENES AUXILIARES",
+     "nivel": 2,
+     "pagina": 175
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.4.- MANEJO",
+     "nivel": 2,
+     "pagina": 175
+    },
+    {
+     "ancla": "s29",
+     "titulo": "6.5.- COMPLICACIONES",
+     "nivel": 2,
+     "pagina": 176
+    },
+    {
+     "ancla": "s30",
+     "titulo": "6.6.- REFERENCIA Y CONTRAREFERENCIA.",
+     "nivel": 2,
+     "pagina": 176
+    },
+    {
+     "ancla": "s31",
+     "titulo": "6.7.- FLUXOGRAMA",
+     "nivel": 2,
+     "pagina": 177
+    },
+    {
+     "ancla": "s32",
+     "titulo": "VII. ANEXOS",
+     "nivel": 1,
+     "pagina": 178
+    },
+    {
+     "ancla": "s33",
+     "titulo": "VIII. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 178
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-prenatal-adolescentes",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Atención prenatal en adolescentes",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Atención prenatal en adolescentes (INMP 2023)",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 7,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. DEFINICIÓN",
+     "nivel": 1,
+     "pagina": 270
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVOS GENERALES",
+     "nivel": 1,
+     "pagina": 270
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. OBJETIVOS ESPECIFICOS",
+     "nivel": 1,
+     "pagina": 270
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. CARACTERISTICAS",
+     "nivel": 1,
+     "pagina": 270
+    },
+    {
+     "ancla": "s5",
+     "titulo": "V. FRECUENCIA DE LAS ATENCIONES PRENATALES",
+     "nivel": 1,
+     "pagina": 271
+    },
+    {
+     "ancla": "s6",
+     "titulo": "VI. PROCEDIMIENTOS",
+     "nivel": 1,
+     "pagina": 271
+    },
+    {
+     "ancla": "s7",
+     "titulo": "VII. SIGNOS Y SINTOMAS DE ALARMA",
+     "nivel": 1,
+     "pagina": 274
+    },
+    {
+     "ancla": "s8",
+     "titulo": "VIII. CRITERIOS DE HOSPITALIZACION",
+     "nivel": 1,
+     "pagina": 274
+    },
+    {
+     "ancla": "s9",
+     "titulo": "IX. SEGUIMIENTO",
+     "nivel": 1,
+     "pagina": 274
+    },
+    {
+     "ancla": "s10",
+     "titulo": "X. FLUXOGRAMA",
+     "nivel": 1,
+     "pagina": 275
+    },
+    {
+     "ancla": "s11",
+     "titulo": "XI. REFERENCIAS BIBLIOGRAFICAS",
+     "nivel": 1,
+     "pagina": 276
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-rpm",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Rotura prematura de membranas",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Rotura prematura de membranas (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 9,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 179
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 179
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. AMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 179
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO A ESTANDARIZAR",
+     "nivel": 1,
+     "pagina": 179
+    },
+    {
+     "ancla": "s5",
+     "titulo": "V. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 179
+    },
+    {
+     "ancla": "s6",
+     "titulo": "5.1.- DEFINICIÓN",
+     "nivel": 2,
+     "pagina": 179
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.2.- ETIOLOGÍA.",
+     "nivel": 2,
+     "pagina": 179
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.3.- FISIOPATOLOGÍA",
+     "nivel": 2,
+     "pagina": 179
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.4.- EPIDEMIOLOGÍA.",
+     "nivel": 2,
+     "pagina": 180
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.5.- FACTORES DE RIESGO: Ya que su causa es incierta; suele hallarse uno o más",
+     "nivel": 2,
+     "pagina": 180
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 180
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.1.- CUADRO CLÍNICO.",
+     "nivel": 2,
+     "pagina": 180
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.2.- DIAGNÓSTICO",
+     "nivel": 2,
+     "pagina": 181
+    },
+    {
+     "ancla": "s18",
+     "titulo": "6.3.- EXAMENES AUXILIARES",
+     "nivel": 2,
+     "pagina": 181
+    },
+    {
+     "ancla": "s19",
+     "titulo": "6.4.- MANEJO:",
+     "nivel": 2,
+     "pagina": 183
+    },
+    {
+     "ancla": "s20",
+     "titulo": "6.5.- COMPLICACIONES",
+     "nivel": 2,
+     "pagina": 184
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.6.- Manejo durante la atención de la inducción y/o parto.",
+     "nivel": 2,
+     "pagina": 185
+    },
+    {
+     "ancla": "s24",
+     "titulo": "6.7.- Referencia y Contrarreferencia.",
+     "nivel": 2,
+     "pagina": 185
+    },
+    {
+     "ancla": "s25",
+     "titulo": "6.8.- FLUXOGRAMA",
+     "nivel": 2,
+     "pagina": 186
+    },
+    {
+     "ancla": "s26",
+     "titulo": "VII.- REFERENCIAS BIBLIOGRAFICAS",
+     "nivel": 1,
+     "pagina": 187
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-sepsis",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Sepsis y shock séptico en el embarazo y puerperio",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Sepsis y shock séptico en el embarazo y puerperio (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 18,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD.",
+     "nivel": 1,
+     "pagina": 188
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO.",
+     "nivel": 1,
+     "pagina": 188
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN.",
+     "nivel": 1,
+     "pagina": 188
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. PROCESO O PROCEDIMIENTO A ESTANDARIZAR.",
+     "nivel": 1,
+     "pagina": 188
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1. NOMBRE Y CÓDIGO",
+     "nivel": 2,
+     "pagina": 188
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 188
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1. DEFINICIÓN",
+     "nivel": 2,
+     "pagina": 188
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2. ETIOLOGÍA",
+     "nivel": 2,
+     "pagina": 189
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3. FISIOPATOLOGÍA",
+     "nivel": 2,
+     "pagina": 190
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4. ASPECTOS EPIDEMIOLÓGICOS.",
+     "nivel": 2,
+     "pagina": 191
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5. FACTORES DE RIESGO ASOCIADOS",
+     "nivel": 2,
+     "pagina": 191
+    },
+    {
+     "ancla": "s15",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 192
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.1. CUADRO CLÍNICO",
+     "nivel": 2,
+     "pagina": 192
+    },
+    {
+     "ancla": "s20",
+     "titulo": "6.2. DIAGNÓSTICO",
+     "nivel": 2,
+     "pagina": 193
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.3. EXÁMENES AUXILIARES",
+     "nivel": 2,
+     "pagina": 193
+    },
+    {
+     "ancla": "s27",
+     "titulo": "6.4. MANEJO SEGÚN NIVEL DE COMPLEJIDAD Y CAPACIDAD RESOLUTIVA",
+     "nivel": 2,
+     "pagina": 194
+    },
+    {
+     "ancla": "s34",
+     "titulo": "6.5. COMPLICACIONES.",
+     "nivel": 2,
+     "pagina": 201
+    },
+    {
+     "ancla": "s35",
+     "titulo": "6.6. CRITERIOS DE REFERENCIA Y CONTRARREFERENCIA",
+     "nivel": 2,
+     "pagina": 202
+    },
+    {
+     "ancla": "s36",
+     "titulo": "6.7. FLUXOGRAMA",
+     "nivel": 2,
+     "pagina": 203
+    },
+    {
+     "ancla": "s37",
+     "titulo": "VI. ANEXOS.",
+     "nivel": 1,
+     "pagina": 204
+    },
+    {
+     "ancla": "s38",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 204
+    },
+    {
+     "ancla": "s39",
+     "titulo": "VIII. BIBLIOGRAFÍA.",
+     "nivel": 1,
+     "pagina": 205
+    }
+   ]
+  },
+  {
+   "id": "gpc-inmp-trastornos-hipertensivos",
+   "codigo": "GPC INMP 2023",
+   "titulo": "Trastornos hipertensivos en el embarazo",
+   "resolucion": "R.D. N° 230-2023-DG-INMP/MINSA",
+   "fecha": "2023-05-26",
+   "tieneModificatorias": false,
+   "corto": "Trastornos hipertensivos en el embarazo (INMP 2023)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Instituto Nacional Materno Perinatal (INMP)",
+   "documento": "Guías de Práctica Clínica y de Procedimientos en Obstetricia y Perinatología",
+   "paginas": 28,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 206
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 206
+    },
+    {
+     "ancla": "s3",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 206
+    },
+    {
+     "ancla": "s4",
+     "titulo": "IV. DIAGNÓSTICO Y TRATAMIENTO",
+     "nivel": 1,
+     "pagina": 206
+    },
+    {
+     "ancla": "s5",
+     "titulo": "4.1. Nombre y código:",
+     "nivel": 2,
+     "pagina": 206
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. CONSIDERACIONES GENERALES",
+     "nivel": 1,
+     "pagina": 206
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1.- DEFINICIÓN",
+     "nivel": 2,
+     "pagina": 206
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2.- ETIOLOGÍA:",
+     "nivel": 2,
+     "pagina": 207
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3.- FISIOPATOLOGÍA",
+     "nivel": 2,
+     "pagina": 207
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4.- EPIDEMIOLOGÍA",
+     "nivel": 2,
+     "pagina": 207
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. CONSIDERACIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 208
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.1.- CUADRO CLÍNICO",
+     "nivel": 2,
+     "pagina": 208
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.2.- DIAGNÓSTICO",
+     "nivel": 2,
+     "pagina": 208
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.4.- MANEJO.",
+     "nivel": 2,
+     "pagina": 209
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.5.- Complicaciones",
+     "nivel": 2,
+     "pagina": 223
+    },
+    {
+     "ancla": "s24",
+     "titulo": "6.6.- CRITERIOS DE REFERENCIA Y CONTRARREFERENCIA",
+     "nivel": 2,
+     "pagina": 224
+    },
+    {
+     "ancla": "s25",
+     "titulo": "6.7.- FLUXOGRAMA",
+     "nivel": 2,
+     "pagina": 225
+    },
+    {
+     "ancla": "s26",
+     "titulo": "VII. ANEXOS",
+     "nivel": 1,
+     "pagina": 226
+    },
+    {
+     "ancla": "s27",
+     "titulo": "Anexo 1.",
+     "nivel": 2,
+     "pagina": 226
+    },
+    {
+     "ancla": "s28",
+     "titulo": "Anexo 2.",
+     "nivel": 2,
+     "pagina": 226
+    },
+    {
+     "ancla": "s29",
+     "titulo": "Anexo 3.",
+     "nivel": 2,
+     "pagina": 227
+    },
+    {
+     "ancla": "s30",
+     "titulo": "Anexo 4.",
+     "nivel": 2,
+     "pagina": 228
+    },
+    {
+     "ancla": "s31",
+     "titulo": "Anexo 5.",
+     "nivel": 2,
+     "pagina": 229
+    },
+    {
+     "ancla": "s32",
+     "titulo": "Anexo 6.",
+     "nivel": 2,
+     "pagina": 229
+    },
+    {
+     "ancla": "s33",
+     "titulo": "VIII. REFERENCIAS BIBLIOGRÁFICAS",
+     "nivel": 1,
+     "pagina": 230
+    }
+   ]
+  },
+  {
+   "id": "nts-159-transmision-materno-infantil",
+   "codigo": "NTS N° 159-MINSA/2019/DGIESP",
+   "titulo": "Norma Técnica de Salud para la Prevención de la Transmisión Materno Infantil del VIH, Sífilis y Hepatitis B",
+   "resolucion": "R.M. N° 1138-2019/MINSA",
+   "fecha": "2019-12-11",
+   "tieneModificatorias": false,
+   "corto": "Transmisión materno infantil de VIH, sífilis y hepatitis B",
+   "tema": "its",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 92,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 1138-2019/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1 OBJETIVO GENERAL:",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2 OBJETIVOS ESPECÍFICOS:",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 8
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS.",
+     "nivel": 2,
+     "pagina": 8
+    },
+    {
+     "ancla": "s14",
+     "titulo": "5.15 DE LA CULTURA, DEL RESPETO Y TRATO DIGNO.",
+     "nivel": 2,
+     "pagina": 16
+    },
+    {
+     "ancla": "s15",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 16
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.1 DE LA PREVENCIÓN DE LA TRANSMISIÓN MATERNO INFANTIL DEL VIH.",
+     "nivel": 2,
+     "pagina": 16
+    },
+    {
+     "ancla": "s26",
+     "titulo": "6.2 DE LA PREVENCION DE LA TRANSMISIÓN MATERNO INFANTIL DE LA SÍFILIS.",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s31",
+     "titulo": "6.3 DE LA PREVENCION DE LA TRANSMISIÓN MATERNO INFANTIL DE LA HEPATITIS B.",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s36",
+     "titulo": "6.4 DEL REPORTE Y REGISTRO DE LA INFORMACIÓN ESTRATÉGICA.",
+     "nivel": 2,
+     "pagina": 47
+    },
+    {
+     "ancla": "s41",
+     "titulo": "6.5 DEL SUMINISTRO DE PRODUCTOS FARMACÉUTICOS, DISPOSITIVOS MÉDICOS Y REACTIVOS DE LABORATORIO",
+     "nivel": 2,
+     "pagina": 52
+    },
+    {
+     "ancla": "s42",
+     "titulo": "6.6 DE LA DISPENSACIÓN Y SEGUIMIENTO FARMACOTERAPÉUTICO.",
+     "nivel": 2,
+     "pagina": 52
+    },
+    {
+     "ancla": "s43",
+     "titulo": "6.7 DE LOS COMPONENTES DE GESTIÓN",
+     "nivel": 2,
+     "pagina": 52
+    },
+    {
+     "ancla": "s48",
+     "titulo": "6.8 OTRAS DISPOSICIONES ESPECÍFICAS",
+     "nivel": 2,
+     "pagina": 54
+    },
+    {
+     "ancla": "s49",
+     "titulo": "VII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 55
+    },
+    {
+     "ancla": "s50",
+     "titulo": "7.1 DEL NIVEL NACIONAL:",
+     "nivel": 2,
+     "pagina": 55
+    },
+    {
+     "ancla": "s51",
+     "titulo": "7.2 DEL NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s52",
+     "titulo": "7.3 DEL NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s53",
+     "titulo": "VIII. DISPOSICIONES FINALES.",
+     "nivel": 1,
+     "pagina": 56
+    },
+    {
+     "ancla": "s54",
+     "titulo": "IX. ANEXOS.",
+     "nivel": 1,
+     "pagina": 56
+    },
+    {
+     "ancla": "s55",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 59
+    },
+    {
+     "ancla": "s56",
+     "titulo": "ANEXO 2",
+     "nivel": 2,
+     "pagina": 60
+    },
+    {
+     "ancla": "s57",
+     "titulo": "ANEXO 3",
+     "nivel": 2,
+     "pagina": 61
+    },
+    {
+     "ancla": "s58",
+     "titulo": "ANEXO 4",
+     "nivel": 2,
+     "pagina": 62
+    },
+    {
+     "ancla": "s59",
+     "titulo": "ANEXO 5",
+     "nivel": 2,
+     "pagina": 63
+    },
+    {
+     "ancla": "s60",
+     "titulo": "ANEXO 6",
+     "nivel": 2,
+     "pagina": 64
+    },
+    {
+     "ancla": "s61",
+     "titulo": "ANEXO 7",
+     "nivel": 2,
+     "pagina": 65
+    },
+    {
+     "ancla": "s62",
+     "titulo": "ANEXO 8",
+     "nivel": 2,
+     "pagina": 66
+    },
+    {
+     "ancla": "s63",
+     "titulo": "ANEXO 9",
+     "nivel": 2,
+     "pagina": 67
+    },
+    {
+     "ancla": "s64",
+     "titulo": "ANEXO 10",
+     "nivel": 2,
+     "pagina": 68
+    },
+    {
+     "ancla": "s65",
+     "titulo": "ANEXO 11",
+     "nivel": 2,
+     "pagina": 69
+    },
+    {
+     "ancla": "s66",
+     "titulo": "ANEXO 12",
+     "nivel": 2,
+     "pagina": 70
+    },
+    {
+     "ancla": "s67",
+     "titulo": "ANEXO 13",
+     "nivel": 2,
+     "pagina": 71
+    },
+    {
+     "ancla": "s68",
+     "titulo": "ANEXO 14",
+     "nivel": 2,
+     "pagina": 72
+    },
+    {
+     "ancla": "s69",
+     "titulo": "ANEXO 15",
+     "nivel": 2,
+     "pagina": 74
+    },
+    {
+     "ancla": "s70",
+     "titulo": "ANEXO 16",
+     "nivel": 2,
+     "pagina": 75
+    },
+    {
+     "ancla": "s71",
+     "titulo": "ANEXO 17",
+     "nivel": 2,
+     "pagina": 76
+    },
+    {
+     "ancla": "s72",
+     "titulo": "ANEXO 18",
+     "nivel": 2,
+     "pagina": 77
+    },
+    {
+     "ancla": "s73",
+     "titulo": "ANEXO 19",
+     "nivel": 2,
+     "pagina": 78
+    },
+    {
+     "ancla": "s74",
+     "titulo": "ANEXO 20",
+     "nivel": 2,
+     "pagina": 80
+    },
+    {
+     "ancla": "s75",
+     "titulo": "ANEXO 21",
+     "nivel": 2,
+     "pagina": 81
+    },
+    {
+     "ancla": "s76",
+     "titulo": "ANEXO 22",
+     "nivel": 2,
+     "pagina": 82
+    },
+    {
+     "ancla": "s77",
+     "titulo": "ANEXO 23",
+     "nivel": 2,
+     "pagina": 83
+    },
+    {
+     "ancla": "s78",
+     "titulo": "ANEXO 24",
+     "nivel": 2,
+     "pagina": 84
+    },
+    {
+     "ancla": "s79",
+     "titulo": "ANEXO 25",
+     "nivel": 2,
+     "pagina": 85
+    },
+    {
+     "ancla": "s80",
+     "titulo": "ANEXO 26.",
+     "nivel": 2,
+     "pagina": 86
+    },
+    {
+     "ancla": "s81",
+     "titulo": "X. BIBLIOGRAFIA.",
+     "nivel": 1,
+     "pagina": 91
+    }
+   ]
+  },
+  {
+   "id": "nts-157-salud-adolescentes",
+   "codigo": "NTS N° 157-MINSA/2019/DGIESP",
+   "titulo": "Norma Técnica de Salud para la Atención Integral de Salud de Adolescentes",
+   "resolucion": "R.M. N° 1001-2019/MINSA",
+   "fecha": "2019-10-25",
+   "tieneModificatorias": false,
+   "corto": "Atención integral de adolescentes",
+   "tema": "ssr",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 57,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 1001-2019/MINSA",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 17
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 17
+    },
+    {
+     "ancla": "s4",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 17
+    },
+    {
+     "ancla": "s5",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 17
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 20
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 20
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.2 POBLACIÓN OBJETIVO",
+     "nivel": 2,
+     "pagina": 21
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.3 ESTRATEGIAS PARA LA ATENCIÓN DE LOS ADOLESCENTES",
+     "nivel": 2,
+     "pagina": 21
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.4 ENFOQUES PARA LA ATENCIÓN INTEGRAL DE ADOLESCENTES",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.5 DE LA COBERTURA DE ASEGURAMIENTO PARA ADOLESCENTES",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 24
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1 COMPONENTE DE ORGANIZACIÓN",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s20",
+     "titulo": "6.2 COMPONENTE DE PROVISIÓN",
+     "nivel": 2,
+     "pagina": 31
+    },
+    {
+     "ancla": "s25",
+     "titulo": "6.3 COMPONENTE DE GESTIÓN",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s33",
+     "titulo": "6.4 COMPONENTE DE FINANCIAMIENTO",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s34",
+     "titulo": "6.5 ROLES SEGÚN NIVELES",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s39",
+     "titulo": "VII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 42
+    },
+    {
+     "ancla": "s40",
+     "titulo": "7.1 NIVEL NACIONAL",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s41",
+     "titulo": "7.2 NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s42",
+     "titulo": "7.3 NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s43",
+     "titulo": "VIII. ANEXOS",
+     "nivel": 1,
+     "pagina": 43
+    },
+    {
+     "ancla": "s44",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 44
+    },
+    {
+     "ancla": "s49",
+     "titulo": "ANEXO 2",
+     "nivel": 2,
+     "pagina": 47
+    },
+    {
+     "ancla": "s50",
+     "titulo": "ANEXO 3",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s51",
+     "titulo": "ANEXO 4",
+     "nivel": 2,
+     "pagina": 51
+    },
+    {
+     "ancla": "s52",
+     "titulo": "ANEXO 5",
+     "nivel": 2,
+     "pagina": 53
+    },
+    {
+     "ancla": "s53",
+     "titulo": "ANEXO 6",
+     "nivel": 2,
+     "pagina": 65
+    },
+    {
+     "ancla": "s54",
+     "titulo": "ANEXO 7",
+     "nivel": 2,
+     "pagina": 67
+    },
+    {
+     "ancla": "s55",
+     "titulo": "ANEXO 8",
+     "nivel": 2,
+     "pagina": 69
+    },
+    {
+     "ancla": "s56",
+     "titulo": "ANEXO 9",
+     "nivel": 2,
+     "pagina": 70
+    }
+   ]
+  },
+  {
+   "id": "nts-146-hepatitis-b",
+   "codigo": "NTS N° 146-MINSA/2018/DGIESP",
+   "titulo": "Norma Técnica de Salud para la Prevención, Diagnóstico y Tratamiento de la Hepatitis Viral B en el Perú",
+   "resolucion": "R.M. N° 1330-2018/MINSA",
+   "fecha": "2018-12-20",
+   "tieneModificatorias": false,
+   "corto": "Hepatitis viral B",
+   "tema": "its",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 65,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 1330-2018/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD Y JUSTIFICACIÓN TÉCNICA",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s4",
+     "titulo": "III. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s5",
+     "titulo": "IV. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 8
+    },
+    {
+     "ancla": "s6",
+     "titulo": "4.1 DEFINICIONES CLÍNICAS",
+     "nivel": 2,
+     "pagina": 8
+    },
+    {
+     "ancla": "s11",
+     "titulo": "4.2 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s14",
+     "titulo": "4.3 ATENCIÓN INTEGRAL DE LA PERSONA CON INFECCIÓN POR EL VHB",
+     "nivel": 2,
+     "pagina": 20
+    },
+    {
+     "ancla": "s15",
+     "titulo": "V. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 22
+    },
+    {
+     "ancla": "s16",
+     "titulo": "5.1 DE LA PREVENCIÓN",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s17",
+     "titulo": "5.2 DE LA VACUNACIÒN",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s18",
+     "titulo": "5.3 DE LA NOTIFICACIÓN",
+     "nivel": 2,
+     "pagina": 25
+    },
+    {
+     "ancla": "s19",
+     "titulo": "5.4 DE LA EVALUACIÒN DE CONTACTOS",
+     "nivel": 2,
+     "pagina": 25
+    },
+    {
+     "ancla": "s20",
+     "titulo": "5.5 DE LA CONSEJERIA Y TAMIZAJE",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s21",
+     "titulo": "5.6 DEL DIAGNÒSTICO",
+     "nivel": 2,
+     "pagina": 27
+    },
+    {
+     "ancla": "s22",
+     "titulo": "5.7 DEL TRATAMIENTO",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s39",
+     "titulo": "5.8 DEL MONITOREO DE LAS PERSONAS EN TRATAMIENTO",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s40",
+     "titulo": "5.9 DEL SEGUIMIENTO DE PERSONAS CON INFECCIÓN POR EL VHB QUE NO REUNEN CRITERIOS DE INICIO DE TRATAMIENTO",
+     "nivel": 2,
+     "pagina": 40
+    },
+    {
+     "ancla": "s41",
+     "titulo": "5.10 DE LAS PERSONAS CON EXPOSICIÓN NO OCUPACIONAL AL VHB",
+     "nivel": 2,
+     "pagina": 40
+    },
+    {
+     "ancla": "s42",
+     "titulo": "5.11 DE LAS PERSONAS CON EXPOSICIÓN OCUPACIONAL AL VHB",
+     "nivel": 2,
+     "pagina": 41
+    },
+    {
+     "ancla": "s43",
+     "titulo": "5.12 DE LAS FUNCIONES DE LAS INSTANCIAS INVOLUCRADAS",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s52",
+     "titulo": "5.13 DE LOS COMPONENTES",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s57",
+     "titulo": "VI. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 50
+    },
+    {
+     "ancla": "s58",
+     "titulo": "6.1 Nivel Nacional",
+     "nivel": 2,
+     "pagina": 50
+    },
+    {
+     "ancla": "s59",
+     "titulo": "6.2 Nivel Regional",
+     "nivel": 2,
+     "pagina": 50
+    },
+    {
+     "ancla": "s60",
+     "titulo": "6.3 Nivel Local",
+     "nivel": 2,
+     "pagina": 50
+    },
+    {
+     "ancla": "s61",
+     "titulo": "VII. DISPOSICIÓN FINAL",
+     "nivel": 1,
+     "pagina": 51
+    },
+    {
+     "ancla": "s62",
+     "titulo": "VIII. ANEXOS",
+     "nivel": 1,
+     "pagina": 53
+    },
+    {
+     "ancla": "s63",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 54
+    },
+    {
+     "ancla": "s64",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 55
+    },
+    {
+     "ancla": "s65",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s66",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 58
+    },
+    {
+     "ancla": "s67",
+     "titulo": "ANEXO N° 5",
+     "nivel": 2,
+     "pagina": 59
+    },
+    {
+     "ancla": "s68",
+     "titulo": "ANEXO N° 6",
+     "nivel": 2,
+     "pagina": 61
+    },
+    {
+     "ancla": "s69",
+     "titulo": "ANEXO N° 7",
+     "nivel": 2,
+     "pagina": 63
+    },
+    {
+     "ancla": "s70",
+     "titulo": "IX. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 64
+    }
+   ]
+  },
+  {
+   "id": "nts-139-historia-clinica",
+   "codigo": "NTS N° 139-MINSA/2018/DGAIN",
+   "titulo": "Norma Técnica de Salud para la Gestión de la Historia Clínica",
+   "resolucion": "R.M. N° 214-2018/MINSA",
+   "fecha": "2018-03-13",
+   "tieneModificatorias": true,
+   "corto": "Gestión de la historia clínica",
+   "tema": "gestion",
+   "vigencia": {
+    "estado": "Vigente, con modificatorias",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 123,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 214-2018/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD Y JUSTIFICACIÓN TÉCNICA",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s4",
+     "titulo": "III. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s5",
+     "titulo": "IV. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s6",
+     "titulo": "4.1 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s7",
+     "titulo": "4.2 DE LAS HISTORIAS CLÍNICAS",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s8",
+     "titulo": "4.3. DEL ARCHIVO DE LAS HISTORIAS CLÍNICAS",
+     "nivel": 2,
+     "pagina": 15
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 17
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.1. ESTRUCTURA DE LA HISTORIA CLÍNICA",
+     "nivel": 2,
+     "pagina": 17
+    },
+    {
+     "ancla": "s12",
+     "titulo": "5.2. FORMATOS DE LA HISTORIA CLÍNICA",
+     "nivel": 2,
+     "pagina": 18
+    },
+    {
+     "ancla": "s15",
+     "titulo": "5.3. ADMINISTRACIÓN Y GESTIÓN DE LA HISTORIA CLÍNICA",
+     "nivel": 2,
+     "pagina": 36
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 56
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.1 A NIVEL NACIONAL",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.2 A NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s24",
+     "titulo": "6.3 A NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s25",
+     "titulo": "7. DISPOSICIONES FINALES",
+     "nivel": 1,
+     "pagina": 56
+    },
+    {
+     "ancla": "s26",
+     "titulo": "VIII. ANEXOS",
+     "nivel": 1,
+     "pagina": 57
+    },
+    {
+     "ancla": "s27",
+     "titulo": "ANEXO N° 1",
+     "nivel": 2,
+     "pagina": 58
+    },
+    {
+     "ancla": "s28",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 62
+    },
+    {
+     "ancla": "s29",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 71
+    },
+    {
+     "ancla": "s30",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 80
+    },
+    {
+     "ancla": "s31",
+     "titulo": "ANEXO N° 5",
+     "nivel": 2,
+     "pagina": 95
+    },
+    {
+     "ancla": "s32",
+     "titulo": "ANEXO N° 6",
+     "nivel": 2,
+     "pagina": 100
+    },
+    {
+     "ancla": "s33",
+     "titulo": "ANEXO N° 7",
+     "nivel": 2,
+     "pagina": 106
+    },
+    {
+     "ancla": "s34",
+     "titulo": "ANEXO N° 8",
+     "nivel": 2,
+     "pagina": 107
+    },
+    {
+     "ancla": "s35",
+     "titulo": "ANEXO N° 9",
+     "nivel": 2,
+     "pagina": 108
+    },
+    {
+     "ancla": "s36",
+     "titulo": "ANEXO N° 10",
+     "nivel": 2,
+     "pagina": 109
+    },
+    {
+     "ancla": "s37",
+     "titulo": "ANEXO N° 11",
+     "nivel": 2,
+     "pagina": 110
+    },
+    {
+     "ancla": "s38",
+     "titulo": "ANEXO N° 12",
+     "nivel": 2,
+     "pagina": 111
+    },
+    {
+     "ancla": "s39",
+     "titulo": "ANEXO N° 13",
+     "nivel": 2,
+     "pagina": 114
+    },
+    {
+     "ancla": "s40",
+     "titulo": "ANEXO N° 14",
+     "nivel": 2,
+     "pagina": 115
+    },
+    {
+     "ancla": "s41",
+     "titulo": "Modificatorias",
+     "nivel": 1,
+     "pagina": 123
+    },
+    {
+     "ancla": "s42",
+     "titulo": "Resolución Ministerial N° 265-2018/MINSA",
+     "nivel": 2,
+     "pagina": 123
+    },
+    {
+     "ancla": "s43",
+     "titulo": "Observaciones",
+     "nivel": 2,
+     "pagina": 123
+    }
+   ]
+  },
+  {
+   "id": "nts-130-gestante-adolescente",
+   "codigo": "NTS N° 130-MINSA/2017/DGIESP",
+   "titulo": "Norma Técnica de Salud para la Atención Integral y Diferenciada de la Gestante Adolescente durante el Embarazo, Parto y Puerperio",
+   "resolucion": "R.M. N° 007-2017/MINSA",
+   "fecha": "2017-01-06",
+   "tieneModificatorias": false,
+   "corto": "Gestante adolescente",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 53,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 007-2017/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1 Objetivo general",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2 Objetivos específicos",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 8
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 10
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.2 DISPOSICIONES GENERALES PARA LA ATENCIÓN INTEGRAL Y DIFERENCIADA DE LA GESTANTE ADOLESCENTE DURANTE EL EMBARAZO, PARTO Y PUERPERIO.",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s14",
+     "titulo": "5.3 DERECHOS Y RESPONSABILIDADES EN LA ATENCIÓN DE LA GESTANTE ADOLESCENTE DURANTE EL EMBARAZO, PARTO Y PUERPERIO",
+     "nivel": 2,
+     "pagina": 15
+    },
+    {
+     "ancla": "s19",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 17
+    },
+    {
+     "ancla": "s20",
+     "titulo": "6.1 POBLACIÓN OBJETIVO",
+     "nivel": 2,
+     "pagina": 17
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.2 ENFOQUES DE LA ATENCIÓN INTEGRAL A LA GESTANTES ADOLESCENTE EN EL MARCO DE LOS DERECHOS",
+     "nivel": 2,
+     "pagina": 18
+    },
+    {
+     "ancla": "s24",
+     "titulo": "VII COMPONENTES",
+     "nivel": 1,
+     "pagina": 19
+    },
+    {
+     "ancla": "s25",
+     "titulo": "7.1 COMPONENTE DE GESTIÓN",
+     "nivel": 2,
+     "pagina": 19
+    },
+    {
+     "ancla": "s34",
+     "titulo": "7.2 COMPONENTE DE PRESTACIÓN",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s35",
+     "titulo": "7.3 COMPONENTE DE ATENCIÓN",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s51",
+     "titulo": "7.4 COMPONENTE DE FINANCIAMIENTO",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s52",
+     "titulo": "VIII RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 42
+    },
+    {
+     "ancla": "s53",
+     "titulo": "IX DISPOSICIONES FINALES",
+     "nivel": 1,
+     "pagina": 43
+    },
+    {
+     "ancla": "s54",
+     "titulo": "X ANEXOS",
+     "nivel": 1,
+     "pagina": 43
+    },
+    {
+     "ancla": "s55",
+     "titulo": "XI BIBLIOGRAFIA",
+     "nivel": 1,
+     "pagina": 43
+    },
+    {
+     "ancla": "s56",
+     "titulo": "ANEXO N° 01",
+     "nivel": 2,
+     "pagina": 45
+    },
+    {
+     "ancla": "s57",
+     "titulo": "ANEXO N° 02",
+     "nivel": 2,
+     "pagina": 46
+    },
+    {
+     "ancla": "s58",
+     "titulo": "ANEXO N° 03",
+     "nivel": 2,
+     "pagina": 47
+    },
+    {
+     "ancla": "s59",
+     "titulo": "ANEXO N° 04",
+     "nivel": 2,
+     "pagina": 48
+    },
+    {
+     "ancla": "s65",
+     "titulo": "ANEXO N° 05",
+     "nivel": 2,
+     "pagina": 54
+    },
+    {
+     "ancla": "s66",
+     "titulo": "ANEXO N° 06",
+     "nivel": 2,
+     "pagina": 55
+    }
+   ]
+  },
+  {
+   "id": "nts-129-vih-pueblos-indigenas",
+   "codigo": "NTS N° 129-MINSA/2016/DGIESP",
+   "titulo": "Norma Técnica de Salud para la Prevención y el Control de la Infección por el Virus de la Inmunodeficiencia Humana en Pueblos Indígenas Amazónicos, con Pertinencia Intercultural",
+   "resolucion": "R.M. N° 1012-2016/MINSA",
+   "fecha": "2016-12-29",
+   "tieneModificatorias": false,
+   "corto": "VIH en pueblos indígenas",
+   "tema": "its",
+   "vigencia": {
+    "estado": "Vigente, con modificatorias",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 32,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 1012-2016/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1. Objetivo General",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2. Objetivos Específicos",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 6
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1. DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 6
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.2. DE LOS DERECHOS DE LOS PUEBLOS INDÍGENAS AMAZÓNICOS Y LAS PERSONAS VIVIENDO CON VIH",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.3. DE LA CULTURA, RESPETO Y TRATO DIGNO",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s12",
+     "titulo": "5.4. DE LA CONFIDENCIALIDAD",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s13",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 11
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.1. DE LA PERTINENCIA INTERCULTURAL",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.2. DEL DIÁLOGO INTERCULTURAL",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.3. DE LA MEDICINA TRADICIONAL",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s17",
+     "titulo": "6.4. DE LA ORGANIZACIÓN DE LOS SERVICIOS DE SALUD",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s18",
+     "titulo": "6.5. DE LAS ESTRATEGIAS DE EDUCACIÓN PARA LA SALUD",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s19",
+     "titulo": "6.6. DE LA PREVENCIÓN",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.7. DE LA ATENCIÓN INTEGRAL DE LAS PVV PROCEDENTES DE LOS PUEBLOS INDÍGENAS AMAZÓNICOS",
+     "nivel": 2,
+     "pagina": 15
+    },
+    {
+     "ancla": "s30",
+     "titulo": "6.8. DE LAS INSTANCIAS INVOLUCRADAS",
+     "nivel": 2,
+     "pagina": 19
+    },
+    {
+     "ancla": "s40",
+     "titulo": "VII. DE LOS COMPONENTES",
+     "nivel": 1,
+     "pagina": 21
+    },
+    {
+     "ancla": "s41",
+     "titulo": "7.1. COMPONENTE DE PRESTACIÓN",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s42",
+     "titulo": "7.2. COMPONENTE DE ORGANIZACIÓN",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s43",
+     "titulo": "7.3. COMPONENTE DE GESTIÓN",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s44",
+     "titulo": "7.4. COMPONENTE DE FINANCIAMIENTO",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s45",
+     "titulo": "VIII. DE LA INVESTIGACIÓN",
+     "nivel": 1,
+     "pagina": 23
+    },
+    {
+     "ancla": "s46",
+     "titulo": "IX. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 24
+    },
+    {
+     "ancla": "s47",
+     "titulo": "9.1. NIVEL NACIONAL",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s48",
+     "titulo": "9.2. NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s49",
+     "titulo": "9.3. NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s50",
+     "titulo": "X. DISPOSICIÓN FINAL",
+     "nivel": 1,
+     "pagina": 24
+    },
+    {
+     "ancla": "s51",
+     "titulo": "ANEXO N° 1",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s52",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 27
+    },
+    {
+     "ancla": "s53",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s54",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 30
+    }
+   ]
+  },
+  {
+   "id": "nts-126-poblacion-trans-femenina",
+   "codigo": "NTS N° 126-MINSA/2016/DGIESP",
+   "titulo": "Norma Técnica de Salud de Atención Integral de la Población Trans Femenina para la Prevención y Control de las Infecciones de Transmisión Sexual y el VIH/SIDA",
+   "resolucion": "R.M. N° 980-2016/MINSA",
+   "fecha": "2016-12-21",
+   "tieneModificatorias": false,
+   "corto": "Población trans femenina: ITS y VIH",
+   "tema": "its",
+   "vigencia": {
+    "estado": "Vigente, con modificatorias",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 42,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 980-2016/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s4",
+     "titulo": "III. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s5",
+     "titulo": "IV. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 6
+    },
+    {
+     "ancla": "s6",
+     "titulo": "4.1. DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 6
+    },
+    {
+     "ancla": "s7",
+     "titulo": "4.2. DE LOS DERECHOS Y DEBERES DE LAS PERSONAS TRANS FEMENINAS",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s8",
+     "titulo": "4.3. DE LA CULTURA, RESPETO Y TRATO DIGNO",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s9",
+     "titulo": "4.4. DE LA ATENCIÓN INTEGRAL A LA PERSONA TRANS FEMENINA",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s10",
+     "titulo": "V. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 13
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.1. DE LA PREVENCIÓN",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s21",
+     "titulo": "5.2. DE LA RECUPERACIÓN",
+     "nivel": 2,
+     "pagina": 15
+    },
+    {
+     "ancla": "s34",
+     "titulo": "5.3. DEL CONTROL Y SEGUIMIENTO",
+     "nivel": 2,
+     "pagina": 21
+    },
+    {
+     "ancla": "s35",
+     "titulo": "5.4. DE LA PROMOCIÓN DE LA SALUD",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s36",
+     "titulo": "5.5. DE LAS INTERVENCIONES POR NIVELES DE ATENCION",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s37",
+     "titulo": "5.6. DE LAS INSTANCIAS INVOLUCRADAS",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s44",
+     "titulo": "5.7. DE LOS COMPONENTES",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s49",
+     "titulo": "VI. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 26
+    },
+    {
+     "ancla": "s50",
+     "titulo": "6.1. NIVEL NACIONAL",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s51",
+     "titulo": "6.2. NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 27
+    },
+    {
+     "ancla": "s52",
+     "titulo": "6.3. NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 27
+    },
+    {
+     "ancla": "s53",
+     "titulo": "VII. DISPOSICIONES FINALES",
+     "nivel": 1,
+     "pagina": 27
+    },
+    {
+     "ancla": "s54",
+     "titulo": "ANEXO 1",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s55",
+     "titulo": "ANEXO 2",
+     "nivel": 2,
+     "pagina": 29
+    },
+    {
+     "ancla": "s56",
+     "titulo": "ANEXO 3",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s57",
+     "titulo": "ANEXO 4",
+     "nivel": 2,
+     "pagina": 33
+    },
+    {
+     "ancla": "s58",
+     "titulo": "ANEXO 5",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s59",
+     "titulo": "ANEXO 6",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s60",
+     "titulo": "ANEXO 7",
+     "nivel": 2,
+     "pagina": 36
+    },
+    {
+     "ancla": "s61",
+     "titulo": "ANEXO 8",
+     "nivel": 2,
+     "pagina": 37
+    },
+    {
+     "ancla": "s62",
+     "titulo": "ANEXO 9",
+     "nivel": 2,
+     "pagina": 41
+    },
+    {
+     "ancla": "s63",
+     "titulo": "ANEXO 10",
+     "nivel": 2,
+     "pagina": 42
+    }
+   ]
+  },
+  {
+   "id": "nts-124-planificacion-familiar",
+   "codigo": "NTS N° 124-2016-MINSA-V.01",
+   "titulo": "Norma Técnica de Salud de Planificación Familiar",
+   "resolucion": "R.M. N° 652-2016/MINSA",
+   "fecha": "2016-08-31",
+   "tieneModificatorias": true,
+   "corto": "Planificación familiar",
+   "tema": "ssr",
+   "vigencia": {
+    "estado": "Vigente, con modificatorias",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 122,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 652-2016/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1. OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2. OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 5
+    },
+    {
+     "ancla": "s57",
+     "titulo": "5.2 ACRONIMOS",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s58",
+     "titulo": "5.3 LA ATENCIÓN EN PLANIFICACIÓN FAMILIAR",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s59",
+     "titulo": "5.4 NIVELES DE ATENCIÓN Y PRESTACIÓN DEL SERVICIO:",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s60",
+     "titulo": "5.5 AMBIENTES PARA LA PRESTACIÓN DE LA ATENCIÓN EN PLANIFICACIÓN FAMILIAR",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s61",
+     "titulo": "5.6 PERSONAL DE LA SALUD QUE BRINDA LA ATENCIÓN",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s62",
+     "titulo": "5.7 MANEJO DE COMPLICACIONES",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s63",
+     "titulo": "5.8 CONDICIÓN INCLUSIVA DE LA ATENCIÓN",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s64",
+     "titulo": "5.9 OBLIGATORIEDAD",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s65",
+     "titulo": "5.10 DERECHOS Y PLANIFICACIÓN FAMILIAR",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s68",
+     "titulo": "5.11 RESPONSABILIDADES DE LAS/OS USUARIAS/OS DE LOS SERVICIOS DE PLANIFICACIÓN FAMILIAR",
+     "nivel": 2,
+     "pagina": 16
+    },
+    {
+     "ancla": "s69",
+     "titulo": "5.12 ENFOQUES EN LA ATENCIÓN EN SALUD SEXUAL Y REPRODUCTIVA",
+     "nivel": 2,
+     "pagina": 17
+    },
+    {
+     "ancla": "s75",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 18
+    },
+    {
+     "ancla": "s76",
+     "titulo": "6.1. PROMOCIÓN DE LA SALUD SEXUAL Y REPRODUCTIVA",
+     "nivel": 2,
+     "pagina": 18
+    },
+    {
+     "ancla": "s78",
+     "titulo": "6.2. PREVENCIÓN DE ENFERMEDADES RELACIONADAS A LA SALUD SEXUAL Y REPRODUCTIVA.",
+     "nivel": 2,
+     "pagina": 20
+    },
+    {
+     "ancla": "s79",
+     "titulo": "6.3. ORIENTACION/CONSEJERÍA",
+     "nivel": 2,
+     "pagina": 20
+    },
+    {
+     "ancla": "s80",
+     "titulo": "6.4. OTRAS DISPOSICIONES ESPECÍFICAS",
+     "nivel": 2,
+     "pagina": 21
+    },
+    {
+     "ancla": "s81",
+     "titulo": "VII. COMPONENTES",
+     "nivel": 1,
+     "pagina": 22
+    },
+    {
+     "ancla": "s82",
+     "titulo": "7.1. COMPONENTE DE PRESTACIÓN: ATENCIONES DE PLANIFICACIÓN FAMILIAR",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s89",
+     "titulo": "7.2. COMPONENTE DE ORGANIZACIÓN",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s93",
+     "titulo": "7.3. COMPONENTE DE GESTIÓN",
+     "nivel": 2,
+     "pagina": 24
+    },
+    {
+     "ancla": "s99",
+     "titulo": "7.4. COMPONENTE DE FINANCIAMIENTO",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s100",
+     "titulo": "VIII. PROCEDIMIENTOS PARA LA APLICACIÓN DE LOS MÉTODOS ANTICONCEPTIVOS",
+     "nivel": 1,
+     "pagina": 35
+    },
+    {
+     "ancla": "s101",
+     "titulo": "8.1. SELECCIÓN Y PRESCRIPCIÓN DEL MÉTODO ANTICONCEPTIVO SEGÚN PERFIL DE LA/EL USUARIA/O",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s102",
+     "titulo": "8.2. METODOS ANTICONCEPTIVOS:",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s112",
+     "titulo": "8.3. ANTICONCEPCIÓN POST ABORTO",
+     "nivel": 2,
+     "pagina": 78
+    },
+    {
+     "ancla": "s113",
+     "titulo": "8.4. ANTICONCEPCION POST PARTO",
+     "nivel": 2,
+     "pagina": 80
+    },
+    {
+     "ancla": "s114",
+     "titulo": "8.5. ANTICONCEPCION EN SITUACIONES ESPECIALES",
+     "nivel": 2,
+     "pagina": 81
+    },
+    {
+     "ancla": "s115",
+     "titulo": "IX. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 82
+    },
+    {
+     "ancla": "s116",
+     "titulo": "9.1. Nivel Nacional",
+     "nivel": 2,
+     "pagina": 82
+    },
+    {
+     "ancla": "s117",
+     "titulo": "9.2. Nivel Regional",
+     "nivel": 2,
+     "pagina": 82
+    },
+    {
+     "ancla": "s118",
+     "titulo": "9.3. Nivel Local",
+     "nivel": 2,
+     "pagina": 82
+    },
+    {
+     "ancla": "s119",
+     "titulo": "X. ANEXOS",
+     "nivel": 1,
+     "pagina": 82
+    },
+    {
+     "ancla": "s120",
+     "titulo": "ANEXO N° 01",
+     "nivel": 2,
+     "pagina": 84
+    },
+    {
+     "ancla": "s121",
+     "titulo": "ANEXO N° 02",
+     "nivel": 2,
+     "pagina": 85
+    },
+    {
+     "ancla": "s122",
+     "titulo": "ANEXO N° 03",
+     "nivel": 2,
+     "pagina": 86
+    },
+    {
+     "ancla": "s123",
+     "titulo": "ANEXO N° 04",
+     "nivel": 2,
+     "pagina": 87
+    },
+    {
+     "ancla": "s124",
+     "titulo": "ANEXO N° 05",
+     "nivel": 2,
+     "pagina": 88
+    },
+    {
+     "ancla": "s125",
+     "titulo": "ANEXO N° 06",
+     "nivel": 2,
+     "pagina": 90
+    },
+    {
+     "ancla": "s126",
+     "titulo": "ANEXO N° 07",
+     "nivel": 2,
+     "pagina": 91
+    },
+    {
+     "ancla": "s127",
+     "titulo": "ANEXO N° 08",
+     "nivel": 2,
+     "pagina": 92
+    },
+    {
+     "ancla": "s128",
+     "titulo": "ANEXO N° 09",
+     "nivel": 2,
+     "pagina": 94
+    },
+    {
+     "ancla": "s129",
+     "titulo": "ANEXO N° 10",
+     "nivel": 2,
+     "pagina": 95
+    },
+    {
+     "ancla": "s130",
+     "titulo": "ANEXO N° 11",
+     "nivel": 2,
+     "pagina": 96
+    },
+    {
+     "ancla": "s131",
+     "titulo": "ANEXO N° 12",
+     "nivel": 2,
+     "pagina": 97
+    },
+    {
+     "ancla": "s132",
+     "titulo": "ANEXO N° 13",
+     "nivel": 2,
+     "pagina": 98
+    },
+    {
+     "ancla": "s133",
+     "titulo": "ANEXO N° 14",
+     "nivel": 2,
+     "pagina": 102
+    },
+    {
+     "ancla": "s134",
+     "titulo": "ANEXO N° 15",
+     "nivel": 2,
+     "pagina": 107
+    },
+    {
+     "ancla": "s135",
+     "titulo": "ANEXO N° 16",
+     "nivel": 2,
+     "pagina": 115
+    },
+    {
+     "ancla": "s136",
+     "titulo": "X. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 121
+    },
+    {
+     "ancla": "s137",
+     "titulo": "Modificatorias",
+     "nivel": 1,
+     "pagina": 122
+    },
+    {
+     "ancla": "s138",
+     "titulo": "Resolución Ministerial N° 536-2017/MINSA",
+     "nivel": 2,
+     "pagina": 122
+    },
+    {
+     "ancla": "s142",
+     "titulo": "Observaciones",
+     "nivel": 2,
+     "pagina": 11
+    }
+   ]
+  },
+  {
+   "id": "nts-121-parto-vertical",
+   "codigo": "NTS N°121-MINSA/DGIESP-V.01",
+   "titulo": "Norma Técnica de Salud para la Atención del Parto Vertical en el Marco de los Derechos Humanos con Pertinencia Intercultural",
+   "resolucion": "R.M. N° 518-2016/MINSA",
+   "fecha": "2016-07-21",
+   "tieneModificatorias": false,
+   "corto": "Parto vertical con pertinencia intercultural",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 79,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 518-2016/MINSA",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 9
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS:",
+     "nivel": 1,
+     "pagina": 9
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1. OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 9
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2. OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 9
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 9
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 9
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES.",
+     "nivel": 1,
+     "pagina": 11
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s10",
+     "titulo": "5.2",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s11",
+     "titulo": "5.3",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s12",
+     "titulo": "5.4",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s13",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 15
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.1 COMPONENTE DE PRESTACIÓN",
+     "nivel": 2,
+     "pagina": 15
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.2 COMPONENTE DE GESTIÓN",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s32",
+     "titulo": "6.3. COMPONENTE DE ORGANIZACIÓN,",
+     "nivel": 2,
+     "pagina": 45
+    },
+    {
+     "ancla": "s39",
+     "titulo": "6.4. COMPONENTE DE FINANCIAMIENTO",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s40",
+     "titulo": "VII. RESPONSABILIDADES.",
+     "nivel": 1,
+     "pagina": 49
+    },
+    {
+     "ancla": "s41",
+     "titulo": "7.1. NIVEL NACIONAL",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s42",
+     "titulo": "7.2. NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s43",
+     "titulo": "7.3. NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 50
+    },
+    {
+     "ancla": "s44",
+     "titulo": "VIII. DISPOSICIÓN FINAL.",
+     "nivel": 1,
+     "pagina": 50
+    },
+    {
+     "ancla": "s45",
+     "titulo": "IX. ANEXOS",
+     "nivel": 1,
+     "pagina": 50
+    },
+    {
+     "ancla": "s46",
+     "titulo": "ANEXO Nº 2: FUNDAMENTOS HISTÓRICOS Y CIENTÍFICOS DE LA ATENCIÓN DEL PARTO VERTICAL",
+     "nivel": 2,
+     "pagina": 55
+    },
+    {
+     "ancla": "s51",
+     "titulo": "ANEXO Nº 3: AMBIENTE Y EQUIPAMIENTO DE SALA ATENCION DE PARTO EN EL MARCO DE LOS DERECHOS, CON PERTINENCIA INTERCULTURAL,,,",
+     "nivel": 2,
+     "pagina": 63
+    },
+    {
+     "ancla": "s52",
+     "titulo": "ANEXO Nº 4: MITOS Y VERDADES DE LA ATENCIÓN DEL PARTO EN EL MARCO DE LOS DERECHOS HUMANOS CON PERTINENCIA INTERCULTURAL,",
+     "nivel": 2,
+     "pagina": 68
+    },
+    {
+     "ancla": "s53",
+     "titulo": "ANEXO Nº 5",
+     "nivel": 2,
+     "pagina": 70
+    },
+    {
+     "ancla": "s54",
+     "titulo": "ANEXO Nº 6",
+     "nivel": 2,
+     "pagina": 74
+    },
+    {
+     "ancla": "s55",
+     "titulo": "ANEXO Nº 7",
+     "nivel": 2,
+     "pagina": 78
+    },
+    {
+     "ancla": "s60",
+     "titulo": "ANEXO Nº 8",
+     "nivel": 2,
+     "pagina": 80
+    },
+    {
+     "ancla": "s61",
+     "titulo": "ANEXO Nº 9",
+     "nivel": 2,
+     "pagina": 81
+    },
+    {
+     "ancla": "s62",
+     "titulo": "X. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 82
+    }
+   ]
+  },
+  {
+   "id": "nts-029-auditoria-calidad",
+   "codigo": "NTS N° 029-MINSA/DIGEPRES-V.02",
+   "titulo": "Norma Técnica de Salud de Auditoría de la Calidad de la Atención en Salud",
+   "resolucion": "R.M. N° 502-2016/MINSA",
+   "fecha": "2016-07-15",
+   "tieneModificatorias": false,
+   "corto": "Auditoría de la calidad de la atención",
+   "tema": "gestion",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 30,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 502-2016/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "1 FINALIDAD",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s3",
+     "titulo": "2 OBJETIVOS",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1 OBJETIVO GENERAL:",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2 OBJETIVOS ESPECÍFICOS:",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s6",
+     "titulo": "3 ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s7",
+     "titulo": "4 BASE LEGAL",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5 DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s9",
+     "titulo": "6 DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 7
+    },
+    {
+     "ancla": "s10",
+     "titulo": "6.1. DE LOS COMITÉS DE AUDITORÍA DE LA CALIDAD DE ATENCIÓN EN SALUD",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s11",
+     "titulo": "6.2. DE LOS MIEMBROS DE LOS COMITÉS DE AUDITORÍA DE LA CALIDAD DE ATENCIÓN EN SALUD",
+     "nivel": 2,
+     "pagina": 8
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.3. DE LAS ETAPAS DE LA AUDITORÍA DE LA CALIDAD DE LA ATENCIÓN EN SALUD",
+     "nivel": 2,
+     "pagina": 9
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.4. DEL PROCEDIMIENTO DE AUDITORÍA DE LA CALIDAD DE LA ATENCIÓN EN SALUD",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.5 DEL PROCEDIMIENTO DE LA AUDITORÍA DE LA CALIDAD DE ATENCIÓN EN SALUD ANTE UN INCIDENTE: AUDITORÍA DE CASO",
+     "nivel": 2,
+     "pagina": 12
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.6. DE LA ESTRUCTURA DEL INFORME FINAL DE AUDITORÍA DE LA CALIDAD",
+     "nivel": 2,
+     "pagina": 14
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.7. DE LOS REQUISITOS DE CALIDAD PARA EVALUAR EL INFORME FINAL DE LA AUDITORÍA DE LA CALIDAD DE ATENCIÓN EN SALUD",
+     "nivel": 2,
+     "pagina": 16
+    },
+    {
+     "ancla": "s17",
+     "titulo": "6.8. DE LOS PLAZOS PARA LA AUDITORÍA DE LA CALIDAD",
+     "nivel": 2,
+     "pagina": 16
+    },
+    {
+     "ancla": "s18",
+     "titulo": "6.9. DEL MANEJO DE LA HISTORIA CLÍNICA EN LA AUDITORÍA DE LA CALIDAD",
+     "nivel": 2,
+     "pagina": 17
+    },
+    {
+     "ancla": "s19",
+     "titulo": "6.10. DE OTROS ACTORES RELACIONADOS CON LA AUDITORÍA DE LA CALIDAD",
+     "nivel": 2,
+     "pagina": 18
+    },
+    {
+     "ancla": "s22",
+     "titulo": "6.11. DEL REPORTE DE ACTIVIDADES RELACIONADOS CON LA AUDITORÍA DE LA CALIDAD",
+     "nivel": 2,
+     "pagina": 19
+    },
+    {
+     "ancla": "s23",
+     "titulo": "6.12. ACERCA DE LA EVALUACIÓN DE LOS REGISTROS ASISTENCIALES",
+     "nivel": 2,
+     "pagina": 19
+    },
+    {
+     "ancla": "s24",
+     "titulo": "7 RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 19
+    },
+    {
+     "ancla": "s25",
+     "titulo": "7.1. NIVEL NACIONAL",
+     "nivel": 2,
+     "pagina": 19
+    },
+    {
+     "ancla": "s26",
+     "titulo": "7.2. NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 20
+    },
+    {
+     "ancla": "s27",
+     "titulo": "7.3. NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 20
+    },
+    {
+     "ancla": "s28",
+     "titulo": "8 DISPOSICIONES FINALES",
+     "nivel": 1,
+     "pagina": 20
+    },
+    {
+     "ancla": "s29",
+     "titulo": "9 ANEXOS",
+     "nivel": 1,
+     "pagina": 21
+    },
+    {
+     "ancla": "s30",
+     "titulo": "ANEXO N° 01",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s31",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s32",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s33",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 30
+    }
+   ]
+  },
+  {
+   "id": "ds-069-anemia-gestantes",
+   "codigo": "Directiva Sanitaria N° 069-MINSA/DGSP-V.01",
+   "titulo": "Directiva Sanitaria para la Prevención y Control de la Anemia por Deficiencia de Hierro en Gestantes y Puérperas",
+   "resolucion": "R.M. N° 069-2016/MINSA",
+   "fecha": "2016-02-04",
+   "tieneModificatorias": false,
+   "corto": "Anemia en gestantes y puérperas",
+   "tema": "prevencion",
+   "vigencia": {
+    "estado": "Sin derogar, pero su materia la actualizó otra norma",
+    "verificada": "2026-12-07",
+    "nota": "Ni la RM 250-2017 ni la RM 251-2024 la derogan (ambas revisadas). Formalmente sigue sin derogar, pero la norma de anemia de 2024 regula lo mismo para gestantes y puérperas; ante diferencias debe primar la NTS 213."
+   },
+   "paginas": 38,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 069-2016/MINSA",
+     "nivel": 1,
+     "pagina": 6
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 10
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 10
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1 OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2 OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 10
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 10
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 13
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.5 DEFINICIONES",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 16
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.5 DOSAJE DE HEMOGLOBINA",
+     "nivel": 2,
+     "pagina": 16
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.6 SUPLEMENTACIÓN CON HIERRO Y ÁCIDO FÓLICO",
+     "nivel": 2,
+     "pagina": 18
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.7 TRATAMIENTO DE LA ANEMIA POR DEFICIENCIA DE HIERRO",
+     "nivel": 2,
+     "pagina": 20
+    },
+    {
+     "ancla": "s19",
+     "titulo": "6.8 CONSEJERÍA NUTRICIONAL PARA LA PREVENCIÓN Y CONTROL DE LA ANEMIA POR DEFICIENCIA DE HIERRO",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.9 ACCIONES COMPLEMENTARIAS",
+     "nivel": 2,
+     "pagina": 25
+    },
+    {
+     "ancla": "s24",
+     "titulo": "6.10 ACCIONES COMUNICACIONALES",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s25",
+     "titulo": "6.11 REGISTRO DE INFORMACIÓN",
+     "nivel": 2,
+     "pagina": 26
+    },
+    {
+     "ancla": "s26",
+     "titulo": "6.12 EFECTOS ADVERSOS O COLATERALES",
+     "nivel": 2,
+     "pagina": 27
+    },
+    {
+     "ancla": "s27",
+     "titulo": "6.13 MONITOREO Y EVALUACIÓN (Anexo 10)",
+     "nivel": 2,
+     "pagina": 27
+    },
+    {
+     "ancla": "s28",
+     "titulo": "VII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 28
+    },
+    {
+     "ancla": "s29",
+     "titulo": "7.1 NIVEL NACIONAL",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s30",
+     "titulo": "7.2 NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s31",
+     "titulo": "7.3 NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s32",
+     "titulo": "VIII. DISPOSICIÓN FINAL",
+     "nivel": 1,
+     "pagina": 28
+    },
+    {
+     "ancla": "s33",
+     "titulo": "ANEXO N° 1",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s34",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 31
+    },
+    {
+     "ancla": "s35",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 32
+    },
+    {
+     "ancla": "s36",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 33
+    },
+    {
+     "ancla": "s37",
+     "titulo": "ANEXO N° 5",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s38",
+     "titulo": "ANEXO N° 6",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s39",
+     "titulo": "ANEXO",
+     "nivel": 2,
+     "pagina": 36
+    },
+    {
+     "ancla": "s40",
+     "titulo": "ANEXO N° 8",
+     "nivel": 2,
+     "pagina": 37
+    },
+    {
+     "ancla": "s41",
+     "titulo": "ANEXO N° 9",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s42",
+     "titulo": "ANEXO N° 10",
+     "nivel": 2,
+     "pagina": 41
+    },
+    {
+     "ancla": "s43",
+     "titulo": "ANEXO N° 11",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s44",
+     "titulo": "IX. BIBLIOGRAFÍA:",
+     "nivel": 1,
+     "pagina": 43
+    }
+   ]
+  },
+  {
+   "id": "nts-115-vigilancia-vih-its",
+   "codigo": "NTS N° 115-MINSA/DGE-V.01",
+   "titulo": "Norma Técnica de Salud para la Vigilancia Epidemiológica en Salud Pública de la Infección por el Virus de la Inmunodeficiencia Humana (VIH) y de las Infecciones de Transmisión Sexual (ITS) en el Perú",
+   "resolucion": "R.M. N° 117-2015/MINSA",
+   "fecha": "2015-02-25",
+   "tieneModificatorias": false,
+   "corto": "Vigilancia epidemiológica de VIH e ITS",
+   "tema": "its",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 50,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 117-2015/MINSA",
+     "nivel": 1,
+     "pagina": 11
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 13
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 13
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1. OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2. OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 13
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 13
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 14
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 16
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS:",
+     "nivel": 2,
+     "pagina": 16
+    },
+    {
+     "ancla": "s10",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS.",
+     "nivel": 1,
+     "pagina": 23
+    },
+    {
+     "ancla": "s11",
+     "titulo": "6.1. DE LA VIGILANCIA BASADA EN NOTIFICACIÓN DE CASOS:",
+     "nivel": 2,
+     "pagina": 23
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.2. DE LA VIGILANCIA CENTINELA EN GRUPOS POBLACIONALES ESPECÍFICOS:",
+     "nivel": 2,
+     "pagina": 29
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.3. DE LA VIGILANCIA DEL COMPORTAMIENTO:",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.4. DE LAS INVESTIGACIONES EPIDEMIOLÓGICAS U OPERATIVAS COMPLEMENTARIAS:",
+     "nivel": 2,
+     "pagina": 31
+    },
+    {
+     "ancla": "s15",
+     "titulo": "6.5. DEL APOYO DEL LABORATORIO",
+     "nivel": 2,
+     "pagina": 31
+    },
+    {
+     "ancla": "s16",
+     "titulo": "6.6. DEL ANÁLISIS Y USO DE LA INFORMACIÓN",
+     "nivel": 2,
+     "pagina": 32
+    },
+    {
+     "ancla": "s17",
+     "titulo": "6.7. DEL FINANCIAMIENTO DE LAS MODALIDADES DE LA VIGILANCIA DE LAS ITS-VIH/SIDA",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s18",
+     "titulo": "VII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 34
+    },
+    {
+     "ancla": "s19",
+     "titulo": "7.1. NIVEL NACIONAL:",
+     "nivel": 2,
+     "pagina": 34
+    },
+    {
+     "ancla": "s20",
+     "titulo": "7.2. NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s21",
+     "titulo": "7.3. NIVEL LOCAL:",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s22",
+     "titulo": "VIII. DISPOSICIONES FINALES",
+     "nivel": 1,
+     "pagina": 35
+    },
+    {
+     "ancla": "s23",
+     "titulo": "IX. ANEXOS",
+     "nivel": 1,
+     "pagina": 35
+    },
+    {
+     "ancla": "s24",
+     "titulo": "ANEXO N° 1.",
+     "nivel": 2,
+     "pagina": 37
+    },
+    {
+     "ancla": "s25",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s26",
+     "titulo": "ANEXO 3",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s27",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 43
+    },
+    {
+     "ancla": "s28",
+     "titulo": "ANEXO 5",
+     "nivel": 2,
+     "pagina": 45
+    },
+    {
+     "ancla": "s29",
+     "titulo": "ANEXO N° 6",
+     "nivel": 2,
+     "pagina": 47
+    },
+    {
+     "ancla": "s30",
+     "titulo": "ANEXO N° 7",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s31",
+     "titulo": "ANEXO N° 8",
+     "nivel": 2,
+     "pagina": 54
+    },
+    {
+     "ancla": "s32",
+     "titulo": "ANEXO N° 9",
+     "nivel": 2,
+     "pagina": 55
+    },
+    {
+     "ancla": "s33",
+     "titulo": "ANEXO N° 10",
+     "nivel": 2,
+     "pagina": 58
+    },
+    {
+     "ancla": "s34",
+     "titulo": "ANEXO N° 11",
+     "nivel": 2,
+     "pagina": 59
+    },
+    {
+     "ancla": "s35",
+     "titulo": "ANEXO N° 12",
+     "nivel": 2,
+     "pagina": 60
+    },
+    {
+     "ancla": "s36",
+     "titulo": "ANEXO N° 13",
+     "nivel": 2,
+     "pagina": 61
+    },
+    {
+     "ancla": "s37",
+     "titulo": "X. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 62
+    }
+   ]
+  },
+  {
+   "id": "nts-105-salud-materna",
+   "codigo": "NTS N° 105-MINSA/DGSP-V.01",
+   "titulo": "Norma Técnica de Salud para la Atención Integral de Salud Materna",
+   "resolucion": "R.M. N° 827-2013/MINSA",
+   "fecha": "2013-12-24",
+   "tieneModificatorias": true,
+   "corto": "Atención integral de salud materna",
+   "tema": "materna",
+   "vigencia": {
+    "estado": "Vigente, con modificatorias",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 59,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s3",
+     "titulo": "2.1 OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 1
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.2 OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 1
+    },
+    {
+     "ancla": "s5",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s6",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s7",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s8",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s9",
+     "titulo": "5.2 DISPOSICIONES GENERALES DE LA ATENCIÓN MATERNA",
+     "nivel": 2,
+     "pagina": 7
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 9
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.1 COMPONENTE DE PRESTACIÓN",
+     "nivel": 2,
+     "pagina": 9
+    },
+    {
+     "ancla": "s21",
+     "titulo": "6.2 COMPONENTE DE GESTIÓN",
+     "nivel": 2,
+     "pagina": 27
+    },
+    {
+     "ancla": "s30",
+     "titulo": "6.3 COMPONENTE DE ORGANIZACIÓN",
+     "nivel": 2,
+     "pagina": 33
+    },
+    {
+     "ancla": "s34",
+     "titulo": "6.4 COMPONENTE DE FINANCIAMIENTO",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s35",
+     "titulo": "VII. RESPONSABILIDADES:",
+     "nivel": 1,
+     "pagina": 38
+    },
+    {
+     "ancla": "s36",
+     "titulo": "7.1. NIVEL NACIONAL",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s37",
+     "titulo": "7.2. NIVEL REGIONAL",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s38",
+     "titulo": "7.3. NIVEL LOCAL",
+     "nivel": 2,
+     "pagina": 38
+    },
+    {
+     "ancla": "s39",
+     "titulo": "VIII. DISPOSICIÓN FINAL",
+     "nivel": 1,
+     "pagina": 38
+    },
+    {
+     "ancla": "s40",
+     "titulo": "IX. ANEXOS",
+     "nivel": 1,
+     "pagina": 38
+    },
+    {
+     "ancla": "s41",
+     "titulo": "ANEXO N° 01",
+     "nivel": 2,
+     "pagina": 39
+    },
+    {
+     "ancla": "s42",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 43
+    },
+    {
+     "ancla": "s43",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 44
+    },
+    {
+     "ancla": "s44",
+     "titulo": "ANEXO N° 4",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s45",
+     "titulo": "ANEXO N° 5",
+     "nivel": 2,
+     "pagina": 49
+    },
+    {
+     "ancla": "s46",
+     "titulo": "ANEXO N° 6",
+     "nivel": 2,
+     "pagina": 51
+    },
+    {
+     "ancla": "s47",
+     "titulo": "ANEXO N° 7",
+     "nivel": 2,
+     "pagina": 53
+    },
+    {
+     "ancla": "s48",
+     "titulo": "ANEXO N° 8",
+     "nivel": 2,
+     "pagina": 54
+    },
+    {
+     "ancla": "s49",
+     "titulo": "ANEXO N° 9",
+     "nivel": 2,
+     "pagina": 55
+    },
+    {
+     "ancla": "s50",
+     "titulo": "ANEXO N° 10",
+     "nivel": 2,
+     "pagina": 57
+    },
+    {
+     "ancla": "s51",
+     "titulo": "X. BIBLIOGRAFÍA",
+     "nivel": 1,
+     "pagina": 58
+    },
+    {
+     "ancla": "s52",
+     "titulo": "Modificatorias",
+     "nivel": 1,
+     "pagina": 59
+    },
+    {
+     "ancla": "s53",
+     "titulo": "Resolución Ministerial N° 159-2014/MINSA",
+     "nivel": 2,
+     "pagina": 59
+    },
+    {
+     "ancla": "s54",
+     "titulo": "Resolución Ministerial N° 670-2015/MINSA",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s55",
+     "titulo": "Resolución Ministerial N° 686-2023/MINSA",
+     "nivel": 2,
+     "pagina": 11
+    },
+    {
+     "ancla": "s56",
+     "titulo": "Observaciones",
+     "nivel": 2,
+     "pagina": 11
+    }
+   ]
+  },
+  {
+   "id": "da-190-certificado-nacido-vivo",
+   "codigo": "Directiva Administrativa N° 190-MINSA/OGEI-V.01",
+   "titulo": "Directiva Administrativa que establece el procedimiento para el registro del Certificado de Nacido Vivo en todos los establecimientos de salud del país",
+   "resolucion": "R.M. N° 148-2012/MINSA",
+   "fecha": "2012-03-05",
+   "tieneModificatorias": false,
+   "corto": "Certificado de Nacido Vivo",
+   "tema": "neonatal",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 8,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 148-2012/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 2
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVO",
+     "nivel": 1,
+     "pagina": 2
+    },
+    {
+     "ancla": "s4",
+     "titulo": "III. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 2
+    },
+    {
+     "ancla": "s5",
+     "titulo": "IV. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 2
+    },
+    {
+     "ancla": "s6",
+     "titulo": "V. DISPOSICIONES GENERALES",
+     "nivel": 1,
+     "pagina": 2
+    },
+    {
+     "ancla": "s7",
+     "titulo": "5.1 DEFINICIONES OPERATIVAS",
+     "nivel": 2,
+     "pagina": 2
+    },
+    {
+     "ancla": "s8",
+     "titulo": "VI. DISPOSICIONES ESPECÍFICAS",
+     "nivel": 1,
+     "pagina": 3
+    },
+    {
+     "ancla": "s9",
+     "titulo": "6.1 FLUJO DE LA INFORMACION",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s10",
+     "titulo": "6.2 CARÁCTER ÚNICO DEL CERTIFICADO DE NACIDO VIVO",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s11",
+     "titulo": "6.3 SUBSANACION DE ERRORES U OMISIONES",
+     "nivel": 2,
+     "pagina": 3
+    },
+    {
+     "ancla": "s12",
+     "titulo": "6.4 GRATUIDAD",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s13",
+     "titulo": "6.5 PLAZO PARA EL REGISTRO DEL NACIDO VIVO",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s14",
+     "titulo": "6.6 SOBRE EL ACCESO AL SISTEMA DE INFORMACION DE NACIMIENTOS",
+     "nivel": 2,
+     "pagina": 4
+    },
+    {
+     "ancla": "s15",
+     "titulo": "VII. RESPONSABILIDADES",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s16",
+     "titulo": "VIII. DISPOSICIONES FINALES",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s17",
+     "titulo": "IX. DISPOSICIONES TRANSITORIAS",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s18",
+     "titulo": "X. ANEXOS",
+     "nivel": 1,
+     "pagina": 4
+    },
+    {
+     "ancla": "s19",
+     "titulo": "ANEXO A",
+     "nivel": 2,
+     "pagina": 5
+    },
+    {
+     "ancla": "s20",
+     "titulo": "ANEXO B",
+     "nivel": 2,
+     "pagina": 7
+    }
+   ]
+  },
+  {
+   "id": "dt-adecuacion-cultural-consejeria",
+   "codigo": "Documento Técnico (sin código)",
+   "titulo": "Adecuación Cultural de la Orientación/Consejería en Salud Sexual y Reproductiva",
+   "resolucion": "R.M. N° 278-2008/MINSA",
+   "fecha": "2008-04-22",
+   "tieneModificatorias": false,
+   "corto": "Adecuación cultural de la consejería",
+   "tema": "ssr",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "paginas": 60,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "Resolución Ministerial N° 278-2008/MINSA",
+     "nivel": 1,
+     "pagina": 1
+    },
+    {
+     "ancla": "s2",
+     "titulo": "I. FINALIDAD",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s3",
+     "titulo": "II. OBJETIVOS",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2.1 OBJETIVO GENERAL",
+     "nivel": 2,
+     "pagina": 5
+    },
+    {
+     "ancla": "s5",
+     "titulo": "2.2 OBJETIVOS ESPECÍFICOS",
+     "nivel": 2,
+     "pagina": 5
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. BASE LEGAL",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. ÁMBITO DE APLICACIÓN",
+     "nivel": 1,
+     "pagina": 5
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. CONTENIDO",
+     "nivel": 1,
+     "pagina": 6
+    },
+    {
+     "ancla": "s9",
+     "titulo": "A. ASPECTOS CONCEPTUALES BÁSICOS",
+     "nivel": 2,
+     "pagina": 6
+    },
+    {
+     "ancla": "s27",
+     "titulo": "B. ASPECTOS METODOLÓGICOS",
+     "nivel": 2,
+     "pagina": 10
+    },
+    {
+     "ancla": "s30",
+     "titulo": "2.1. Trabajo con actores claves:",
+     "nivel": 2,
+     "pagina": 21
+    },
+    {
+     "ancla": "s31",
+     "titulo": "2.2 Conocimiento de Creencias, mitos y temores más frecuentes, respecto a los anticonceptivos modernos y tradicionales:",
+     "nivel": 2,
+     "pagina": 22
+    },
+    {
+     "ancla": "s32",
+     "titulo": "2.3. Conocimientos para la Orientación y Consejería con enfoque de Género.",
+     "nivel": 2,
+     "pagina": 28
+    },
+    {
+     "ancla": "s34",
+     "titulo": "2.4. Conocimientos para la Orientación y Consejería a Adolescentes:",
+     "nivel": 2,
+     "pagina": 30
+    },
+    {
+     "ancla": "s35",
+     "titulo": "2.1 Material de consulta:",
+     "nivel": 2,
+     "pagina": 32
+    },
+    {
+     "ancla": "s36",
+     "titulo": "2.2. Material didáctico",
+     "nivel": 2,
+     "pagina": 33
+    },
+    {
+     "ancla": "s37",
+     "titulo": "VI. ANEXOS :",
+     "nivel": 1,
+     "pagina": 35
+    },
+    {
+     "ancla": "s38",
+     "titulo": "ANEXO N° 1",
+     "nivel": 2,
+     "pagina": 35
+    },
+    {
+     "ancla": "s49",
+     "titulo": "ANEXO N° 2",
+     "nivel": 2,
+     "pagina": 58
+    },
+    {
+     "ancla": "s50",
+     "titulo": "ANEXO N° 3",
+     "nivel": 2,
+     "pagina": 59
+    },
+    {
+     "ancla": "s51",
+     "titulo": "VII. REFERENCIAS BIBLIOGRÁFICAS",
+     "nivel": 1,
+     "pagina": 60
+    }
+   ]
+  },
+  {
+   "id": "gpc-minsa-hemorragia-intraparto-postparto",
+   "codigo": "GPC Emergencias Obstétricas MINSA",
+   "titulo": "Hemorragia intraparto y postparto",
+   "resolucion": "R.M. N° 695-2006/MINSA",
+   "fecha": "2006-07-26",
+   "tieneModificatorias": false,
+   "corto": "Hemorragia intraparto y postparto (MINSA 2006)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Ministerio de Salud (MINSA)",
+   "documento": "Guía Técnica: Guías de Práctica Clínica para la Atención de las Emergencias Obstétricas según Nivel de Capacidad Resolutiva",
+   "paginas": 9,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. NOMBRE Y CÓDIGO CIE 10",
+     "nivel": 1,
+     "pagina": 41
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. DEFINICIÓN",
+     "nivel": 1,
+     "pagina": 41
+    },
+    {
+     "ancla": "s3",
+     "titulo": "1. Definición",
+     "nivel": 2,
+     "pagina": 41
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2. Etiología",
+     "nivel": 2,
+     "pagina": 41
+    },
+    {
+     "ancla": "s5",
+     "titulo": "3. Aspectos epidemiológicos:",
+     "nivel": 2,
+     "pagina": 42
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. FACTORES DE RIESGO ASOCIADOS",
+     "nivel": 1,
+     "pagina": 42
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. CUADRO CLÍNICO",
+     "nivel": 1,
+     "pagina": 43
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DIAGNÓSTICO",
+     "nivel": 1,
+     "pagina": 43
+    },
+    {
+     "ancla": "s9",
+     "titulo": "1. Criterios diagnósticos",
+     "nivel": 2,
+     "pagina": 43
+    },
+    {
+     "ancla": "s10",
+     "titulo": "2.- Diagnóstico diferencial",
+     "nivel": 2,
+     "pagina": 43
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. EXÁMENES AUXILIARES",
+     "nivel": 1,
+     "pagina": 43
+    },
+    {
+     "ancla": "s12",
+     "titulo": "1. De patología clínica",
+     "nivel": 2,
+     "pagina": 43
+    },
+    {
+     "ancla": "s13",
+     "titulo": "2. De imágenes",
+     "nivel": 2,
+     "pagina": 43
+    },
+    {
+     "ancla": "s14",
+     "titulo": "VII. MANEJO SEGÚN NIVEL DE COMPLEJIDAD Y CAPACIDAD RESOLUTIVA",
+     "nivel": 1,
+     "pagina": 44
+    },
+    {
+     "ancla": "s15",
+     "titulo": "1. Medidas generales y terapéutica",
+     "nivel": 2,
+     "pagina": 44
+    },
+    {
+     "ancla": "s16",
+     "titulo": "2. Signos de alarma: Hemorragia intraparto y postparto",
+     "nivel": 2,
+     "pagina": 48
+    },
+    {
+     "ancla": "s17",
+     "titulo": "3. Criterios de alta: Hemorragia intraparto y postparto",
+     "nivel": 2,
+     "pagina": 48
+    },
+    {
+     "ancla": "s18",
+     "titulo": "4. Pronóstico",
+     "nivel": 2,
+     "pagina": 48
+    },
+    {
+     "ancla": "s19",
+     "titulo": "VIII. COMPLICACIONES",
+     "nivel": 1,
+     "pagina": 48
+    },
+    {
+     "ancla": "s20",
+     "titulo": "IX. CRITERIOS DE REFERENCIA Y CONTRARREFERENCIA",
+     "nivel": 1,
+     "pagina": 49
+    },
+    {
+     "ancla": "s21",
+     "titulo": "X. FLUXOGRAMA (Ver fluxograma Hemorragia intraparto y postparto)",
+     "nivel": 1,
+     "pagina": 49
+    }
+   ]
+  },
+  {
+   "id": "gpc-minsa-sepsis",
+   "codigo": "GPC Emergencias Obstétricas MINSA",
+   "titulo": "Sepsis en obstetricia",
+   "resolucion": "R.M. N° 695-2006/MINSA",
+   "fecha": "2006-07-26",
+   "tieneModificatorias": false,
+   "corto": "Sepsis en obstetricia (MINSA 2006)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Ministerio de Salud (MINSA)",
+   "documento": "Guía Técnica: Guías de Práctica Clínica para la Atención de las Emergencias Obstétricas según Nivel de Capacidad Resolutiva",
+   "paginas": 5,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. NOMBRE Y CÓDIGO CIE 10",
+     "nivel": 1,
+     "pagina": 70
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. DEFINICIÓN",
+     "nivel": 1,
+     "pagina": 70
+    },
+    {
+     "ancla": "s3",
+     "titulo": "1. Definición",
+     "nivel": 2,
+     "pagina": 70
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2. Etiología",
+     "nivel": 2,
+     "pagina": 70
+    },
+    {
+     "ancla": "s5",
+     "titulo": "3. Fisiopatología",
+     "nivel": 2,
+     "pagina": 70
+    },
+    {
+     "ancla": "s6",
+     "titulo": "4. Aspectos epidemiológicos:",
+     "nivel": 2,
+     "pagina": 70
+    },
+    {
+     "ancla": "s7",
+     "titulo": "III. FACTORES DE RIESGO ASOCIADOS",
+     "nivel": 1,
+     "pagina": 70
+    },
+    {
+     "ancla": "s8",
+     "titulo": "IV. CUADRO CLÍNICO",
+     "nivel": 1,
+     "pagina": 71
+    },
+    {
+     "ancla": "s9",
+     "titulo": "V. DIAGNÓSTICO",
+     "nivel": 1,
+     "pagina": 71
+    },
+    {
+     "ancla": "s10",
+     "titulo": "1. Criterios de diagnóstico",
+     "nivel": 2,
+     "pagina": 71
+    },
+    {
+     "ancla": "s11",
+     "titulo": "2. Diagnóstico diferencial",
+     "nivel": 2,
+     "pagina": 71
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. EXÁMENES AUXILIARES",
+     "nivel": 1,
+     "pagina": 72
+    },
+    {
+     "ancla": "s13",
+     "titulo": "1. De patología clínica",
+     "nivel": 2,
+     "pagina": 72
+    },
+    {
+     "ancla": "s14",
+     "titulo": "2. De imágenes",
+     "nivel": 2,
+     "pagina": 72
+    },
+    {
+     "ancla": "s15",
+     "titulo": "3. Pruebas especiales:",
+     "nivel": 2,
+     "pagina": 72
+    },
+    {
+     "ancla": "s16",
+     "titulo": "VII. MANEJO SEGÚN NIVEL DE COMPLEJIDAD Y CAPACIDAD RESOLUTIVA",
+     "nivel": 1,
+     "pagina": 72
+    },
+    {
+     "ancla": "s17",
+     "titulo": "1. Medidas generales y terapéutica",
+     "nivel": 2,
+     "pagina": 72
+    },
+    {
+     "ancla": "s18",
+     "titulo": "2. Signos de alarma:",
+     "nivel": 2,
+     "pagina": 73
+    },
+    {
+     "ancla": "s19",
+     "titulo": "3. Criterios de alta:",
+     "nivel": 2,
+     "pagina": 73
+    },
+    {
+     "ancla": "s20",
+     "titulo": "4. Pronóstico:",
+     "nivel": 2,
+     "pagina": 73
+    },
+    {
+     "ancla": "s21",
+     "titulo": "VIII. COMPLICACIONES",
+     "nivel": 1,
+     "pagina": 74
+    },
+    {
+     "ancla": "s22",
+     "titulo": "IX. CRITERIOS DE REFERENCIA",
+     "nivel": 1,
+     "pagina": 74
+    },
+    {
+     "ancla": "s23",
+     "titulo": "X. FLUXOGRAMA (Ver fluxograma Sepsis y shock séptico)",
+     "nivel": 1,
+     "pagina": 74
+    }
+   ]
+  },
+  {
+   "id": "gpc-minsa-shock-hipovolemico",
+   "codigo": "GPC Emergencias Obstétricas MINSA",
+   "titulo": "Shock hipovolémico obstétrico",
+   "resolucion": "R.M. N° 695-2006/MINSA",
+   "fecha": "2006-07-26",
+   "tieneModificatorias": false,
+   "corto": "Shock hipovolémico obstétrico (MINSA 2006)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Ministerio de Salud (MINSA)",
+   "documento": "Guía Técnica: Guías de Práctica Clínica para la Atención de las Emergencias Obstétricas según Nivel de Capacidad Resolutiva",
+   "paginas": 5,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. NOMBRE Y CÓDIGO CIE 10",
+     "nivel": 1,
+     "pagina": 52
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. DEFINICIÓN",
+     "nivel": 1,
+     "pagina": 52
+    },
+    {
+     "ancla": "s3",
+     "titulo": "1. Definición",
+     "nivel": 2,
+     "pagina": 52
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2. Etiología",
+     "nivel": 2,
+     "pagina": 52
+    },
+    {
+     "ancla": "s5",
+     "titulo": "3. Aspectos epidemiológicos",
+     "nivel": 2,
+     "pagina": 52
+    },
+    {
+     "ancla": "s6",
+     "titulo": "III. FACTORES DE RIESGO ASOCIADOS",
+     "nivel": 1,
+     "pagina": 53
+    },
+    {
+     "ancla": "s7",
+     "titulo": "IV. CUADRO CLÍNICO",
+     "nivel": 1,
+     "pagina": 53
+    },
+    {
+     "ancla": "s8",
+     "titulo": "V. DIAGNÓSTICO",
+     "nivel": 1,
+     "pagina": 53
+    },
+    {
+     "ancla": "s9",
+     "titulo": "1. Criterios diagnósticos",
+     "nivel": 2,
+     "pagina": 53
+    },
+    {
+     "ancla": "s10",
+     "titulo": "2. Diagnóstico diferencial",
+     "nivel": 2,
+     "pagina": 53
+    },
+    {
+     "ancla": "s11",
+     "titulo": "VI. EXÁMENES AUXILIARES",
+     "nivel": 1,
+     "pagina": 54
+    },
+    {
+     "ancla": "s12",
+     "titulo": "1. De patología clínica",
+     "nivel": 2,
+     "pagina": 54
+    },
+    {
+     "ancla": "s13",
+     "titulo": "2. De imágenes",
+     "nivel": 2,
+     "pagina": 54
+    },
+    {
+     "ancla": "s14",
+     "titulo": "VII. MANEJO SEGÚN NIVEL DE COMPLEJIDAD Y CAPACIDAD RESOLUTIVA",
+     "nivel": 1,
+     "pagina": 54
+    },
+    {
+     "ancla": "s15",
+     "titulo": "1. Medidas generales y terapéutica:",
+     "nivel": 2,
+     "pagina": 54
+    },
+    {
+     "ancla": "s16",
+     "titulo": "2. Signos de alarma",
+     "nivel": 2,
+     "pagina": 55
+    },
+    {
+     "ancla": "s17",
+     "titulo": "3. Criterios de alta",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s18",
+     "titulo": "4. Pronóstico",
+     "nivel": 2,
+     "pagina": 56
+    },
+    {
+     "ancla": "s19",
+     "titulo": "VIII. COMPLICACIONES",
+     "nivel": 1,
+     "pagina": 56
+    },
+    {
+     "ancla": "s20",
+     "titulo": "IX. CRITERIOS DE REFERENCIA Y CONTRARREFERENCIA",
+     "nivel": 1,
+     "pagina": 56
+    },
+    {
+     "ancla": "s21",
+     "titulo": "X. FLUXOGRAMA (Ver fluxograma de Shock hemorrágico)",
+     "nivel": 1,
+     "pagina": 56
+    }
+   ]
+  },
+  {
+   "id": "gpc-minsa-trastornos-hipertensivos",
+   "codigo": "GPC Emergencias Obstétricas MINSA",
+   "titulo": "Trastornos hipertensivos en el embarazo",
+   "resolucion": "R.M. N° 695-2006/MINSA",
+   "fecha": "2006-07-26",
+   "tieneModificatorias": false,
+   "corto": "Trastornos hipertensivos en el embarazo (MINSA 2006)",
+   "tema": "emergencias",
+   "vigencia": {
+    "estado": "Vigente",
+    "verificada": "2026-12-07",
+    "nota": null
+   },
+   "tipo": "guia",
+   "emisor": "Ministerio de Salud (MINSA)",
+   "documento": "Guía Técnica: Guías de Práctica Clínica para la Atención de las Emergencias Obstétricas según Nivel de Capacidad Resolutiva",
+   "paginas": 9,
+   "indice": [
+    {
+     "ancla": "s1",
+     "titulo": "I. NOMBRES Y CÓDIGO CIE 10",
+     "nivel": 1,
+     "pagina": 59
+    },
+    {
+     "ancla": "s2",
+     "titulo": "II. DEFINICIÓN",
+     "nivel": 1,
+     "pagina": 59
+    },
+    {
+     "ancla": "s3",
+     "titulo": "1. Definición",
+     "nivel": 2,
+     "pagina": 59
+    },
+    {
+     "ancla": "s4",
+     "titulo": "2. Etiología",
+     "nivel": 2,
+     "pagina": 60
+    },
+    {
+     "ancla": "s5",
+     "titulo": "3. Fisiopatología",
+     "nivel": 2,
+     "pagina": 60
+    },
+    {
+     "ancla": "s6",
+     "titulo": "4. Aspectos epidemiológicos",
+     "nivel": 2,
+     "pagina": 60
+    },
+    {
+     "ancla": "s7",
+     "titulo": "III. FACTORES ASOCIADOS",
+     "nivel": 1,
+     "pagina": 60
+    },
+    {
+     "ancla": "s8",
+     "titulo": "IV. CUADRO CLÍNICO",
+     "nivel": 1,
+     "pagina": 60
+    },
+    {
+     "ancla": "s9",
+     "titulo": "V. DIAGNÓSTICO",
+     "nivel": 1,
+     "pagina": 61
+    },
+    {
+     "ancla": "s10",
+     "titulo": "1. Criterios diagnósticos",
+     "nivel": 2,
+     "pagina": 61
+    },
+    {
+     "ancla": "s11",
+     "titulo": "2. Diagnóstico diferencial",
+     "nivel": 2,
+     "pagina": 62
+    },
+    {
+     "ancla": "s12",
+     "titulo": "VI. EXÁMENES AUXILIARES",
+     "nivel": 1,
+     "pagina": 62
+    },
+    {
+     "ancla": "s13",
+     "titulo": "1. De patología clínica:",
+     "nivel": 2,
+     "pagina": 62
+    },
+    {
+     "ancla": "s14",
+     "titulo": "2. De imágenes:",
+     "nivel": 2,
+     "pagina": 62
+    },
+    {
+     "ancla": "s15",
+     "titulo": "VII. MANEJO SEGÚN NIVEL DE COMPLEJIDAD Y CAPACIDAD RESOLUTIVA",
+     "nivel": 1,
+     "pagina": 62
+    },
+    {
+     "ancla": "s16",
+     "titulo": "1. Medidas generales y terapéutica",
+     "nivel": 2,
+     "pagina": 62
+    },
+    {
+     "ancla": "s17",
+     "titulo": "2. Signos de alarma",
+     "nivel": 2,
+     "pagina": 66
+    },
+    {
+     "ancla": "s18",
+     "titulo": "3. Criterios del alta",
+     "nivel": 2,
+     "pagina": 66
+    },
+    {
+     "ancla": "s19",
+     "titulo": "4. Pronóstico",
+     "nivel": 2,
+     "pagina": 66
+    },
+    {
+     "ancla": "s20",
+     "titulo": "VIII. COMPLICACIONES",
+     "nivel": 1,
+     "pagina": 67
+    },
+    {
+     "ancla": "s21",
+     "titulo": "IX. CRITERIOS DE REFERENCIA Y CONTRARREFERENCIA",
+     "nivel": 1,
+     "pagina": 67
+    },
+    {
+     "ancla": "s22",
+     "titulo": "X. FLUXOGRAMA (Ver fluxograma de Enfermedad hipertensiva del embarazo)",
+     "nivel": 1,
+     "pagina": 67
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "aviso": "Cada punto es una cita literal de la norma, con su página: tócalo para verla en el original. La agrupación por semanas es una ayuda de consulta; verifica siempre con la historia clínica y la norma completa.",
+ "hitos": [
+  {
+   "id": "cada-atencion",
+   "desde": 0,
+   "hasta": 42,
+   "titulo": "En cada atención prenatal",
+   "pasos": [
+    {
+     "texto": "Cumplir con lo establecido en las normas para lograr que cada gestante reciba como mínimo 6 atenciones prenatales",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 8
+     }
+    },
+    {
+     "texto": "En toda atención prenatal se debe llenar la Historia Clínica Materno Perinatal.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 11
+     }
+    },
+    {
+     "texto": "En toda consulta se realizará la detección de síntomas y signos de alarma.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 12
+     }
+    },
+    {
+     "texto": "Controlar el aumento de peso materno, las funciones vitales (especialmente presión arterial), reflejos y presencia de edemas.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    },
+    {
+     "texto": "Control del crecimiento fetal intrauterino mediante la vigilancia de la altura uterina.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    },
+    {
+     "texto": "Realizar prueba de proteinuria con ácido sulfosalicílico o tira reactiva en toda gestante.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    },
+    {
+     "texto": "Embarazo (cualquier edad gestacional) Influenza adulta 01 dosis Anual",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 48
+     }
+    },
+    {
+     "texto": "Embarazo (cualquier edad gestacional) si no están vacunadas o tienen esquema incompleto Hepatitis B 1ª dosis Al contacto con servicio de salud",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "primera-atencion",
+   "desde": 0,
+   "hasta": 42,
+   "titulo": "En la primera atención prenatal",
+   "pasos": [
+    {
+     "texto": "En el primer nivel de atención la primera o segunda atención prenatal debe ser realizada por médico gíneco-obstetra o médico cirujano, según el nivel de atención, a fin de realizar el examen físico completo, evaluar los resultados de laboratorio, identificar patologías o complicaciones asociadas, e iniciar manejo en los casos que requiera.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 11
+     }
+    },
+    {
+     "texto": "Es recomendable realizar el examen vaginal en la primera atención prenatal, esto incluye especuloscopía para detección de vaginosis bacteriana, toma de muestra para Papanicolaou y valoración de pelvis.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 11
+     }
+    },
+    {
+     "texto": "Tamizaje de proteínas (albúmina) en orina a través de métodos cualitativos (prueba rápida en primera consulta: tira reactiva o prueba de reacción con ácido sulfosalicílico).",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 13
+     }
+    },
+    {
+     "texto": "Hemoglobina (se evaluará según altitud sobre el nivel del mar de cada lugar), grupo sanguíneo y factor Rh, glucosa, pruebas rápidas para sífilis y VIH (para diagnóstico precoz y tratamiento oportuno) o RPR y ELISA, urocultivo, excepcionalmente examen completo de orina en establecimientos que no cuentan con microbiología.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 13
+     }
+    },
+    {
+     "texto": "Todos los establecimientos de salud deben tamizar a las gestantes en dos oportunidades diferentes con pruebas rápidas para VIH, sífilis y hepatitis B durante el embarazo. El primer tamizaje se realizará en el primer trimestre del embarazo coincidiendo con la primera atención prenatal y el segundo tamizaje durante el tercer trimestre. En caso la gestante inicie su primera atención de forma tardía (segundo o tercer trimestre del embarazo), la segunda prueba se realizará con tres meses de diferencia.",
+     "fuente": {
+      "documento": "nts-159-transmision-materno-infantil",
+      "pagina": 15
+     }
+    },
+    {
+     "texto": "De no iniciar en la semana 14 de gestación, se suplementa en la primera atención prenatal, independientemente de la edad gestacional.",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 14
+     }
+    },
+    {
+     "texto": "Programar la cita de la segunda atención prenatal con el médico para evaluar los resultados de exámenes de laboratorio, dicha cita no deberá exceder los 15 días de la primera consulta, se registrará en el carné la fecha de la siguiente cita.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "signos-alarma",
+   "desde": 0,
+   "hasta": 42,
+   "titulo": "Signos de alarma: referir de inmediato",
+   "pasos": [
+    {
+     "texto": "Su presencia obliga a referir inmediatamente al establecimiento de salud con mayor capacidad resolutiva, según el caso para su atención: Náuseas y vómitos incoercibles. Disuria. Fiebre/escalofríos. Sangrado vaginal. Desmayo o mareos. Convulsiones. Hinchazón de cara, manos y pies. Pérdida de líquido amniótico. Disminución o ausencia de movimientos fetales.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "texto": "Contracciones uterinas antes de las 37 semanas de gestación",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "texto": "Alteraciones psicoafectivas. Indicio o evidencia de ser víctima de violencia familiar (según gravedad).",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "texto": "Brindar información sobre dónde acudir en caso de presentar algún signo/síntoma de alarma: fiebre, sangrado, dolor abdominal, cefalea, convulsiones, mareos, tinnitus, escotomas, acúfenos, epigastralgia, anasarca, pérdida de líquido o cualquier otra emergencia.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 14
+     }
+    }
+   ]
+  },
+  {
+   "id": "antes-14",
+   "desde": 0,
+   "hasta": 13,
+   "titulo": "Antes de las 14 semanas",
+   "pasos": [
+    {
+     "texto": "Es la vigilancia y evaluación integral de la gestante y el feto, idealmente antes de las catorce semanas de gestación",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 4
+     }
+    },
+    {
+     "texto": "Es la administración profiláctica de ácido fólico, que se brinda a la gestante hasta las 13 semanas de gestación y a partir de las 14 semanas agregar al sulfato ferroso.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "desde-14",
+   "desde": 14,
+   "hasta": 42,
+   "titulo": "Desde las 14 semanas",
+   "pasos": [
+    {
+     "texto": "Se inicia a partir de la semana 14 de gestación, previo descarte de anemia por deficiencia de hierro, con 60 mg de hierro elemental + 400 ug de ácido fólico hasta 30 días después del parto.",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 14
+     }
+    },
+    {
+     "texto": "Indicar suplemento de hierro con ácido fólico a partir de las 14 semanas.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "desde-20",
+   "desde": 20,
+   "hasta": 42,
+   "titulo": "Desde las 20 semanas",
+   "pasos": [
+    {
+     "texto": "Es la administración profiláctica de calcio, que se brinda a la gestante desde las 20 semanas de gestación hasta el término.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 6
+     }
+    },
+    {
+     "texto": "Evaluar edad gestacional, auscultación de latidos fetales y detección de movimientos fetales (desde las 20 semanas).",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "tdap-20-36",
+   "desde": 20,
+   "hasta": 36,
+   "titulo": "Entre las 20 y 36 semanas",
+   "pasos": [
+    {
+     "texto": "Gestantes una dosis de Tdap entre 20 a 36 semanas de gestación y en cada gestación, (Ver vacunación en gestante).",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 36
+     }
+    },
+    {
+     "texto": "Vacunación en cada embarazo para la inmunización pasiva contra la tos ferina.",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 36
+     }
+    }
+   ]
+  },
+  {
+   "id": "hb-25-28",
+   "desde": 25,
+   "hasta": 28,
+   "titulo": "Entre las 25 y 28 semanas",
+   "pasos": [
+    {
+     "texto": "Gestante 3 mediciones: - En el 1er control prenatal - En la semana 25 al 28 de gestación - En la semana 37 a 40 de gestación antes del parto",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "desde-28",
+   "desde": 28,
+   "hasta": 42,
+   "titulo": "Desde las 28 semanas",
+   "pasos": [
+    {
+     "texto": "Determinar la situación, posición, presentación fetal y número de fetos.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    },
+    {
+     "texto": "Control de latidos cardiacos fetales.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    },
+    {
+     "texto": "Interrogar sobre la presencia de movimientos fetales.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "gantt-28-32",
+   "desde": 28,
+   "hasta": 32,
+   "titulo": "Entre las 28 y 32 semanas",
+   "pasos": [
+    {
+     "texto": "Realizar prueba de Gantt o rollover test (prueba de rodamiento) entre las 28 a 32 semanas",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    }
+   ]
+  },
+  {
+   "id": "vrs-32-36",
+   "desde": 32,
+   "hasta": 36,
+   "titulo": "Entre las 32 y 36 semanas",
+   "pasos": [
+    {
+     "texto": "Dosis única de 0.5 ml para gestantes entre 32 a 36 semanas de gestación, en periodo estacional (Abril – septiembre)",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 42
+     }
+    },
+    {
+     "texto": "Embarazo de 32 a 36 semanas VRS 01 dosis en cada gestación En cada embarazo",
+     "fuente": {
+      "documento": "nts-246-inmunizaciones",
+      "pagina": 48
+     }
+    }
+   ]
+  },
+  {
+   "id": "desde-35",
+   "desde": 35,
+   "hasta": 42,
+   "titulo": "Desde las 35 semanas",
+   "pasos": [
+    {
+     "texto": "Determinación del encajamiento fetal.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 15
+     }
+    },
+    {
+     "texto": "Determinación de la presentación fetal.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "texto": "Reevaluación del estado general materno.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "texto": "Actualizar exámenes auxiliares, si corresponde.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "texto": "Solicitar pruebas de bienestar fetal o test no estresante según el caso.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "texto": "Indicar a la gestante que controle los movimientos fetales.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "texto": "Referir a establecimiento que cumplen FONE, los casos para cesárea electiva a fin de ser programada oportunamente.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    },
+    {
+     "texto": "En caso de vivir en lugar alejado o inaccesible referir a la gestante a una casa de espera materna cercana a un establecimiento que cumple FONB o FONE para la atención del parto institucional.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    }
+   ]
+  },
+  {
+   "id": "hb-37-40",
+   "desde": 37,
+   "hasta": 40,
+   "titulo": "Entre las 37 y 40 semanas",
+   "pasos": [
+    {
+     "texto": "Gestante 3 mediciones: - En el 1er control prenatal - En la semana 25 al 28 de gestación - En la semana 37 a 40 de gestación antes del parto",
+     "fuente": {
+      "documento": "nts-213-anemia",
+      "pagina": 11
+     }
+    }
+   ]
+  },
+  {
+   "id": "desde-40",
+   "desde": 40,
+   "hasta": 42,
+   "titulo": "Al cumplir 40 semanas",
+   "pasos": [
+    {
+     "texto": "Se debe referir a las gestantes que no han tenido su parto hasta cumplidas las 40 semanas, a los establecimientos que cumplen FONE informándoles previamente el motivo de la referencia.",
+     "fuente": {
+      "documento": "nts-105-salud-materna",
+      "pagina": 16
+     }
+    }
+   ]
+  }
+ ]
+}

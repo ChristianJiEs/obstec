@@ -1,0 +1,31 @@
+:root { --fs: 17px; --bg:#ffffff; --fg:#1d232a; --mut:#6b7178; --acc:#7b1e3a; --lin:#e6dcdf; --mark:#ffe58a; --card:#f8f4f2; --resalte:#f6d9e2; }
+@media (prefers-color-scheme: dark) { :root { --bg:#000000; --fg:#e6e4df; --mut:#9aa1a8; --acc:#e9a3b6; --lin:#3a2a2f; --mark:#6b5a12; --card:#211519; --resalte:#4a2232; } }
+* { box-sizing: border-box; -webkit-text-size-adjust: none; }
+body { margin:0; background:var(--bg); color:var(--fg); font: var(--fs)/1.6 -apple-system, system-ui, Roboto, sans-serif; }
+main { padding: 4px 16px 80px; max-width: 760px; margin: 0 auto; }
+.portada { margin:12px 0 8px; padding:14px; background:var(--card); border-radius:12px; font-size:.9em; }
+.portada h1 { font-size:1.2em; margin:.1em 0 .4em; line-height:1.35; }
+.portada .cod { color:var(--acc); font-weight:700; }
+.portada .aviso { margin-top:.6em; font-size:.85em; color:var(--mut); }
+h2 { font-size:1.3em; margin:1.5em 0 .5em; color:var(--acc); }
+h3 { font-size:1.12em; margin:1.3em 0 .4em; }
+h4, h5 { font-size:1.02em; margin:1.1em 0 .3em; }
+p { margin:.55em 0; }
+.pag { text-align:right; font-size:12px; color:var(--mut); border-top:1px dashed var(--lin); margin:18px 0 4px; padding-top:2px; }
+.omit { font-size:13px; color:var(--mut); font-style:italic; margin:.4em 0; }
+figure { margin:1em 0 .2em; }
+img { max-width:100%; height:auto; border:1px solid var(--lin); border-radius:6px; background:#fff; }
+blockquote { margin:1em 0; padding:10px 14px; border-left:4px solid var(--acc); background:var(--card); border-radius:0 8px 8px 0; }
+.tabla { overflow-x:auto; margin:1em -16px; padding:0 16px; }
+table { border-collapse:collapse; font-size:.84em; min-width:100%; }
+th, td { border:1px solid var(--lin); padding:6px 8px; vertical-align:top; text-align:left; }
+th { background:var(--card); }
+sup a { color:var(--acc); text-decoration:none; font-size:.75em; padding:0 2px; }
+ol.notas { font-size:.82em; color:var(--mut); border-top:1px solid var(--lin); padding-top:12px; }
+.volver { text-decoration:none; color:var(--acc); }
+mark { background:var(--mark); color:inherit; border-radius:2px; }
+mark.actual { outline:2px solid var(--acc); }
+mark.nota { background:var(--resalte); }
+mark.nota.connota { border-bottom:2px solid var(--acc); }
+.destello { animation: destello 1.6s ease-out; }
+@keyframes destello { from { background: var(--mark); } to { background: transparent; } }

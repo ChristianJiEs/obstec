@@ -1,0 +1,129 @@
+{
+ "versiones": [
+  {
+   "version": "2026-12-08.4",
+   "titulo": "Guía INMP 2023 completa y herramientas nuevas",
+   "cambios": [
+    {
+     "tipo": "nueva",
+     "texto": "Amenaza de parto pretérmino (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-amenaza-parto-pretermino"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Colestasis intrahepática del embarazo (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-colestasis"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Corioamnionitis (Triple I) (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-corioamnionitis"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Endometritis puerperal (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-endometritis"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Espectro de placenta acreta (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-placenta-acreta"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Hiperémesis gravídica (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-hiperemesis"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Incompetencia cervical (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-incompetencia-cervical"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "ITU por bacterias BLEE en la gestación (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-itu-blee"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Infección del tracto urinario en el embarazo (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-itu"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Placenta previa (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-placenta-previa"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Rotura prematura de membranas (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-rpm"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Anemia en el embarazo (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-anemia"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Diabetes en gestación (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-diabetes"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Atención prenatal en adolescentes (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-prenatal-adolescentes"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Atención prenatal del embarazo múltiple (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-embarazo-multiple"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Atención prenatal (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-atencion-prenatal"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Cerclaje cervical (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-cerclaje"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Ecografía obstétrica (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-ecografia"
+    },
+    {
+     "tipo": "nueva",
+     "texto": "Manejo quirúrgico conservador de la hemorragia post parto (Guías de práctica clínica INMP 2023)",
+     "documento": "gpc-inmp-manejo-quirurgico-hpp"
+    },
+    {
+     "tipo": "funcion",
+     "texto": "Calendario prenatal: qué corresponde en cada semana de gestación según las normas, calculado desde la FUR."
+    },
+    {
+     "tipo": "funcion",
+     "texto": "Registro de emergencia en las claves: cronómetro y hora de cada paso marcado, para copiar al final."
+    },
+    {
+     "tipo": "funcion",
+     "texto": "Calculadoras con criterios literales: índice de choque, hemoglobina ajustada por altitud y qSOFA."
+    },
+    {
+     "tipo": "funcion",
+     "texto": "Repaso con tarjetas: cada respuesta es una cita literal con su fuente."
+    },
+    {
+     "tipo": "funcion",
+     "texto": "Resaltar y anotar en el lector; tus notas quedan solo en este teléfono."
+    },
+    {
+     "tipo": "funcion",
+     "texto": "Accesos directos a las claves desde el ícono de la app, el widget y los atajos del sistema."
+    }
+   ]
+  }
+ ]
+}
